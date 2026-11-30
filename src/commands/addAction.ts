@@ -3,6 +3,30 @@ import { Command } from '../types';
 import { actionStringSelect, useStringSelect } from '../utils/componant/select';
 import { ACTIONS_LIST, Action } from '../utils/const';
 
+const getActionDescriptionParsed = (name: string) : string => {
+    const nameList = name.split('.');
+
+    const searchDescription = (actions: Action, names: string[], prevName?: string): string[] => {
+        if (!actions || !names.length) return [];
+
+        if (prevName == undefined)
+        {
+            prevName = '';
+        }
+
+        for (const sub of actions.subActions || []) {
+            if (sub.name === ( prevName +  names[0])) {
+                return [sub.label, ...searchDescription(sub, names.slice(1), prevName + names[0] + '.')];
+            }
+        }
+        return [];
+    };
+
+    return searchDescription(ACTIONS_LIST, nameList).join(' > ');
+
+    return '';
+};
+
 const showSelect = async (action: Action, interaction: ChatInputCommandInteraction<CacheType>, response?: InteractionCallbackResponse<boolean>) => {
     if (!action || !action.subActions || !action.subActions.length) 
     {
@@ -30,7 +54,7 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
     if (!response) 
     {
         response = await interaction.reply({
-            content: action.description ?? 'Sélectionnez une action',
+            content: getActionDescriptionParsed(action.name),
             components: [select],
             ephemeral: true,
             withResponse: true
@@ -39,7 +63,7 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
     else
     {
         interaction.editReply({ 
-            content: action.description ?? 'Sélectionnez une action',
+            content: getActionDescriptionParsed(action.name),
             components: [select] 
         });
     }

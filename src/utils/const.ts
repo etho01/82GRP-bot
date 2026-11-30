@@ -10,24 +10,24 @@ export type Action = {
 
 const ACTIONS_LIST: Action = 
 {
-    description: 'Liste des actions',
+    description: 'Actions',
     name: '',
     label: '',
     subActions: [
         {
             'name' : 'front',
             'label' : 'Front',
-            'description' : 'Front actions',
+            'description' : 'Front',
             'subActions' : [
                 {
                     'name' : 'kill',
                     'label' : 'Kill',
-                    'description' : 'Kill actions',
+                    'description' : 'Kill',
                     'subActions' : [
                         {
                             "name" : "galager",
                             "label" : "galager",
-                            "description" : "Galager actions"
+                            "description" : "Galager"
                         }
                     ]
                 }
@@ -44,5 +44,13 @@ const ACTIONS_LIST: Action =
     ]
 }
 
+const updateNameActionsList = (action: Action, parentName = '') => {
+    action.name = parentName ? `${parentName}.${action.name}` : action.name;
+    if (action.subActions) {
+        action.subActions.forEach(sub => updateNameActionsList(sub, action.name));
+    }
+};
+
+updateNameActionsList(ACTIONS_LIST);
 
 export { COMMANDS_DIR, ACTIONS_LIST };
