@@ -23,8 +23,6 @@ const getActionDescriptionParsed = (name: string) : string => {
     };
 
     return searchDescription(ACTIONS_LIST, nameList).join(' > ');
-
-    return '';
 };
 
 const showSelect = async (action: Action, interaction: ChatInputCommandInteraction<CacheType>, response?: InteractionCallbackResponse<boolean>) => {
