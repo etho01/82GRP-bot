@@ -27,7 +27,7 @@ const ACTIONS_LIST: Action =
                         {
                             "name" : "galager",
                             "label" : "galager",
-                            "description" : "Galager"
+                            "description" : "Galager",
                         }
                     ]
                 }
