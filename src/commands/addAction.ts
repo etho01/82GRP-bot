@@ -52,8 +52,12 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
             });
         }
 
-        actionStringSelect(interaction, response, (value) => {
-            interaction.deleteReply();
+        actionStringSelect(interaction, response, async (value) => {
+        //    interaction.deleteReply();
+                await interaction.editReply({
+                    content: `✅ ${getActionDescriptionParsed(action.name)} > Quantité : ${value}`,
+                });
+            return;
         })
 
         return
