@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model UserAction {
+  id         Int      @id @default(autoincrement())
+  action     String
+  typeAction String   @default("unknown")
+  date       DateTime @default(now())
+  userId     String
+  quantité   Int
+
+  @@map("user_actions")
+}
