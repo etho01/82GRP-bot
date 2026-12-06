@@ -2,8 +2,27 @@ import { AutocompleteInteraction, ChatInputCommandInteraction, CacheType, SlashC
 import { Command } from '../types';
 import { actionStringSelect, useStringSelect } from '../utils/componant/select';
 import { ACTIONS_LIST, Action } from '../utils/const';
+import { prisma } from '../lib/db';
 
 const QUANTITIES = Array.from({ length: 10 }, (_, i) => (i + 1).toString());
+
+const saveAction = async (actionName: string, quantity: number, userId: string) => {
+    try {
+        const prismaClient = prisma();
+        await prismaClient.userAction.create({
+            data: {
+                action: actionName,
+                userId: userId.toString(),
+                quantité: quantity,
+                date: new Date()
+            }
+        });
+        console.log(`✅ Action saved: ${actionName} with quantity ${quantity} for user ${userId}`);
+    } catch (error) {
+        console.error(`❌ Error saving action:`, error);
+        throw error;
+    }
+};
 
 const getActionDescriptionParsed = (name: string) : string => {
     const nameList = name.split('.');
@@ -57,6 +76,8 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
                 await interaction.editReply({
                     content: `✅ ${getActionDescriptionParsed(action.name)} > Quantité : ${value}`,
                 });
+
+                await saveAction(action.name, parseInt(value), interaction.user.id);
             return;
         })
 
@@ -172,6 +193,7 @@ export const command: Command = {
                 content: `✅ ${getActionDescriptionParsed(chain.node.name)} > Quantité : ${chain.quantity}`,
                 ephemeral: true,
             });
+            await saveAction(chain.node.name, parseInt(chain.quantity!), interaction.user.id);
             return;
         }
 

@@ -3,6 +3,7 @@ import path from 'node:path';
 import { getCommandFilesData } from './utils/utils';
 import { Client, Collection, Events, GatewayIntentBits } from 'discord.js';
 import { Command } from './types';
+import { connectDatabase, disconnectDatabase } from './lib/db';
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 client.commands = new Collection<string, Command>();
@@ -16,8 +17,9 @@ for (const file of commandFiles) {
   client.commands.set(command.data.name, command);
 }
 
-client.once(Events.ClientReady, (readyClient) => {
+client.once(Events.ClientReady, async (readyClient) => {
   console.log(`Connecte en tant que ${readyClient.user.tag}`);
+  await connectDatabase();
 });
 
 client.on(Events.InteractionCreate, async (interaction) => {
@@ -52,3 +54,11 @@ client.on(Events.InteractionCreate, async (interaction) => {
 });
 
 client.login(process.env.DISCORD_TOKEN);
+
+// Graceful shutdown
+process.on('SIGINT', async () => {
+  console.log('\n🛑 Arrêt du bot...');
+  await disconnectDatabase();
+  client.destroy();
+  process.exit(0);
+});
