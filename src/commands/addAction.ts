@@ -88,6 +88,7 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
         //    interaction.deleteReply();
                 await interaction.editReply({
                     content: `✅ ${getActionDescriptionParsed(action.name)} > Quantité : ${value}`,
+                    components: []
                 });
 
                 await saveAction(action.name, parseInt(value), interaction.user.id);
