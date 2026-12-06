@@ -6,18 +6,47 @@ import { prisma } from '../lib/db';
 
 const QUANTITIES = Array.from({ length: 10 }, (_, i) => (i + 1).toString());
 
+const getActionList = (nameAction: string): Action[] => {
+    const nameList = nameAction.split('.');
+
+    const searchActions = (actions: Action, names: string[], prevName?: string): Action[] => {
+        if (!actions || !names.length) return [];
+
+        if (prevName == undefined) {
+            prevName = '';
+        }
+
+        for (const sub of actions.subActions || []) {
+            if (sub.name === (prevName + names[0])) {
+                return [sub, ...searchActions(sub, names.slice(1), prevName + names[0] + '.')];
+            }
+        }
+        return [];
+    };
+
+    return searchActions(ACTIONS_LIST, nameList);
+};
+
 const saveAction = async (actionName: string, quantity: number, userId: string) => {
+    
+    const typeActionValue = getActionList(actionName).find(action => action.typeAction)?.typeAction;
+
+    if (!typeActionValue) {
+        throw new Error(`Type action not found for action: ${actionName}`);
+    }
+
     try {
         const prismaClient = prisma();
         await prismaClient.userAction.create({
             data: {
                 action: actionName,
+                typeAction: typeActionValue,
                 userId: userId.toString(),
                 quantité: quantity,
                 date: new Date()
             }
         });
-        console.log(`✅ Action saved: ${actionName} with quantity ${quantity} for user ${userId}`);
+        console.log(`✅ Action saved: ${actionName} (${typeActionValue}) with quantity ${quantity} for user ${userId}`);
     } catch (error) {
         console.error(`❌ Error saving action:`, error);
         throw error;
@@ -25,25 +54,7 @@ const saveAction = async (actionName: string, quantity: number, userId: string) 
 };
 
 const getActionDescriptionParsed = (name: string) : string => {
-    const nameList = name.split('.');
-
-    const searchDescription = (actions: Action, names: string[], prevName?: string): string[] => {
-        if (!actions || !names.length) return [];
-
-        if (prevName == undefined)
-        {
-            prevName = '';
-        }
-
-        for (const sub of actions.subActions || []) {
-            if (sub.name === ( prevName +  names[0])) {
-                return [sub.label, ...searchDescription(sub, names.slice(1), prevName + names[0] + '.')];
-            }
-        }
-        return [];
-    };
-
-    return searchDescription(ACTIONS_LIST, nameList).join(' > ');
+    return getActionList(name).map(action => action.label).join(' > ');
 };
 
 const showSelect = async (action: Action, interaction: ChatInputCommandInteraction<CacheType>, response?: InteractionCallbackResponse<boolean>) => {

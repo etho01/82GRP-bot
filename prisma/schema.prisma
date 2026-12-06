@@ -9,11 +9,12 @@ datasource db {
 }
 
 model UserAction {
-  id        Int      @id @default(autoincrement())
-  action    String
-  date      DateTime @default(now())
-  userId    String
-  quantité  Int
+  id         Int      @id @default(autoincrement())
+  action     String
+  typeAction String   @default("unknown")
+  date       DateTime @default(now())
+  userId     String
+  quantité   Int
 
   @@map("user_actions")
 }

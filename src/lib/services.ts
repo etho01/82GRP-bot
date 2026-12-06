@@ -4,10 +4,11 @@ export const userActionService = {
   /**
    * Enregistrer une action utilisateur
    */
-  async logAction(action: string, userId: string, quantité: number = 1) {
+  async logAction(action: string, userId: string, typeAction: string = 'unknown', quantité: number = 1) {
     return await prisma().userAction.create({
       data: {
         action,
+        typeAction,
         userId,
         quantité,
         date: new Date()
