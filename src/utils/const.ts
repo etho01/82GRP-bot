@@ -325,13 +325,18 @@ const ACTIONS_LIST: Action =
     ]
 }
 
-const updateNameActionsList = (action: Action, parentName = '') => {
-    action.name = parentName ? `${parentName}.${action.name}` : action.name;
-    if (action.subActions) {
-        action.subActions.forEach(sub => updateNameActionsList(sub, action.name));
-    }
+const updateNameActionsList = (action: Action, parentName = ''): Action => {
+    const updatedName = parentName ? `${parentName}.${action.name}` : action.name;
+    
+    return {
+        ...action,
+        name: updatedName,
+        subActions: action.subActions 
+            ? action.subActions.map(sub => updateNameActionsList(sub, updatedName))
+            : undefined
+    };
 };
 
-updateNameActionsList(ACTIONS_LIST);
+ACTIONS_LIST.subActions = ACTIONS_LIST.subActions?.map(action => updateNameActionsList(action));
 
 export { COMMANDS_DIR, ACTIONS_LIST };

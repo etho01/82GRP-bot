@@ -24,6 +24,8 @@ const getActionList = (nameAction: string): Action[] => {
         return [];
     };
 
+    console.log(nameAction);
+
     return searchActions(ACTIONS_LIST, nameList);
 };
 
