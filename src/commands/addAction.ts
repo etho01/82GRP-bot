@@ -62,16 +62,15 @@ const getActionDescriptionParsed = (name: string) : string => {
 const showSelect = async (action: Action, interaction: ChatInputCommandInteraction<CacheType>, response?: InteractionCallbackResponse<boolean>) => {
     if (!action || !action.subActions || !action.subActions.length) 
     {
-        const selectNumber = useStringSelect(
-            QUANTITIES.map(value => ({ label: value, value })), 
-            'Sélectionnez la quantité'
-        );
+        const quantityOptions = QUANTITIES.map(value => ({ label: value, value }));
+        const quantityPlaceholder = 'Sélectionnez la quantité';
+        const selectNumber = useStringSelect(quantityOptions, quantityPlaceholder);
 
         if (!response) 
         {
             response = await interaction.reply({
                 content: getActionDescriptionParsed(action.name) + ' > Sélectionnez la quantité',
-                components: [selectNumber],
+                components: selectNumber,
                 ephemeral: true,
                 withResponse: true
             });
@@ -80,11 +79,11 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
         {
             interaction.editReply({ 
                 content: getActionDescriptionParsed(action.name) + ' > Sélectionnez la quantité',
-                components: [selectNumber] 
+                components: selectNumber 
             });
         }
 
-        actionStringSelect(interaction, response, async (value) => {
+        actionStringSelect(interaction, response, quantityOptions, quantityPlaceholder, async (value) => {
         //    interaction.deleteReply();
                 await interaction.editReply({
                     content: `✅ ${getActionDescriptionParsed(action.name)} > Quantité : ${value}`,
@@ -98,13 +97,15 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
         return
     };
 
-    const select = useStringSelect(action.subActions.map(sub => ({ label: sub.label, value: sub.name })), 'Sélectionnez une catégorie');
+    const categoryOptions = action.subActions.map(sub => ({ label: sub.label, value: sub.name }));
+    const categoryPlaceholder = 'Sélectionnez une catégorie';
+    const select = useStringSelect(categoryOptions, categoryPlaceholder);
 
     if (!response) 
     {
         response = await interaction.reply({
             content: getActionDescriptionParsed(action.name),
-            components: [select],
+            components: select,
             ephemeral: true,
             withResponse: true
         });
@@ -113,11 +114,11 @@ const showSelect = async (action: Action, interaction: ChatInputCommandInteracti
     {
         interaction.editReply({ 
             content: getActionDescriptionParsed(action.name),
-            components: [select] 
+            components: select 
         });
     }
 
-    actionStringSelect(interaction, response, (value) => {
+    actionStringSelect(interaction, response, categoryOptions, categoryPlaceholder, (value) => {
         if (action && action.subActions) {
             const subAction = action.subActions.find(sub => sub.name === value);
             if (!subAction) return;
