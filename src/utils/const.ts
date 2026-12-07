@@ -1,6 +1,8 @@
 
 const COMMANDS_DIR = '../commands';
 
+export const ROLE_USER = '82ème Régiment de Grenadiers à Pied';
+
 export const enum typeAction {
     ACTION_KILL = 'ACTION_KILL',
     ACTION_STEEL = 'ACTION_STEEL',
