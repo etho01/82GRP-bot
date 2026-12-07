@@ -204,12 +204,12 @@ const ALL_UNITS = [...PLANE, ...TANK, ...SHIP, ...VEHICLE];
 const FRONT_STRUCTURE: Element[] = [
   { name: "reliq", label: "Base_Relique" },
   { name: "bob", label: "Base bunker" },
-  { name: "pattern", label: "pattern" },
+  { name: "pattern", label: "Pattern" },
   { name: "pillbox", label: "Pillbox" }
 ];
 
 const BACK_STRUCTURE: Element[] = [
-  { name: "facility", label: "Battiment usine" }
+  { name: "facility", label: "Bâtiment Usine" }
 ];
 
 const STRUCTURE = [...FRONT_STRUCTURE, ...BACK_STRUCTURE];
@@ -233,12 +233,12 @@ const RESOURCE: Element[] = [
   { name: "compox5000", label: "compo x5000" },
   { name: "compox10000", label: "compo x10000" },
   { name: "compox60000", label: "compo x60000" },
-  { name: "sulfurx1500", label: "sulfur x1500" },
-  { name: "sulfurx2000", label: "sulfur x2000" },
-  { name: "sulfurx2500", label: "sulfur x2500" },
-  { name: "sulfurx5000", label: "sulfur x5000" },
-  { name: "sulfurx10000", label: "sulfur x10000" },
-  { name: "sulfurx60000", label: "sulfur x60000" },
+  { name: "sulfurx1500", label: "soufre x1500" },
+  { name: "sulfurx2000", label: "soufre x2000" },
+  { name: "sulfurx2500", label: "soufre x2500" },
+  { name: "sulfurx5000", label: "soufre x5000" },
+  { name: "sulfurx10000", label: "soufre x10000" },
+  { name: "sulfurx60000", label: "soufre x60000" },
 ];
 
 const TRANSPORT: Element[] = [
@@ -261,22 +261,22 @@ const ACTIONS_LIST: Action =
             'subActions' : [
                 {
                     'name' : 'kill',
-                    'label' : 'Kill',
-                    'description' : 'Kill',
+                    'label' : 'Éliminer',
+                    'description' : 'Éliminer',
                     'typeAction' : typeAction.ACTION_KILL,
                     'subActions' : [...ALL_UNITS, ...STRUCTURE, ...OTHER_VEHICLE]
                 },
                 {
                     'name' : 'steel',
-                    'label' : 'Steel',
-                    'description' : 'Steel',
+                    'label' : 'Voler',
+                    'description' : 'Voler',
                     'typeAction' : typeAction.ACTION_STEEL,
                     'subActions' : [...ALL_UNITS]
                 },
                 {
                     'name' : 'build',
-                    'label' : 'Build',
-                    'description' : 'Build',
+                    'label' : 'Construire',
+                    'description' : 'Construire',
                     'typeAction' : typeAction.ACTION_BUILD,
                     'subActions' : [...FRONT_STRUCTURE]
                 }
@@ -289,15 +289,15 @@ const ACTIONS_LIST: Action =
             'subActions' : [
                 {
                     'name' : 'craft',
-                    'label' : 'Craft',
-                    'description' : 'Craft',
+                    'label' : 'Fabriquer',
+                    'description' : 'Fabriquer',
                     'typeAction' : typeAction.ACTION_BUILD,
                     'subActions' : [...COLO_PLANE, ...OTHER_VEHICLE, ...COLO_PLANE, ...COLO_SHIP, ...COLO_VEHICLE]
                 },
                 {
                     'name' : 'mine',
-                    'label' : 'Mine',
-                    'description' : 'Mine',
+                    'label' : 'Miner',
+                    'description' : 'Miner',
                     'typeAction' : typeAction.ACTION_BUILD,
                     'subActions' : [...RESOURCE]
                 },
@@ -317,8 +317,8 @@ const ACTIONS_LIST: Action =
             'subActions' : [
                 {
                     'name' : 'build',
-                    'label' : 'Build',
-                    'description' : 'Build',
+                    'label' : 'Construire',
+                    'description' : 'Construire',
                     'typeAction' : typeAction.ACTION_BUILD,
                     'subActions' : [...BACK_STRUCTURE]
                 }

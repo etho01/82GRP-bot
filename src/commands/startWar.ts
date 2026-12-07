@@ -6,7 +6,7 @@ import { prisma } from '../lib/db';
 export const command : Command = {
     data: new SlashCommandBuilder()
         .setName('start-war')
-        .setDescription('Starts a war'),
+        .setDescription('Démarre une guerre'),
     execute: async (interaction) => {
         if (!interaction.guild) {
             await interaction.reply({
