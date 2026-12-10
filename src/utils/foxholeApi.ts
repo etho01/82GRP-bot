@@ -1,0 +1,416 @@
+import * as fs from 'node:fs';
+import * as path from 'node:path';
+
+// Construit la liste des véhicules Foxhole (Warden/Colonial x Véhicule/Char/Navire/Avion)
+// et leurs statistiques (pv, résistance, blindage, armement) directement depuis l'API
+// Cargo du wiki Foxhole (https://foxhole.wiki.gg), au lieu de constantes codées en dur.
+
+const API_URL = 'https://foxhole.wiki.gg/api.php';
+const CACHE_FILE = path.join(process.cwd(), 'data', 'foxholeVehicles.cache.json');
+
+export interface Armement {
+    arme: string;
+    munitions: string[];
+    velocite: Velocite;
+}
+
+export interface CoutMateriau {
+    materiau: Materiau;
+    quantite: number;
+}
+
+export interface VehicleData {
+    name: string;
+    label: string;
+    pv: number | null;
+    resistance: Resistance | null;
+    blindage: number | null;
+    armement: Armement[] | null;
+    // Coût de production (matériaux nécessaires), null si inconnu du wiki
+    cout: CoutMateriau[] | null;
+}
+
+export interface FoxholeData {
+    WARDEN_VEHICLE: VehicleData[];
+    WARDEN_TANK: VehicleData[];
+    WARDEN_SHIP: VehicleData[];
+    WARDEN_PLANE: VehicleData[];
+    COLO_VEHICLE: VehicleData[];
+    COLO_TANK: VehicleData[];
+    COLO_PLANE: VehicleData[];
+    COLO_SHIP: VehicleData[];
+    // Véhicules "neutres", utilisables par les deux factions (reliques, logistique BMS, trains...)
+    BOTH_VEHICLE: VehicleData[];
+    BOTH_TANK: VehicleData[];
+    BOTH_PLANE: VehicleData[];
+    BOTH_SHIP: VehicleData[];
+    // Pourcentage de dégâts en moins par type de dégât, selon le type de blindage (clé = VehicleData.resistance)
+    RESISTANCE_TABLE: Record<Resistance, Record<DamageType, number>>;
+    fetchedAt: string;
+}
+
+// Faction du wiki Foxhole (valeur brute du champ "faction" de la table Cargo "vehicles")
+export enum Faction {
+    WARDEN = 'War',
+    COLONIAL = 'Col',
+    // Véhicule neutre, utilisable par les deux factions (relique, logistique BMS, train...)
+    BOTH = 'Both',
+}
+
+// Catégorie du bot dans laquelle un véhicule est classé, d'après son "type" du wiki
+export enum VehicleCategory {
+    TANK = 'TANK',
+    SHIP = 'SHIP',
+    PLANE = 'PLANE',
+    VEHICLE = 'VEHICLE',
+}
+
+// Type de blindage d'un véhicule (clé de RESISTANCE_TABLE)
+export enum Resistance {
+    VEHICULE_LEGER = 'Véhicule léger',
+    BLINDAGE_T1 = 'Blindage T1',
+    BLINDAGE_T2 = 'Blindage T2',
+    COQUE_T1 = 'Coque T1',
+    COQUE_T2 = 'Coque T2',
+    COQUE_LOURDE_T1 = 'Coque lourde T1',
+    BLINDAGE_AERONEF = 'Blindage aéronef',
+    AUCUNE = 'Aucune',
+    // Type de blindage du wiki non reconnu (ex: nouveau contenu pas encore mappé)
+    INCONNUE = 'Inconnue',
+}
+
+// Type de dégât du jeu (clé des sous-tables de RESISTANCE_TABLE)
+export enum DamageType {
+    EXPLOSIF_ANTI_CHAR = 'Explosif anti-char',
+    CINETIQUE_ANTI_CHAR = 'Cinétique anti-char',
+    PERFORANT = 'Perforant',
+    BOMBE_HAUT_EXPLOSIF = 'Bombe à haut-explosif',
+    DEMOLITION = 'Démolition',
+    EXPLOSIF = 'Explosif',
+    EXTINCTEUR = 'Extincteur',
+    FEU = 'Feu',
+    FUSEE_ECLAIRANTE = 'Fusée éclairante',
+    CINETIQUE_LOURD = 'Cinétique lourd',
+    HAUT_EXPLOSIF = 'Haut-explosif',
+    INCENDIAIRE = 'Incendiaire',
+    HAUT_EXPLOSIF_INCENDIAIRE = 'Haut-explosif incendiaire',
+    CINETIQUE_LEGER = 'Cinétique léger',
+    MELEE = 'Mêlée',
+    GAZ_TOXIQUE = 'Gaz toxique',
+    ECLATS = 'Éclats',
+    FUMEE = 'Fumée',
+}
+
+// "Basse vélocité" (tir en cloche/arc), "Normale" ou "Haute vélocité" (HV)
+export enum Velocite {
+    BASSE = 'Basse vélocité',
+    NORMALE = 'Normale',
+    HAUTE = 'Haute vélocité',
+}
+
+// Matériau de production utilisé pour construire un véhicule
+export enum Materiau {
+    MATERIAUX_BASIQUES = 'Matériaux Basiques',
+    MATERIAUX_CONSTRUCTION = 'Matériaux de Construction',
+    MATERIAUX_CONSTRUCTION_TRAITES = 'Matériaux de Construction Traités',
+    MATERIAUX_CONSTRUCTION_ACIER = 'Matériaux de Construction en Acier',
+    MATERIAUX_RAFFINES = 'Matériaux Raffinés',
+    MATERIAUX_ASSEMBLAGE_1 = "Matériaux d'Assemblage I",
+    MATERIAUX_ASSEMBLAGE_2 = "Matériaux d'Assemblage II",
+    MATERIAUX_ASSEMBLAGE_3 = "Matériaux d'Assemblage III",
+    MATERIAUX_ASSEMBLAGE_4 = "Matériaux d'Assemblage IV",
+    ANCIENS_MATERIAUX = 'Anciens Matériaux',
+    SEGMENTS_COQUE_NAVALE = 'Segments de Coque Navale',
+    BLINDAGE_COQUE_NAVALE = 'Blindage de Coque Navale',
+    TURBINE_NAVALE = 'Composants de Turbine Navale',
+}
+
+type CargoRow = Record<string, string>;
+
+async function cargoQuery(params: Record<string, string | number>): Promise<CargoRow[]> {
+    const url = new URL(API_URL);
+    url.searchParams.set('action', 'cargoquery');
+    url.searchParams.set('format', 'json');
+    for (const [k, v] of Object.entries(params)) url.searchParams.set(k, String(v));
+
+    const res = await fetch(url.toString());
+    if (!res.ok) throw new Error(`Foxhole wiki API: HTTP ${res.status}`);
+
+    const json = await res.json() as { cargoquery?: { title: CargoRow }[]; error?: unknown };
+    if (!json.cargoquery) throw new Error(`Foxhole wiki API: réponse invalide (${JSON.stringify(json.error ?? json)})`);
+    return json.cargoquery.map(r => r.title);
+}
+
+// Les tables Cargo sont paginées (500 lignes max par requête)
+async function fetchAllCargo(tables: string, fields: string, extra: Record<string, string> = {}): Promise<CargoRow[]> {
+    const limit = 500;
+    let offset = 0;
+    let all: CargoRow[] = [];
+    while (true) {
+        const rows = await cargoQuery({ tables, fields, limit, offset, ...extra });
+        all = all.concat(rows);
+        if (rows.length < limit) break;
+        offset += limit;
+    }
+    return all;
+}
+
+export function slugify(name: string): string {
+    return name
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[“”‘’]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '_')
+        .replace(/^_+|_+$/g, '');
+}
+
+const ARMOUR_LABELS: Record<string, Resistance> = {
+    None: Resistance.AUCUNE,
+    LightVehicle: Resistance.VEHICULE_LEGER,
+    Tier1Tank: Resistance.BLINDAGE_T1,
+    Tier2Tank: Resistance.BLINDAGE_T2,
+    Tier1Ship: Resistance.COQUE_T1,
+    Tier2Ship: Resistance.COQUE_T2,
+    Tier1LargeShip: Resistance.COQUE_LOURDE_T1,
+    Tier1Aircraft: Resistance.BLINDAGE_AERONEF,
+};
+
+const DAMAGE_TYPE_FR: Record<string, DamageType> = {
+    'Anti-Tank Explosive': DamageType.EXPLOSIF_ANTI_CHAR,
+    'Anti-Tank Kinetic': DamageType.CINETIQUE_ANTI_CHAR,
+    'Armour Piercing': DamageType.PERFORANT,
+    'Bomb High Explosive': DamageType.BOMBE_HAUT_EXPLOSIF,
+    'Demolition': DamageType.DEMOLITION,
+    'Explosive': DamageType.EXPLOSIF,
+    'Extinguishing': DamageType.EXTINCTEUR,
+    'Fire': DamageType.FEU,
+    'Flare': DamageType.FUSEE_ECLAIRANTE,
+    'Heavy Kinetic': DamageType.CINETIQUE_LOURD,
+    'High Explosive': DamageType.HAUT_EXPLOSIF,
+    'Incendiary': DamageType.INCENDIAIRE,
+    'Incendiary High Explosive': DamageType.HAUT_EXPLOSIF_INCENDIAIRE,
+    'Light Kinetic': DamageType.CINETIQUE_LEGER,
+    'Melee': DamageType.MELEE,
+    'Poisonous Gas': DamageType.GAZ_TOXIQUE,
+    'Shrapnel': DamageType.ECLATS,
+    'Smoke': DamageType.FUMEE,
+};
+
+// Colonne de la table "damagetypes" -> clé RESISTANCE_TABLE (= valeur de VehicleData.resistance)
+const TIER_COLUMNS: [string, Resistance][] = [
+    ['LightVehicle', Resistance.VEHICULE_LEGER],
+    ['Tier1Tank', Resistance.BLINDAGE_T1],
+    ['Tier2Tank', Resistance.BLINDAGE_T2],
+    ['Tier1Ship', Resistance.COQUE_T1],
+    ['Tier2Ship', Resistance.COQUE_T2],
+    ['Tier1LargeShip', Resistance.COQUE_LOURDE_T1],
+    ['Tier1Aircraft', Resistance.BLINDAGE_AERONEF],
+];
+
+const MATERIAU_FR: Record<string, Materiau> = {
+    'Basic Materials': Materiau.MATERIAUX_BASIQUES,
+    'Construction Materials': Materiau.MATERIAUX_CONSTRUCTION,
+    'Processed Construction Materials': Materiau.MATERIAUX_CONSTRUCTION_TRAITES,
+    'Steel Construction Materials': Materiau.MATERIAUX_CONSTRUCTION_ACIER,
+    'Refined Materials': Materiau.MATERIAUX_RAFFINES,
+    'Assembly Materials I': Materiau.MATERIAUX_ASSEMBLAGE_1,
+    'Assembly Materials II': Materiau.MATERIAUX_ASSEMBLAGE_2,
+    'Assembly Materials III': Materiau.MATERIAUX_ASSEMBLAGE_3,
+    'Assembly Materials IV': Materiau.MATERIAUX_ASSEMBLAGE_4,
+    'Relic Materials': Materiau.ANCIENS_MATERIAUX,
+    'Naval Hull Segments': Materiau.SEGMENTS_COQUE_NAVALE,
+    'Naval Shell Plating': Materiau.BLINDAGE_COQUE_NAVALE,
+    'Naval Turbine Components': Materiau.TURBINE_NAVALE,
+};
+
+const COUT_INPUT_SLOTS = ['1', '2', '3', '4', '5', '6'];
+
+const WEAPON_SLOTS = ['A1', 'A2', 'A3', 'A4'];
+const AMMO_SUFFIXES = ['', '2', '3', '4', '5'];
+
+// Classe un véhicule du wiki (champ "type") dans une des 4 catégories du bot, d'après des
+// mots-clés observés sur l'ensemble des types du jeu (chars/tankettes/mechs, avions/gunships,
+// navires/sous-marins, le reste tombant dans la catégorie "véhicule" générique).
+export function classifyVehicleCategory(type: string): VehicleCategory {
+    const t = type.toLowerCase();
+    if (t.includes('tank') || t === 'mech') return VehicleCategory.TANK;
+    if (t.includes('aircraft') || t === 'gunship') return VehicleCategory.PLANE;
+    if (t.includes('boat') || t.includes('ship') || t.includes('submarine') || t.includes('frigate') || t.includes('destroyer') || t.includes('battleship') || t.includes('carrier')) return VehicleCategory.SHIP;
+    return VehicleCategory.VEHICLE;
+}
+
+// "Basse vélocité" (tir en cloche, portée min-max ou déploiement nécessaire), "Haute vélocité"
+// (variante HV officielle du jeu) ou "Normale" (tir direct standard)
+export function classifyVelocity(row: CargoRow | undefined): Velocite {
+    if (!row) return Velocite.NORMALE;
+    const rangeMax = row.RangeMax || '';
+    const deploymentNeeded = row.DeploymentNeeded;
+    const velocityMod = row.VelocityMod;
+    const isArc = rangeMax.includes('-') || deploymentNeeded === '1' || deploymentNeeded === 'true' || deploymentNeeded === 'Yes';
+    if (isArc) return Velocite.BASSE;
+    if (velocityMod && parseFloat(velocityMod) > 0) return Velocite.HAUTE;
+    return Velocite.NORMALE;
+}
+
+// Construit la liste des matériaux nécessaires à partir d'une ligne de la table "Production"
+// (champs InputItem1..6 / InputItem1Amount..6Amount)
+export function buildCout(row: CargoRow): CoutMateriau[] {
+    const cout: CoutMateriau[] = [];
+    for (const n of COUT_INPUT_SLOTS) {
+        const item = row[`InputItem${n}`];
+        const amount = row[`InputItem${n}Amount`];
+        if (!item || !amount) continue;
+        const materiau = MATERIAU_FR[item];
+        if (!materiau) continue; // matériau inconnu du wiki (pas encore mappé)
+        cout.push({ materiau, quantite: parseInt(amount, 10) });
+    }
+    return cout;
+}
+
+async function fetchFoxholeData(): Promise<FoxholeData> {
+    const vehicleFields = [
+        'name', 'faction', 'type', 'vehicle_hp', 'armour_type', 'armour_hp',
+        ...WEAPON_SLOTS.flatMap(slot => [
+            `${slot}_ArmamentName`,
+            ...AMMO_SUFFIXES.map(n => `${slot}_AmmoName${n}`),
+        ]),
+    ].join(',');
+
+    const costFields = ['Output', ...COUT_INPUT_SLOTS.flatMap(n => [`InputItem${n}`, `InputItem${n}Amount`])].join(',');
+
+    const [vehicleRows, armamentRows, damageRows, costRows] = await Promise.all([
+        fetchAllCargo('vehicles', vehicleFields),
+        fetchAllCargo('armament2', 'parent_name,ArmamentName,RangeMax,VelocityMod,DeploymentNeeded'),
+        fetchAllCargo('damagetypes', ['name', ...TIER_COLUMNS.map(([col]) => col)].join(',')),
+        fetchAllCargo('Production', costFields, { where: 'OutputType="vehicle"' }),
+    ]);
+
+    const velocityByKey = new Map<string, CargoRow>();
+    for (const row of armamentRows) {
+        const key = `${row['parent name']}|${row.ArmamentName}`;
+        if (!velocityByKey.has(key)) velocityByKey.set(key, row);
+    }
+
+    // Certains véhicules ont plusieurs recettes identiques (ex: constructibles au Garage ET à la
+    // Base Mère) : on ne garde que la première rencontrée.
+    const costByVehicle = new Map<string, CoutMateriau[]>();
+    for (const row of costRows) {
+        if (costByVehicle.has(row.Output)) continue;
+        const cout = buildCout(row);
+        if (cout.length) costByVehicle.set(row.Output, cout);
+    }
+
+    const resistanceTable = {} as Record<Resistance, Record<DamageType, number>>;
+    for (const [col, resistance] of TIER_COLUMNS) {
+        const byDamageType = {} as Record<DamageType, number>;
+        for (const row of damageRows) {
+            const damageType = DAMAGE_TYPE_FR[row.name];
+            if (!damageType) continue; // type de dégât inconnu du wiki (pas encore mappé)
+            const raw = row[col];
+            byDamageType[damageType] = raw !== '' && raw != null ? Math.round(parseFloat(raw) * 100) : 0;
+        }
+        resistanceTable[resistance] = byDamageType;
+    }
+
+    const categories: Record<string, VehicleData[]> = {
+        WARDEN_VEHICLE: [], WARDEN_TANK: [], WARDEN_SHIP: [], WARDEN_PLANE: [],
+        COLO_VEHICLE: [], COLO_TANK: [], COLO_PLANE: [], COLO_SHIP: [],
+        BOTH_VEHICLE: [], BOTH_TANK: [], BOTH_PLANE: [], BOTH_SHIP: [],
+    };
+    const usedSlugs = new Set<string>();
+
+    const FACTION_PREFIX: Record<Faction, string> = {
+        [Faction.WARDEN]: 'WARDEN',
+        [Faction.COLONIAL]: 'COLO',
+        [Faction.BOTH]: 'BOTH',
+    };
+
+    for (const v of vehicleRows) {
+        const faction = v.faction;
+        if (faction !== Faction.WARDEN && faction !== Faction.COLONIAL && faction !== Faction.BOTH) continue; // faction inconnue du wiki
+        if (!v['vehicle hp']) continue; // exclut les entrées sans donnée (contenu non publié)
+
+        const category = classifyVehicleCategory(v.type || '');
+        const arrKey = `${FACTION_PREFIX[faction]}_${category}`;
+
+        let slug = slugify(v.name);
+        if (usedSlugs.has(slug)) slug = `${slug}_${faction.toLowerCase()}`;
+        usedSlugs.add(slug);
+
+        const armement: Armement[] = [];
+        for (const slot of WEAPON_SLOTS) {
+            const arme = v[`${slot} ArmamentName`];
+            if (!arme) continue;
+            const munitions: string[] = [];
+            for (const n of AMMO_SUFFIXES) {
+                const ammo = v[`${slot} AmmoName${n}`];
+                if (ammo && !munitions.includes(ammo)) munitions.push(ammo);
+            }
+            armement.push({ arme, munitions, velocite: classifyVelocity(velocityByKey.get(`${v.name}|${arme}`)) });
+        }
+
+        categories[arrKey].push({
+            name: slug,
+            label: v.name,
+            pv: v['vehicle hp'] ? parseInt(v['vehicle hp'], 10) : null,
+            resistance: v['armour type'] ? (ARMOUR_LABELS[v['armour type']] ?? Resistance.INCONNUE) : null,
+            blindage: v['armour hp'] ? parseInt(v['armour hp'], 10) : null,
+            armement: armement.length ? armement : null,
+            cout: costByVehicle.get(v.name) ?? null,
+        });
+    }
+
+    return {
+        WARDEN_VEHICLE: categories.WARDEN_VEHICLE,
+        WARDEN_TANK: categories.WARDEN_TANK,
+        WARDEN_SHIP: categories.WARDEN_SHIP,
+        WARDEN_PLANE: categories.WARDEN_PLANE,
+        COLO_VEHICLE: categories.COLO_VEHICLE,
+        COLO_TANK: categories.COLO_TANK,
+        COLO_PLANE: categories.COLO_PLANE,
+        COLO_SHIP: categories.COLO_SHIP,
+        BOTH_VEHICLE: categories.BOTH_VEHICLE,
+        BOTH_TANK: categories.BOTH_TANK,
+        BOTH_PLANE: categories.BOTH_PLANE,
+        BOTH_SHIP: categories.BOTH_SHIP,
+        RESISTANCE_TABLE: resistanceTable,
+        fetchedAt: new Date().toISOString(),
+    };
+}
+
+function readCache(): FoxholeData | null {
+    try {
+        return JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')) as FoxholeData;
+    } catch {
+        return null;
+    }
+}
+
+function writeCache(data: FoxholeData): void {
+    try {
+        fs.mkdirSync(path.dirname(CACHE_FILE), { recursive: true });
+        fs.writeFileSync(CACHE_FILE, JSON.stringify(data, null, 2), 'utf8');
+        fs.writeFileSync("foxholeData.json", JSON.stringify(data, null, 2), 'utf8');
+    } catch (error) {
+        console.error("⚠️ Impossible d'écrire le cache des véhicules Foxhole :", error);
+    }
+}
+
+// Récupère les véhicules/stats/résistances depuis l'API du wiki Foxhole.
+// En cas d'échec (API injoignable), retombe sur le dernier cache écrit sur disque.
+export async function loadFoxholeData(): Promise<FoxholeData> {
+    try {
+        const data = await fetchFoxholeData();
+        writeCache(data);
+        console.log(`✅ Données véhicules Foxhole récupérées depuis l'API du wiki (${data.fetchedAt})`);
+        return data;
+    } catch (error) {
+        console.error('⚠️ Échec de récupération depuis le wiki Foxhole, utilisation du cache local :', error);
+        const cached = readCache();
+        if (cached) {
+            console.log(`ℹ️ Utilisation du cache local (récupéré le ${cached.fetchedAt})`);
+            return cached;
+        }
+        throw new Error('Aucune donnée véhicule disponible (API injoignable et aucun cache local).');
+    }
+}

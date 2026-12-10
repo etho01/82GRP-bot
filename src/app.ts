@@ -4,18 +4,10 @@ import { getCommandFilesData } from './utils/utils';
 import { Client, Collection, Events, GatewayIntentBits } from 'discord.js';
 import { Command } from './types';
 import { connectDatabase, disconnectDatabase } from './lib/db';
+import { initConst } from './utils/const';
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 client.commands = new Collection<string, Command>();
-
-// Charge dynamiquement toutes les commandes compilees dans dist/commands.
-const {commandsPath, commandFiles} = getCommandFilesData();
-
-for (const file of commandFiles) {
-  const filePath = path.join(commandsPath, file);
-  const { command } = require(filePath) as { command: Command };
-  client.commands.set(command.data.name, command);
-}
 
 client.once(Events.ClientReady, async (readyClient) => {
   console.log(`Connecte en tant que ${readyClient.user.tag}`);
@@ -53,7 +45,26 @@ client.on(Events.InteractionCreate, async (interaction) => {
   }
 });
 
-client.login(process.env.DISCORD_TOKEN);
+async function main() {
+  // Charge la liste des véhicules et leurs stats depuis l'API du wiki Foxhole avant d'enregistrer
+  // les commandes : addAction.ts lit ACTIONS_LIST dès son chargement (require).
+  await initConst();
+
+  // Charge dynamiquement toutes les commandes compilees dans dist/commands.
+  const { commandsPath, commandFiles } = getCommandFilesData();
+  for (const file of commandFiles) {
+    const filePath = path.join(commandsPath, file);
+    const { command } = require(filePath) as { command: Command };
+    client.commands.set(command.data.name, command);
+  }
+
+  await client.login(process.env.DISCORD_TOKEN);
+}
+
+main().catch((error) => {
+  console.error('❌ Échec du démarrage du bot :', error);
+  process.exit(1);
+});
 
 // Graceful shutdown
 process.on('SIGINT', async () => {

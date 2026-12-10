@@ -1,0 +1,121 @@
+import { describe, it } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+    classifyVehicleCategory,
+    classifyVelocity,
+    slugify,
+    buildCout,
+    loadFoxholeData,
+    VehicleCategory,
+    Velocite,
+    Materiau,
+} from './foxholeApi';
+
+describe('classifyVehicleCategory', () => {
+    it('classe les chars, tankettes et mechs dans TANK', () => {
+        assert.equal(classifyVehicleCategory('Assault Tank'), VehicleCategory.TANK);
+        assert.equal(classifyVehicleCategory('Tankette'), VehicleCategory.TANK);
+        assert.equal(classifyVehicleCategory('Mech'), VehicleCategory.TANK);
+        assert.equal(classifyVehicleCategory('Destroyer Tank'), VehicleCategory.TANK);
+    });
+
+    it('classe les avions et gunships dans PLANE', () => {
+        assert.equal(classifyVehicleCategory('Fighter Aircraft'), VehicleCategory.PLANE);
+        assert.equal(classifyVehicleCategory('Amphibious Scout Aircraft'), VehicleCategory.PLANE);
+        assert.equal(classifyVehicleCategory('Gunship'), VehicleCategory.PLANE);
+    });
+
+    it('classe les bateaux/navires/sous-marins dans SHIP', () => {
+        assert.equal(classifyVehicleCategory('Light Boat'), VehicleCategory.SHIP);
+        assert.equal(classifyVehicleCategory('Battleship'), VehicleCategory.SHIP);
+        assert.equal(classifyVehicleCategory('Submarine'), VehicleCategory.SHIP);
+        assert.equal(classifyVehicleCategory('Light Frigate'), VehicleCategory.SHIP);
+        assert.equal(classifyVehicleCategory('Destroyer'), VehicleCategory.SHIP);
+        assert.equal(classifyVehicleCategory('Landing Ship'), VehicleCategory.SHIP);
+    });
+
+    it('classe le reste (camions, voitures blindées, artillerie...) dans VEHICLE', () => {
+        assert.equal(classifyVehicleCategory('Truck'), VehicleCategory.VEHICLE);
+        assert.equal(classifyVehicleCategory('Armoured Car'), VehicleCategory.VEHICLE);
+        assert.equal(classifyVehicleCategory('Field Mortar'), VehicleCategory.VEHICLE);
+        // Les véhicules amphibies de débarquement restent des véhicules, pas des navires.
+        assert.equal(classifyVehicleCategory('Landing APC'), VehicleCategory.VEHICLE);
+        assert.equal(classifyVehicleCategory('Combat Car'), VehicleCategory.VEHICLE);
+    });
+});
+
+describe('classifyVelocity', () => {
+    it('retourne "Normale" quand il n\'y a aucune donnée d\'armement', () => {
+        assert.equal(classifyVelocity(undefined), Velocite.NORMALE);
+    });
+
+    it('retourne "Basse vélocité" pour les tirs en cloche (portée min-max)', () => {
+        assert.equal(classifyVelocity({ RangeMax: '100-225', VelocityMod: '', DeploymentNeeded: '' }), Velocite.BASSE);
+    });
+
+    it('retourne "Basse vélocité" quand un déploiement est nécessaire', () => {
+        assert.equal(classifyVelocity({ RangeMax: '45', VelocityMod: '', DeploymentNeeded: '1' }), Velocite.BASSE);
+    });
+
+    it('retourne "Haute vélocité" pour les variantes HV officielles', () => {
+        assert.equal(classifyVelocity({ RangeMax: '45', VelocityMod: '35', DeploymentNeeded: '' }), Velocite.HAUTE);
+    });
+
+    it('retourne "Normale" pour un tir direct standard', () => {
+        assert.equal(classifyVelocity({ RangeMax: '45', VelocityMod: '', DeploymentNeeded: '' }), Velocite.NORMALE);
+    });
+});
+
+describe('slugify', () => {
+    it('retire les accents, apostrophes et guillemets typographiques', () => {
+        assert.equal(slugify('O\'Brien V.101 Freeman'), 'o_brien_v_101_freeman');
+        assert.equal(slugify('85K-a “Spatha”'), '85k_a_spatha');
+    });
+
+    it('ne laisse pas de tiret bas en début ou fin de chaîne', () => {
+        assert.equal(slugify('R-12 - “Salus” Ambulance'), 'r_12_salus_ambulance');
+    });
+});
+
+describe('buildCout', () => {
+    it('extrait les matériaux et quantités depuis une ligne de la table Production', () => {
+        const row = {
+            Output: '40-45 “Smelter”',
+            InputItem1: 'Processed Construction Materials',
+            InputItem1Amount: '5',
+            InputItem2: 'Assembly Materials IV',
+            InputItem2Amount: '5',
+        };
+        assert.deepEqual(buildCout(row), [
+            { materiau: Materiau.MATERIAUX_CONSTRUCTION_TRAITES, quantite: 5 },
+            { materiau: Materiau.MATERIAUX_ASSEMBLAGE_4, quantite: 5 },
+        ]);
+    });
+
+    it('ignore les emplacements vides', () => {
+        const row = { Output: 'Devitt Mk. III', InputItem1: 'Refined Materials', InputItem1Amount: '120' };
+        assert.deepEqual(buildCout(row), [{ materiau: Materiau.MATERIAUX_RAFFINES, quantite: 120 }]);
+    });
+
+    it('ignore un matériau inconnu du wiki et renvoie un tableau vide si rien de reconnu', () => {
+        const row = { Output: 'X', InputItem1: 'Matériau Futur Inconnu', InputItem1Amount: '10' };
+        assert.deepEqual(buildCout(row), []);
+    });
+});
+
+describe('loadFoxholeData (repli sur cache local)', () => {
+    it('retombe sur le cache disque si l\'API est injoignable', async () => {
+        const originalFetch = global.fetch;
+        global.fetch = (async () => {
+            throw new Error('Simulated network failure');
+        }) as typeof fetch;
+
+        try {
+            const data = await loadFoxholeData();
+            assert.ok(Array.isArray(data.WARDEN_TANK));
+            assert.ok(Object.keys(data.RESISTANCE_TABLE).length > 0);
+        } finally {
+            global.fetch = originalFetch;
+        }
+    });
+});
