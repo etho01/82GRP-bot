@@ -786,6 +786,14 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 95
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 105
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 3
         }
       ]
     },
@@ -931,6 +939,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 30
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 45
         }
       ]
     },
@@ -968,6 +980,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 60
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 35
         }
       ]
     },
@@ -998,6 +1014,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 40
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 85
         }
       ]
     },
@@ -1035,6 +1055,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 65
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 70
         }
       ]
     },
@@ -1771,6 +1795,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 2
         }
       ]
     },
@@ -1870,6 +1898,10 @@
         {
           "materiau": "Matériaux d'Assemblage III",
           "quantite": 20
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 4
         }
       ]
     },
@@ -1933,6 +1965,14 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 20
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 6
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 10
         }
       ]
     },
@@ -1992,6 +2032,10 @@
         {
           "materiau": "Matériaux d'Assemblage III",
           "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 2
         }
       ]
     },
@@ -2036,6 +2080,18 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 40
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 65
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 12
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 10
         }
       ]
     },
@@ -2077,6 +2133,10 @@
         {
           "materiau": "Matériaux d'Assemblage III",
           "quantite": 30
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 4
         }
       ]
     }
@@ -3205,6 +3265,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 45
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 65
         }
       ]
     },
@@ -3242,6 +3306,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 60
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 35
         }
       ]
     },
@@ -3281,6 +3349,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 40
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 85
         }
       ]
     },
@@ -3318,6 +3390,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 65
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 70
         }
       ]
     },
@@ -3348,6 +3424,14 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 95
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 105
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 3
         }
       ]
     },
@@ -3563,6 +3647,10 @@
         {
           "materiau": "Matériaux d'Assemblage III",
           "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 2
         }
       ]
     },
@@ -3604,6 +3692,10 @@
         {
           "materiau": "Matériaux d'Assemblage III",
           "quantite": 55
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 4
         }
       ]
     },
@@ -3645,6 +3737,10 @@
         {
           "materiau": "Matériaux d'Assemblage III",
           "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 4
         }
       ]
     },
@@ -3737,6 +3833,10 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 2
         }
       ]
     },
@@ -3781,6 +3881,18 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 40
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 65
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 12
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 10
         }
       ]
     },
@@ -3811,6 +3923,14 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 20
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 6
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 10
         }
       ]
     }
@@ -4179,7 +4299,7 @@
       "name": "bms_overseer_sky_hauler",
       "label": "BMS - Overseer Sky-Hauler",
       "pv": 2600,
-      "resistance": "Inconnue",
+      "resistance": "Structure T3",
       "blindage": null,
       "armement": null,
       "cout": [
@@ -4298,6 +4418,14 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 55
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 40
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 2
         }
       ]
     },
@@ -4655,6 +4783,18 @@
         {
           "materiau": "Matériaux d'Assemblage IV",
           "quantite": 105
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 105
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 35
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 45
         }
       ]
     }
@@ -4819,6 +4959,3552 @@
       ]
     }
   ],
+  "WARDEN_STRUCTURE": [
+    {
+      "name": "deployed_cutler_foebreaker",
+      "label": "Deployed Cutler Foebreaker",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_malone_ratcatcher_mk_1",
+      "label": "Deployed Malone Ratcatcher MK.1",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_mounted_bonesaw_mk_3",
+      "label": "Deployed Mounted Bonesaw MK.3",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_war_ensign",
+      "label": "Deployed War Ensign",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "huber_exalt_150mm",
+      "label": "Huber Exalt 150mm",
+      "categorie": "DEFENSE",
+      "pv": 1250,
+      "pvRetranche": 5000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 175
+        }
+      ]
+    },
+    {
+      "name": "huber_lariat_120mm",
+      "label": "Huber Lariat 120mm",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": 3000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "huber_starbreaker_94_5mm",
+      "label": "Huber Starbreaker 94.5mm",
+      "categorie": "DEFENSE",
+      "pv": 2650,
+      "pvRetranche": 10600,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 135
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 10
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "leary_aa_70_bolas",
+      "label": "Leary AA-70 Bolas",
+      "categorie": "DEFENSE",
+      "pv": 1250,
+      "pvRetranche": 5000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 30
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 10
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 20
+        }
+      ]
+    },
+    {
+      "name": "leary_shellbore_68mm",
+      "label": "Leary Shellbore 68mm",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": 6000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "leary_snare_trap_20",
+      "label": "Leary Snare Trap 20",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": 6000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    }
+  ],
+  "COLO_STRUCTURE": [
+    {
+      "name": "50_500_thunderbolt_cannon",
+      "label": "50-500 “Thunderbolt” Cannon",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": 4000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 195
+        }
+      ]
+    },
+    {
+      "name": "dae_1b_2_serra",
+      "label": "DAE 1b-2 “Serra”",
+      "categorie": "DEFENSE",
+      "pv": 1650,
+      "pvRetranche": 6600,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "dae_1o_3_polybolos",
+      "label": "DAE 1o-3 “Polybolos”",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": 6000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "dae_2a_1_ruptura",
+      "label": "DAE 2a-1 “Ruptura”",
+      "categorie": "DEFENSE",
+      "pv": 2650,
+      "pvRetranche": 10600,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 135
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 10
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "dae_3b_2_hades_net",
+      "label": "DAE 3b-2 “Hades' Net”",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": 3000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 20
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 15
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "dae_5b_zeal",
+      "label": "DAE 5b “Zeal”",
+      "categorie": "DEFENSE",
+      "pv": 1250,
+      "pvRetranche": 5000,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 30
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 10
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 20
+        }
+      ]
+    },
+    {
+      "name": "deployed_typhon_ra_xii",
+      "label": "Deployed “Typhon” ra.XII",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_daucus_isg_iii",
+      "label": "Deployed Daucus isg.III",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_lamentum_mm_iv",
+      "label": "Deployed Lamentum mm.IV",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_legion_vexillum",
+      "label": "Deployed Legion Vexillum",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_mounted_fissura_gd_i",
+      "label": "Deployed Mounted Fissura gd.I",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    }
+  ],
+  "BOTH_STRUCTURE": [
+    {
+      "name": "a0e_9_rocket",
+      "label": "A0E-9 Rocket",
+      "categorie": "LOGISTIQUE",
+      "pv": 5000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "a0e_9_rocket_body",
+      "label": "A0E-9 Rocket Body",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction en Acier",
+          "quantite": 20
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 75
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 65
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 125
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "a0e_9_rocket_booster",
+      "label": "A0E-9 Rocket Booster",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction en Acier",
+          "quantite": 20
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 75
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 55
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 150
+        },
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "a0e_9_rocket_platform",
+      "label": "A0E-9 Rocket Platform",
+      "categorie": "PRODUCTION",
+      "pv": 5000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "a0e_9_rocket_warhead",
+      "label": "A0E-9 Rocket Warhead",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 75
+        },
+        {
+          "materiau": "Substances Instables",
+          "quantite": 165
+        },
+        {
+          "materiau": "Matériaux d'Assemblage III",
+          "quantite": 45
+        }
+      ]
+    },
+    {
+      "name": "abisme_at_99_minefield",
+      "label": "Abisme AT-99 Minefield",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": null
+    },
+    {
+      "name": "aircraft_depot",
+      "label": "Aircraft Depot",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "aircraft_hangar",
+      "label": "Aircraft Hangar",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "aircraft_maintenance_factory",
+      "label": "Aircraft Maintenance Factory",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "aircraft_runway_tier_1",
+      "label": "Aircraft Runway (Tier 1)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "aircraft_runway_tier_2",
+      "label": "Aircraft Runway (Tier 2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 20000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "ammunition_factory",
+      "label": "Ammunition Factory",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "anti_air_gun",
+      "label": "Anti-Air Gun",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "anti_tank_rifle_pillbox",
+      "label": "Anti-Tank Rifle Pillbox",
+      "categorie": "DEFENSE",
+      "pv": 800,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "artillery_garrison_tier_1",
+      "label": "Artillery Garrison (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 650,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "artillery_garrison_tier_2",
+      "label": "Artillery Garrison (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1600,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "artillery_garrison_tier_3",
+      "label": "Artillery Garrison (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3450,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 20
+        }
+      ]
+    },
+    {
+      "name": "artillery_shelter_room_tier_2",
+      "label": "Artillery Shelter Room (Tier 2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "artillery_shelter_room_tier_3",
+      "label": "Artillery Shelter Room (Tier 3)",
+      "categorie": "LOGISTIQUE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "at_gun_garrison_tier_1",
+      "label": "AT Gun Garrison (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 650,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "at_gun_garrison_tier_2",
+      "label": "AT Gun Garrison (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1600,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "at_gun_garrison_tier_3",
+      "label": "AT Gun Garrison (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3450,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 20
+        }
+      ]
+    },
+    {
+      "name": "barbed_wire",
+      "label": "Barbed Wire",
+      "categorie": "DEFENSE",
+      "pv": 0,
+      "pvRetranche": null,
+      "resistance": null,
+      "cout": [
+        {
+          "materiau": "Fil Barbelé",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "barbed_wire_fence",
+      "label": "Barbed Wire Fence",
+      "categorie": "DEFENSE",
+      "pv": 10000,
+      "pvRetranche": null,
+      "resistance": "Aucune",
+      "cout": [
+        {
+          "materiau": "Fil Barbelé",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "bms_foreman_stacker",
+      "label": "BMS Foreman Stacker",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "border_base",
+      "label": "Border Base",
+      "categorie": "BASE",
+      "pv": 2500,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "bunker_tier_1",
+      "label": "Bunker (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": null
+    },
+    {
+      "name": "bunker_tier_2",
+      "label": "Bunker (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "bunker_tier_3",
+      "label": "Bunker (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "bunker_base_tier_1",
+      "label": "Bunker Base (Tier 1)",
+      "categorie": "BASE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "bunker_base_tier_2",
+      "label": "Bunker Base (Tier 2)",
+      "categorie": "BASE",
+      "pv": 2500,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "bunker_base_tier_3",
+      "label": "Bunker Base (Tier 3)",
+      "categorie": "BASE",
+      "pv": 3500,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "bunker_corner_tier_1",
+      "label": "Bunker Corner (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": null
+    },
+    {
+      "name": "bunker_corner_tier_2",
+      "label": "Bunker Corner (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "bunker_corner_tier_3",
+      "label": "Bunker Corner (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "bunker_hearth_tier_1",
+      "label": "Bunker Hearth (Tier 1)",
+      "categorie": "LOGISTIQUE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "bunker_hearth_tier_2",
+      "label": "Bunker Hearth (Tier 2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 40
+        }
+      ]
+    },
+    {
+      "name": "bunker_hearth_tier_3",
+      "label": "Bunker Hearth (Tier 3)",
+      "categorie": "LOGISTIQUE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "bunker_ramp_tier_1",
+      "label": "Bunker Ramp (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "bunker_ramp_tier_2",
+      "label": "Bunker Ramp (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "bunker_ramp_tier_3",
+      "label": "Bunker Ramp (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "catwalk_bridge",
+      "label": "Catwalk Bridge",
+      "categorie": "LOGISTIQUE",
+      "pv": 150,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "catwalk_platform",
+      "label": "Catwalk Platform",
+      "categorie": "LOGISTIQUE",
+      "pv": 150,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "catwalk_stairs",
+      "label": "Catwalk Stairs",
+      "categorie": "LOGISTIQUE",
+      "pv": 150,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "coal_refinery",
+      "label": "Coal Refinery",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "coastal_gun",
+      "label": "Coastal Gun",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "component_mine",
+      "label": "Component Mine",
+      "categorie": "PRODUCTION",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "concrete_bridge",
+      "label": "Concrete Bridge",
+      "categorie": "LOGISTIQUE",
+      "pv": 3250,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "concrete_foundation_1x1",
+      "label": "Concrete Foundation (1x1)",
+      "categorie": "LOGISTIQUE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "concrete_foundation_1x2",
+      "label": "Concrete Foundation (1x2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "concrete_foundation_2x2",
+      "label": "Concrete Foundation (2x2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "concrete_foundation_corner_1x1",
+      "label": "Concrete Foundation Corner (1x1)",
+      "categorie": "LOGISTIQUE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "concrete_mixer",
+      "label": "Concrete Mixer",
+      "categorie": "PRODUCTION",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "construction_equipment",
+      "label": "Construction Equipment",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "construction_parts",
+      "label": "Construction Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 250
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 225
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 225
+        }
+      ]
+    },
+    {
+      "name": "construction_yard",
+      "label": "Construction Yard",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "crane_railway_track",
+      "label": "Crane Railway Track",
+      "categorie": "LOGISTIQUE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "crate_transfer_station",
+      "label": "Crate Transfer Station",
+      "categorie": "LOGISTIQUE",
+      "pv": 2200,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "crespine_netting",
+      "label": "Crespine Netting",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": null
+    },
+    {
+      "name": "crow_s_foot_minefield",
+      "label": "Crow's Foot Minefield",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": null
+    },
+    {
+      "name": "deployed_air_raid_siren",
+      "label": "Deployed Air Raid Siren",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_e680_s_rudder_lock",
+      "label": "Deployed E680-S Rudder Lock",
+      "categorie": "DEFENSE",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": null,
+      "cout": null
+    },
+    {
+      "name": "deployed_e681_b_hullbreaker_mine",
+      "label": "Deployed E681-B Hullbreaker Mine",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": null,
+      "cout": null
+    },
+    {
+      "name": "deployed_listening_kit",
+      "label": "Deployed Listening Kit",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_tripod",
+      "label": "Deployed Tripod",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "deployed_wind_sock",
+      "label": "Deployed Wind Sock",
+      "categorie": "LOGISTIQUE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Blindage T1",
+      "cout": null
+    },
+    {
+      "name": "diesel_power_plant",
+      "label": "Diesel Power Plant",
+      "categorie": "PRODUCTION",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "double_bridge",
+      "label": "Double Bridge",
+      "categorie": "LOGISTIQUE",
+      "pv": 4200,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "dragon_s_teeth",
+      "label": "Dragon's Teeth",
+      "categorie": "DEFENSE",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "dry_dock",
+      "label": "Dry Dock",
+      "categorie": "PRODUCTION",
+      "pv": 4650,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "e680_s_rudder_lock_minefield",
+      "label": "E680-S Rudder Lock Minefield",
+      "categorie": "DEFENSE",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": null
+    },
+    {
+      "name": "e681_b_hullbreaker_minefield",
+      "label": "E681-B Hullbreaker Minefield",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": null
+    },
+    {
+      "name": "emplacement_house",
+      "label": "Emplacement House",
+      "categorie": "DEFENSE",
+      "pv": 800,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "encampment",
+      "label": "Encampment",
+      "categorie": "BASE",
+      "pv": 1725,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "engine_room_tier_2",
+      "label": "Engine Room (Tier 2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "engine_room_tier_3",
+      "label": "Engine Room (Tier 3)",
+      "categorie": "LOGISTIQUE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "engineering_center",
+      "label": "Engineering Center",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "factory",
+      "label": "Factory",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "field_bridge",
+      "label": "Field Bridge",
+      "categorie": "LOGISTIQUE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Structure T2B",
+      "cout": [
+        {
+          "materiau": "Poutre Métallique",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "field_hospital",
+      "label": "Field Hospital",
+      "categorie": "BASE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "field_modification_center",
+      "label": "Field Modification Center",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "field_range",
+      "label": "Field Range",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Poutre Métallique",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "fire_pit",
+      "label": "Fire Pit",
+      "categorie": "LOGISTIQUE",
+      "pv": 400,
+      "pvRetranche": null,
+      "resistance": "Aucune",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "fire_suppression_room_tier_2",
+      "label": "Fire Suppression Room (Tier 2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "fire_suppression_room_tier_3",
+      "label": "Fire Suppression Room (Tier 3)",
+      "categorie": "LOGISTIQUE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "foundation_1x1",
+      "label": "Foundation (1x1)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Gravier",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "foundation_1x2",
+      "label": "Foundation (1x2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Gravier",
+          "quantite": 115
+        }
+      ]
+    },
+    {
+      "name": "foundation_2x2",
+      "label": "Foundation (2x2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Gravier",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "foundation_corner_1x1",
+      "label": "Foundation Corner (1x1)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Gravier",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "foxhole",
+      "label": "Foxhole",
+      "categorie": "DEFENSE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": null
+    },
+    {
+      "name": "garage",
+      "label": "Garage",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_large_tier_1",
+      "label": "Garrisoned House - Large (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_large_tier_2",
+      "label": "Garrisoned House - Large (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_large_tier_3",
+      "label": "Garrisoned House - Large (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 1200,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_medium_tier_1",
+      "label": "Garrisoned House - Medium (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_medium_tier_2",
+      "label": "Garrisoned House - Medium (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_medium_tier_3",
+      "label": "Garrisoned House - Medium (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_small_tier_1",
+      "label": "Garrisoned House - Small (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 800,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_small_tier_2",
+      "label": "Garrisoned House - Small (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 800,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "garrisoned_house_small_tier_3",
+      "label": "Garrisoned House - Small (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 800,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "gate_tier_1",
+      "label": "Gate (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "gate_tier_2",
+      "label": "Gate (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "gate_tier_3",
+      "label": "Gate (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "hospital",
+      "label": "Hospital",
+      "categorie": "BASE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "infantry_kit_factory",
+      "label": "Infantry Kit Factory",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "infantry_support_gun_pillbox",
+      "label": "Infantry Support Gun Pillbox",
+      "categorie": "DEFENSE",
+      "pv": 950,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 85
+        }
+      ]
+    },
+    {
+      "name": "intelligence_center",
+      "label": "Intelligence Center",
+      "categorie": "DEFENSE",
+      "pv": 2550,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "intelligence_center_parts",
+      "label": "Intelligence Center Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 3
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "isg_overwatch_garrison_tier_1",
+      "label": "ISG Overwatch Garrison (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 650,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "isg_overwatch_garrison_tier_2",
+      "label": "ISG Overwatch Garrison (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1400,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 175
+        }
+      ]
+    },
+    {
+      "name": "isg_overwatch_garrison_tier_3",
+      "label": "ISG Overwatch Garrison (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3250,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "keep",
+      "label": "Keep",
+      "categorie": "BASE",
+      "pv": 3500,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "large_assembly_station",
+      "label": "Large Assembly Station",
+      "categorie": "PRODUCTION",
+      "pv": 2700,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "large_structure_foundation",
+      "label": "Large Structure Foundation",
+      "categorie": "LOGISTIQUE",
+      "pv": 2550,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "liquid_container",
+      "label": "Liquid Container",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "liquid_silo",
+      "label": "Liquid Silo",
+      "categorie": "LOGISTIQUE",
+      "pv": 900,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Tuyau",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "liquid_transfer_station",
+      "label": "Liquid Transfer Station",
+      "categorie": "LOGISTIQUE",
+      "pv": 2200,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "long_bridge",
+      "label": "Long Bridge",
+      "categorie": "LOGISTIQUE",
+      "pv": 7000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 350
+        }
+      ]
+    },
+    {
+      "name": "machine_gun_garrison_tier_1",
+      "label": "Machine Gun Garrison (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 900,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "machine_gun_garrison_tier_2",
+      "label": "Machine Gun Garrison (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 2250,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "machine_gun_garrison_tier_3",
+      "label": "Machine Gun Garrison (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 4050,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "machine_gun_pillbox",
+      "label": "Machine Gun Pillbox",
+      "categorie": "DEFENSE",
+      "pv": 650,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "magic_box",
+      "label": "Magic Box",
+      "categorie": "LOGISTIQUE",
+      "pv": 400,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "maintenance_tunnel",
+      "label": "Maintenance Tunnel",
+      "categorie": "LOGISTIQUE",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "mass_production_factory",
+      "label": "Mass Production Factory",
+      "categorie": "PRODUCTION",
+      "pv": 6500,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "material_pallet",
+      "label": "Material Pallet",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "material_transfer_station",
+      "label": "Material Transfer Station",
+      "categorie": "LOGISTIQUE",
+      "pv": 2200,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "materials_factory",
+      "label": "Materials Factory",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "medical_room_tier_1",
+      "label": "Medical Room (Tier 1)",
+      "categorie": "BASE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "medical_room_tier_2",
+      "label": "Medical Room (Tier 2)",
+      "categorie": "BASE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "medical_room_tier_3",
+      "label": "Medical Room (Tier 3)",
+      "categorie": "BASE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "metalworks_factory",
+      "label": "Metalworks Factory",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "naval_hull_segments",
+      "label": "Naval Hull Segments",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 60
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 2
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 2
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 10
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 4
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 4
+        }
+      ]
+    },
+    {
+      "name": "naval_shell_plating",
+      "label": "Naval Shell Plating",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 1
+        }
+      ]
+    },
+    {
+      "name": "naval_turbine_components",
+      "label": "Naval Turbine Components",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux d'Assemblage V",
+          "quantite": 20
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 20
+        }
+      ]
+    },
+    {
+      "name": "navy_pier",
+      "label": "Navy Pier",
+      "categorie": "LOGISTIQUE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Structure T2B",
+      "cout": [
+        {
+          "materiau": "Poutre Métallique",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "observation_bunker_tier_1",
+      "label": "Observation Bunker (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "observation_bunker_tier_2",
+      "label": "Observation Bunker (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1600,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "observation_bunker_tier_3",
+      "label": "Observation Bunker (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3450,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "observation_tower",
+      "label": "Observation Tower",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "offshore_platform",
+      "label": "Offshore Platform",
+      "categorie": "PRODUCTION",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "oil_refinery",
+      "label": "Oil Refinery",
+      "categorie": "PRODUCTION",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "oil_well",
+      "label": "Oil Well",
+      "categorie": "PRODUCTION",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "pipe_transfer_point",
+      "label": "Pipe (Transfer Point)",
+      "categorie": "LOGISTIQUE",
+      "pv": 350,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Tuyau",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "pipeline",
+      "label": "Pipeline",
+      "categorie": "LOGISTIQUE",
+      "pv": 350,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Tuyau",
+          "quantite": 1
+        }
+      ]
+    },
+    {
+      "name": "pipeline_overhead",
+      "label": "Pipeline (Overhead)",
+      "categorie": "LOGISTIQUE",
+      "pv": 350,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Tuyau",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "pipeline_underground",
+      "label": "Pipeline (Underground)",
+      "categorie": "LOGISTIQUE",
+      "pv": 350,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Tuyau",
+          "quantite": 6
+        }
+      ]
+    },
+    {
+      "name": "pipeline_valve",
+      "label": "Pipeline Valve",
+      "categorie": "LOGISTIQUE",
+      "pv": 350,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Tuyau",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "post_office_tier_1",
+      "label": "Post Office (Tier 1)",
+      "categorie": "BASE",
+      "pv": 7000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "post_office_tier_2",
+      "label": "Post Office (Tier 2)",
+      "categorie": "BASE",
+      "pv": 7000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "post_office_tier_3",
+      "label": "Post Office (Tier 3)",
+      "categorie": "BASE",
+      "pv": 7000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "power_pole",
+      "label": "Power Pole",
+      "categorie": "LOGISTIQUE",
+      "pv": 250,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 20
+        }
+      ]
+    },
+    {
+      "name": "power_station",
+      "label": "Power Station",
+      "categorie": "PRODUCTION",
+      "pv": 2400,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "power_switch",
+      "label": "Power Switch",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "prepared_minefield",
+      "label": "Prepared Minefield",
+      "categorie": "DEFENSE",
+      "pv": 150,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": null
+    },
+    {
+      "name": "provisional_road",
+      "label": "Provisional Road",
+      "categorie": "LOGISTIQUE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Gravier",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "radar_bunker_tier_1",
+      "label": "Radar Bunker (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "radar_bunker_tier_2",
+      "label": "Radar Bunker (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1600,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "radar_bunker_tier_3",
+      "label": "Radar Bunker (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3450,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "railway_track",
+      "label": "Railway Track",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "railway_track_biarc",
+      "label": "Railway Track (Biarc)",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "railway_track_foundation",
+      "label": "Railway Track (Foundation)",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "railway_track_town",
+      "label": "Railway Track (Town)",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "refinery",
+      "label": "Refinery",
+      "categorie": "PRODUCTION",
+      "pv": 2700,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "relic_base_large",
+      "label": "Relic Base (Large)",
+      "categorie": "BASE",
+      "pv": 5850,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "relic_base_medium",
+      "label": "Relic Base (Medium)",
+      "categorie": "BASE",
+      "pv": 5150,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "relic_base_small",
+      "label": "Relic Base (Small)",
+      "categorie": "BASE",
+      "pv": 4450,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "resource_container",
+      "label": "Resource Container",
+      "categorie": "LOGISTIQUE",
+      "pv": 600,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "resource_transfer_station",
+      "label": "Resource Transfer Station",
+      "categorie": "LOGISTIQUE",
+      "pv": 2200,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "rifle_garrison_tier_1",
+      "label": "Rifle Garrison (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 750,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "rifle_garrison_tier_2",
+      "label": "Rifle Garrison (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "rifle_garrison_tier_3",
+      "label": "Rifle Garrison (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "rifle_pillbox",
+      "label": "Rifle Pillbox",
+      "categorie": "DEFENSE",
+      "pv": 400,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "safe_house_tier_1",
+      "label": "Safe House (Tier 1)",
+      "categorie": "BASE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "safe_house_tier_2",
+      "label": "Safe House (Tier 2)",
+      "categorie": "BASE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "safe_house_tier_3",
+      "label": "Safe House (Tier 3)",
+      "categorie": "BASE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "salvage_mine",
+      "label": "Salvage Mine",
+      "categorie": "PRODUCTION",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "sandbag_cover",
+      "label": "Sandbag Cover",
+      "categorie": "DEFENSE",
+      "pv": 700,
+      "pvRetranche": null,
+      "resistance": "Structure T2B",
+      "cout": [
+        {
+          "materiau": "Sac de Sable",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "sandbag_wall",
+      "label": "Sandbag Wall",
+      "categorie": "DEFENSE",
+      "pv": 1600,
+      "pvRetranche": null,
+      "resistance": "Structure T2B",
+      "cout": [
+        {
+          "materiau": "Sac de Sable",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "sc_3_aerial_interceptor_array",
+      "label": "SC-3 Aerial Interceptor Array",
+      "categorie": "DEFENSE",
+      "pv": 2550,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "sc_3_aerial_interceptor_array_parts",
+      "label": "SC-3 Aerial Interceptor Array Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 50
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 3
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "school_tier_1",
+      "label": "School (Tier 1)",
+      "categorie": "BASE",
+      "pv": 5000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "school_tier_2",
+      "label": "School (Tier 2)",
+      "categorie": "BASE",
+      "pv": 5000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "school_tier_3",
+      "label": "School (Tier 3)",
+      "categorie": "BASE",
+      "pv": 5000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "seaport",
+      "label": "Seaport",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "shippable_crate",
+      "label": "Shippable Crate",
+      "categorie": "LOGISTIQUE",
+      "pv": 800,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": null
+    },
+    {
+      "name": "shipping_container",
+      "label": "Shipping Container",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "shipyard",
+      "label": "Shipyard",
+      "categorie": "PRODUCTION",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "small_assembly_station",
+      "label": "Small Assembly Station",
+      "categorie": "PRODUCTION",
+      "pv": 3600,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "small_gauge_railway_track",
+      "label": "Small Gauge Railway Track",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "small_gauge_railway_track_biarc",
+      "label": "Small Gauge Railway Track (Biarc)",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "small_gauge_railway_track_foundation",
+      "label": "Small Gauge Railway Track (Foundation)",
+      "categorie": "LOGISTIQUE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T3B",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "stationary_crane",
+      "label": "Stationary Crane",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "stationary_harvester_coal",
+      "label": "Stationary Harvester (Coal)",
+      "categorie": "PRODUCTION",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 175
+        }
+      ]
+    },
+    {
+      "name": "stationary_harvester_components",
+      "label": "Stationary Harvester (Components)",
+      "categorie": "PRODUCTION",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 45
+        }
+      ]
+    },
+    {
+      "name": "stationary_harvester_salvage",
+      "label": "Stationary Harvester (Salvage)",
+      "categorie": "PRODUCTION",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "stationary_harvester_sulfur",
+      "label": "Stationary Harvester (Sulfur)",
+      "categorie": "PRODUCTION",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 45
+        }
+      ]
+    },
+    {
+      "name": "storage_box",
+      "label": "Storage Box",
+      "categorie": "LOGISTIQUE",
+      "pv": 400,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "storage_depot",
+      "label": "Storage Depot",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 400
+        }
+      ]
+    },
+    {
+      "name": "storage_room_tier_2",
+      "label": "Storage Room (Tier 2)",
+      "categorie": "LOGISTIQUE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "storage_room_tier_3",
+      "label": "Storage Room (Tier 3)",
+      "categorie": "LOGISTIQUE",
+      "pv": 3750,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "storm_cannon",
+      "label": "Storm Cannon",
+      "categorie": "DEFENSE",
+      "pv": 2550,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "storm_cannon_parts",
+      "label": "Storm Cannon Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 300
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 20
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 45
+        }
+      ]
+    },
+    {
+      "name": "structure_parts",
+      "label": "Structure Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 50
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 40
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "sulfur_mine",
+      "label": "Sulfur Mine",
+      "categorie": "PRODUCTION",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "tank_trap",
+      "label": "Tank Trap",
+      "categorie": "DEFENSE",
+      "pv": 2000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Poutre Métallique",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "town_center_tier_1",
+      "label": "Town Center (Tier 1)",
+      "categorie": "BASE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "town_center_tier_2",
+      "label": "Town Center (Tier 2)",
+      "categorie": "BASE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "town_center_tier_3",
+      "label": "Town Center (Tier 3)",
+      "categorie": "BASE",
+      "pv": 4000,
+      "pvRetranche": null,
+      "resistance": "Maison de garnison T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "train_bridge_long",
+      "label": "Train Bridge (Long)",
+      "categorie": "LOGISTIQUE",
+      "pv": 4060,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "train_bridge_short",
+      "label": "Train Bridge (Short)",
+      "categorie": "LOGISTIQUE",
+      "pv": 3250,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    },
+    {
+      "name": "trench_tier_1",
+      "label": "Trench (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": null
+    },
+    {
+      "name": "trench_tier_2",
+      "label": "Trench (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "trench_tier_3",
+      "label": "Trench (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "trench_connector_tier_1",
+      "label": "Trench Connector (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": null
+    },
+    {
+      "name": "trench_connector_tier_2",
+      "label": "Trench Connector (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "trench_connector_tier_3",
+      "label": "Trench Connector (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "trench_emplacement_tier_1",
+      "label": "Trench Emplacement (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": null
+    },
+    {
+      "name": "trench_emplacement_tier_2",
+      "label": "Trench Emplacement (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "trench_emplacement_tier_3",
+      "label": "Trench Emplacement (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "trench_intersection_tier_1",
+      "label": "Trench Intersection (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 1500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": null
+    },
+    {
+      "name": "trench_intersection_tier_2",
+      "label": "Trench Intersection (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1850,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "trench_intersection_tier_3",
+      "label": "Trench Intersection (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3500,
+      "pvRetranche": null,
+      "resistance": "Tranchée",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "two_tier_bridge",
+      "label": "Two Tier Bridge",
+      "categorie": "LOGISTIQUE",
+      "pv": 5600,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 300
+        }
+      ]
+    },
+    {
+      "name": "underground_fortress",
+      "label": "Underground Fortress",
+      "categorie": "BASE",
+      "pv": 10000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "underground_fortress_parts",
+      "label": "Underground Fortress Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 200
+        },
+        {
+          "materiau": "Alliages Rares",
+          "quantite": 5
+        },
+        {
+          "materiau": "Bouclier Thermique",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "wall_tier_1",
+      "label": "Wall (Tier 1)",
+      "categorie": "DEFENSE",
+      "pv": 500,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "wall_tier_2",
+      "label": "Wall (Tier 2)",
+      "categorie": "DEFENSE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 30
+        }
+      ]
+    },
+    {
+      "name": "wall_tier_3",
+      "label": "Wall (Tier 3)",
+      "categorie": "DEFENSE",
+      "pv": 3000,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": [
+        {
+          "materiau": "Matériaux en Béton",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "watch_tower",
+      "label": "Watch Tower",
+      "categorie": "DEFENSE",
+      "pv": 350,
+      "pvRetranche": null,
+      "resistance": "Structure T1",
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "water_pump",
+      "label": "Water Pump",
+      "categorie": "PRODUCTION",
+      "pv": 850,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "weather_station",
+      "label": "Weather Station",
+      "categorie": "DEFENSE",
+      "pv": 2550,
+      "pvRetranche": null,
+      "resistance": "Structure T3",
+      "cout": null
+    },
+    {
+      "name": "weather_station_parts",
+      "label": "Weather Station Parts",
+      "categorie": "LOGISTIQUE",
+      "pv": 1000,
+      "pvRetranche": null,
+      "resistance": "Structure T2",
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 150
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 150
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 150
+        }
+      ]
+    }
+  ],
   "RESISTANCE_TABLE": {
     "Véhicule léger": {
       "Explosif anti-char": 25,
@@ -4959,7 +8645,187 @@
       "Gaz toxique": 100,
       "Éclats": 66,
       "Fumée": 100
+    },
+    "Structure T1": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 75,
+      "Bombe à haut-explosif": 25,
+      "Démolition": 0,
+      "Explosif": 25,
+      "Extincteur": 100,
+      "Feu": 20,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 95,
+      "Haut-explosif": 25,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 25,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Structure T2": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 75,
+      "Bombe à haut-explosif": 35,
+      "Démolition": 0,
+      "Explosif": 35,
+      "Extincteur": 100,
+      "Feu": 40,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 35,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 35,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Structure T2B": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 87,
+      "Bombe à haut-explosif": 75,
+      "Démolition": 0,
+      "Explosif": 75,
+      "Extincteur": 100,
+      "Feu": 40,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 75,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 50,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Structure T3": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 93,
+      "Bombe à haut-explosif": 75,
+      "Démolition": 0,
+      "Explosif": 75,
+      "Extincteur": 100,
+      "Feu": 95,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 75,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 75,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Structure T3B": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 95,
+      "Bombe à haut-explosif": 50,
+      "Démolition": 0,
+      "Explosif": 93,
+      "Extincteur": 100,
+      "Feu": 95,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 50,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 93,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Maison de garnison T1": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 75,
+      "Bombe à haut-explosif": 20,
+      "Démolition": 0,
+      "Explosif": 60,
+      "Extincteur": 100,
+      "Feu": 20,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 20,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 20,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Maison de garnison T2": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 85,
+      "Bombe à haut-explosif": 60,
+      "Démolition": 0,
+      "Explosif": 80,
+      "Extincteur": 100,
+      "Feu": 40,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 60,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 60,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Maison de garnison T3": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 93,
+      "Bombe à haut-explosif": 90,
+      "Démolition": 0,
+      "Explosif": 90,
+      "Extincteur": 100,
+      "Feu": 60,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 90,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 90,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
+    },
+    "Tranchée": {
+      "Explosif anti-char": 100,
+      "Cinétique anti-char": 100,
+      "Perforant": 93,
+      "Bombe à haut-explosif": 97,
+      "Démolition": 0,
+      "Explosif": 75,
+      "Extincteur": 100,
+      "Feu": 95,
+      "Fusée éclairante": 100,
+      "Cinétique lourd": 100,
+      "Haut-explosif": 97,
+      "Incendiaire": 100,
+      "Haut-explosif incendiaire": 95,
+      "Cinétique léger": 100,
+      "Mêlée": 100,
+      "Gaz toxique": 100,
+      "Éclats": 100,
+      "Fumée": 100
     }
   },
-  "fetchedAt": "2026-12-10T13:55:19.873Z"
+  "fetchedAt": "2026-12-10T14:17:14.644Z"
 }

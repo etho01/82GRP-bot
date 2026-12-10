@@ -30,6 +30,18 @@ export interface VehicleData {
     cout: CoutMateriau[] | null;
 }
 
+export interface StructureData {
+    name: string;
+    label: string;
+    categorie: StructureCategory;
+    pv: number | null;
+    // PV une fois retranché (seulement pour les structures transportables, ex: canons), sinon null
+    pvRetranche: number | null;
+    resistance: Resistance | null;
+    // Coût de construction (matériaux nécessaires), null si inconnu du wiki
+    cout: CoutMateriau[] | null;
+}
+
 export interface FoxholeData {
     WARDEN_VEHICLE: VehicleData[];
     WARDEN_TANK: VehicleData[];
@@ -44,6 +56,10 @@ export interface FoxholeData {
     BOTH_TANK: VehicleData[];
     BOTH_PLANE: VehicleData[];
     BOTH_SHIP: VehicleData[];
+    // Bâtiments / structures (défenses, bases, usines, logistique...)
+    WARDEN_STRUCTURE: StructureData[];
+    COLO_STRUCTURE: StructureData[];
+    BOTH_STRUCTURE: StructureData[];
     // Pourcentage de dégâts en moins par type de dégât, selon le type de blindage (clé = VehicleData.resistance)
     RESISTANCE_TABLE: Record<Resistance, Record<DamageType, number>>;
     fetchedAt: string;
@@ -74,6 +90,15 @@ export enum Resistance {
     COQUE_T2 = 'Coque T2',
     COQUE_LOURDE_T1 = 'Coque lourde T1',
     BLINDAGE_AERONEF = 'Blindage aéronef',
+    STRUCTURE_T1 = 'Structure T1',
+    STRUCTURE_T2 = 'Structure T2',
+    STRUCTURE_T2B = 'Structure T2B',
+    STRUCTURE_T3 = 'Structure T3',
+    STRUCTURE_T3B = 'Structure T3B',
+    GARNISON_T1 = 'Maison de garnison T1',
+    GARNISON_T2 = 'Maison de garnison T2',
+    GARNISON_T3 = 'Maison de garnison T3',
+    TRANCHEE = 'Tranchée',
     AUCUNE = 'Aucune',
     // Type de blindage du wiki non reconnu (ex: nouveau contenu pas encore mappé)
     INCONNUE = 'Inconnue',
@@ -123,6 +148,24 @@ export enum Materiau {
     SEGMENTS_COQUE_NAVALE = 'Segments de Coque Navale',
     BLINDAGE_COQUE_NAVALE = 'Blindage de Coque Navale',
     TURBINE_NAVALE = 'Composants de Turbine Navale',
+    MATERIAUX_ASSEMBLAGE_5 = "Matériaux d'Assemblage V",
+    MATERIAUX_BETON = 'Matériaux en Béton',
+    ALLIAGES_RARES = 'Alliages Rares',
+    BOUCLIER_THERMIQUE = 'Bouclier Thermique',
+    SUBSTANCES_INSTABLES = 'Substances Instables',
+    GRAVIER = 'Gravier',
+    POUTRE_METALLIQUE = 'Poutre Métallique',
+    TUYAU = 'Tuyau',
+    SAC_DE_SABLE = 'Sac de Sable',
+    FIL_BARBELE = 'Fil Barbelé',
+}
+
+// Catégorie du bot dans laquelle un bâtiment est classé, d'après son "type" du wiki
+export enum StructureCategory {
+    DEFENSE = 'DEFENSE',
+    BASE = 'BASE',
+    PRODUCTION = 'PRODUCTION',
+    LOGISTIQUE = 'LOGISTIQUE',
 }
 
 type CargoRow = Record<string, string>;
@@ -173,6 +216,15 @@ const ARMOUR_LABELS: Record<string, Resistance> = {
     Tier2Ship: Resistance.COQUE_T2,
     Tier1LargeShip: Resistance.COQUE_LOURDE_T1,
     Tier1Aircraft: Resistance.BLINDAGE_AERONEF,
+    Tier1Structure: Resistance.STRUCTURE_T1,
+    Tier2Structure: Resistance.STRUCTURE_T2,
+    Tier2BStructure: Resistance.STRUCTURE_T2B,
+    Tier3Structure: Resistance.STRUCTURE_T3,
+    Tier3BStructure: Resistance.STRUCTURE_T3B,
+    Tier1GarrisonHouse: Resistance.GARNISON_T1,
+    Tier2GarrisonHouse: Resistance.GARNISON_T2,
+    Tier3GarrisonHouse: Resistance.GARNISON_T3,
+    Trench: Resistance.TRANCHEE,
 };
 
 const DAMAGE_TYPE_FR: Record<string, DamageType> = {
@@ -205,6 +257,15 @@ const TIER_COLUMNS: [string, Resistance][] = [
     ['Tier2Ship', Resistance.COQUE_T2],
     ['Tier1LargeShip', Resistance.COQUE_LOURDE_T1],
     ['Tier1Aircraft', Resistance.BLINDAGE_AERONEF],
+    ['Tier1Structure', Resistance.STRUCTURE_T1],
+    ['Tier2Structure', Resistance.STRUCTURE_T2],
+    ['Tier2BStructure', Resistance.STRUCTURE_T2B],
+    ['Tier3Structure', Resistance.STRUCTURE_T3],
+    ['Tier3BStructure', Resistance.STRUCTURE_T3B],
+    ['Tier1GarrisonHouse', Resistance.GARNISON_T1],
+    ['Tier2GarrisonHouse', Resistance.GARNISON_T2],
+    ['Tier3GarrisonHouse', Resistance.GARNISON_T3],
+    ['Trench', Resistance.TRANCHEE],
 ];
 
 const MATERIAU_FR: Record<string, Materiau> = {
@@ -221,6 +282,16 @@ const MATERIAU_FR: Record<string, Materiau> = {
     'Naval Hull Segments': Materiau.SEGMENTS_COQUE_NAVALE,
     'Naval Shell Plating': Materiau.BLINDAGE_COQUE_NAVALE,
     'Naval Turbine Components': Materiau.TURBINE_NAVALE,
+    'Assembly Materials V': Materiau.MATERIAUX_ASSEMBLAGE_5,
+    'Concrete Materials': Materiau.MATERIAUX_BETON,
+    'Rare Alloys': Materiau.ALLIAGES_RARES,
+    'Thermal Shielding': Materiau.BOUCLIER_THERMIQUE,
+    'Unstable Substances': Materiau.SUBSTANCES_INSTABLES,
+    'Gravel': Materiau.GRAVIER,
+    'Metal Beam': Materiau.POUTRE_METALLIQUE,
+    'Pipe': Materiau.TUYAU,
+    'Sandbag': Materiau.SAC_DE_SABLE,
+    'Barbed Wire': Materiau.FIL_BARBELE,
 };
 
 const COUT_INPUT_SLOTS = ['1', '2', '3', '4', '5', '6'];
@@ -267,6 +338,24 @@ export function buildCout(row: CargoRow): CoutMateriau[] {
     return cout;
 }
 
+// Classe un bâtiment du wiki (champ "type") dans une des 4 catégories du bot.
+export function classifyStructureCategory(type: string): StructureCategory {
+    const t = type.toLowerCase();
+    if (t.includes('defense') || t.includes('charge')) return StructureCategory.DEFENSE;
+    if (t.includes('base') || t.includes('spawn')) return StructureCategory.BASE;
+    if (t.includes('production') || t.includes('harvester')) return StructureCategory.PRODUCTION;
+    return StructureCategory.LOGISTIQUE;
+}
+
+// Coût d'un bâtiment construit au marteau (champs "build material" / "build amount" de la
+// table "structures"). Un bâtiment sans matériau (ex: tranchée T1 creusée à la pelle) renvoie [].
+export function buildStructureCout(row: CargoRow): CoutMateriau[] {
+    const materiau = MATERIAU_FR[row['build material']];
+    const quantite = parseInt(row['build amount'], 10);
+    if (!materiau || !quantite) return [];
+    return [{ materiau, quantite }];
+}
+
 async function fetchFoxholeData(): Promise<FoxholeData> {
     const vehicleFields = [
         'name', 'faction', 'type', 'vehicle_hp', 'armour_type', 'armour_hp',
@@ -278,11 +367,15 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
 
     const costFields = ['Output', ...COUT_INPUT_SLOTS.flatMap(n => [`InputItem${n}`, `InputItem${n}Amount`])].join(',');
 
-    const [vehicleRows, armamentRows, damageRows, costRows] = await Promise.all([
+    const structureFields = 'name,faction,type,status,structure_hp,structure_hp_entrenched,armour_type,build_material,build_amount';
+
+    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows] = await Promise.all([
         fetchAllCargo('vehicles', vehicleFields),
         fetchAllCargo('armament2', 'parent_name,ArmamentName,RangeMax,VelocityMod,DeploymentNeeded'),
         fetchAllCargo('damagetypes', ['name', ...TIER_COLUMNS.map(([col]) => col)].join(',')),
         fetchAllCargo('Production', costFields, { where: 'OutputType="vehicle"' }),
+        fetchAllCargo('structures', structureFields),
+        fetchAllCargo('Production', costFields, { where: 'OutputType="structure"' }),
     ]);
 
     const velocityByKey = new Map<string, CargoRow>();
@@ -360,6 +453,42 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         });
     }
 
+    // Structures transportables (canons, conteneurs, pièces...) : coût issu de la table "Production"
+    const costByStructure = new Map<string, CoutMateriau[]>();
+    for (const row of structureCostRows) {
+        if (costByStructure.has(row.Output)) continue;
+        const cout = buildCout(row);
+        if (cout.length) costByStructure.set(row.Output, cout);
+    }
+
+    const structures: Record<Faction, StructureData[]> = {
+        [Faction.WARDEN]: [], [Faction.COLONIAL]: [], [Faction.BOTH]: [],
+    };
+
+    // Les slugs sont partagés avec les véhicules : ils cohabitent dans les mêmes listes d'actions.
+    for (const s of structureRows) {
+        const faction = s.faction;
+        if (faction !== Faction.WARDEN && faction !== Faction.COLONIAL && faction !== Faction.BOTH) continue;
+        if (s.status === 'Unavailable') continue; // structure retirée du jeu
+        if (!s['structure hp']) continue; // exclut les entrées sans donnée (champs de ressources...)
+
+        let slug = slugify(s.name);
+        if (usedSlugs.has(slug)) slug = `${slug}_structure`;
+        usedSlugs.add(slug);
+
+        const cout = costByStructure.get(s.name) ?? buildStructureCout(s);
+
+        structures[faction].push({
+            name: slug,
+            label: s.name,
+            categorie: classifyStructureCategory(s.type || ''),
+            pv: parseInt(s['structure hp'], 10),
+            pvRetranche: s['structure hp entrenched'] ? parseInt(s['structure hp entrenched'], 10) : null,
+            resistance: s['armour type'] ? (ARMOUR_LABELS[s['armour type']] ?? Resistance.INCONNUE) : null,
+            cout: cout.length ? cout : null,
+        });
+    }
+
     return {
         WARDEN_VEHICLE: categories.WARDEN_VEHICLE,
         WARDEN_TANK: categories.WARDEN_TANK,
@@ -373,6 +502,9 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         BOTH_TANK: categories.BOTH_TANK,
         BOTH_PLANE: categories.BOTH_PLANE,
         BOTH_SHIP: categories.BOTH_SHIP,
+        WARDEN_STRUCTURE: structures[Faction.WARDEN],
+        COLO_STRUCTURE: structures[Faction.COLONIAL],
+        BOTH_STRUCTURE: structures[Faction.BOTH],
         RESISTANCE_TABLE: resistanceTable,
         fetchedAt: new Date().toISOString(),
     };

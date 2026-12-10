@@ -5,6 +5,9 @@ import {
     classifyVelocity,
     slugify,
     buildCout,
+    buildStructureCout,
+    classifyStructureCategory,
+    StructureCategory,
     loadFoxholeData,
     VehicleCategory,
     Velocite,
@@ -100,6 +103,45 @@ describe('buildCout', () => {
     it('ignore un matériau inconnu du wiki et renvoie un tableau vide si rien de reconnu', () => {
         const row = { Output: 'X', InputItem1: 'Matériau Futur Inconnu', InputItem1Amount: '10' };
         assert.deepEqual(buildCout(row), []);
+    });
+});
+
+describe('classifyStructureCategory', () => {
+    it('classe les défenses (y compris charges déployées) dans DEFENSE', () => {
+        assert.equal(classifyStructureCategory('Automated Defense'), StructureCategory.DEFENSE);
+        assert.equal(classifyStructureCategory('Player Manned Defense'), StructureCategory.DEFENSE);
+        assert.equal(classifyStructureCategory('Passive Defense'), StructureCategory.DEFENSE);
+        assert.equal(classifyStructureCategory('Deployed Charge'), StructureCategory.DEFENSE);
+    });
+
+    it('classe les bases dans BASE', () => {
+        assert.equal(classifyStructureCategory('Forward Base'), StructureCategory.BASE);
+        assert.equal(classifyStructureCategory('Home Base'), StructureCategory.BASE);
+        assert.equal(classifyStructureCategory('Medical Base'), StructureCategory.BASE);
+    });
+
+    it('classe les usines et collecteurs dans PRODUCTION', () => {
+        assert.equal(classifyStructureCategory('Production'), StructureCategory.PRODUCTION);
+        assert.equal(classifyStructureCategory('Resource Harvester'), StructureCategory.PRODUCTION);
+    });
+
+    it('classe le reste (stockage, ponts, utilitaires...) dans LOGISTIQUE', () => {
+        assert.equal(classifyStructureCategory('Storage'), StructureCategory.LOGISTIQUE);
+        assert.equal(classifyStructureCategory('Bridge'), StructureCategory.LOGISTIQUE);
+        assert.equal(classifyStructureCategory('Utility'), StructureCategory.LOGISTIQUE);
+    });
+});
+
+describe('buildStructureCout', () => {
+    it('extrait le matériau et la quantité de construction', () => {
+        assert.deepEqual(
+            buildStructureCout({ 'build material': 'Concrete Materials', 'build amount': '15' }),
+            [{ materiau: Materiau.MATERIAUX_BETON, quantite: 15 }],
+        );
+    });
+
+    it('renvoie un tableau vide sans matériau (ex: tranchée creusée à la pelle)', () => {
+        assert.deepEqual(buildStructureCout({ 'build material': '', 'build amount': '75' }), []);
     });
 });
 

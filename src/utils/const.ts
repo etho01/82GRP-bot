@@ -1,4 +1,4 @@
-import { loadFoxholeData, VehicleData, Resistance, DamageType } from './foxholeApi';
+import { loadFoxholeData, VehicleData, StructureData, StructureCategory, Resistance, DamageType } from './foxholeApi';
 
 const COMMANDS_DIR = '../commands';
 
@@ -32,18 +32,10 @@ export const getDamageResistance = (armorType: Resistance, damageType: DamageTyp
 
 
 
-const FRONT_STRUCTURE: Element[] = [
-  { name: "reliq", label: "Base_Relique" },
-  { name: "bob", label: "Base bunker" },
-  { name: "pattern", label: "Pattern" },
-  { name: "pillbox", label: "Pillbox" }
-];
 
 const BACK_STRUCTURE: Element[] = [
   { name: "facility", label: "Bâtiment Usine" }
 ];
-
-const STRUCTURE = [...FRONT_STRUCTURE, ...BACK_STRUCTURE];
 
 const RESOURCE: Element[] = [
   { name: "salvagex1500", label: "salvage x1500" },
@@ -88,7 +80,26 @@ const ACTIONS_LIST: Action = {
     subActions: [],
 };
 
-const updateNameActionsList = (action: Action, parentName = ''): Action => {
+const STRUCTURE_CATEGORY_LABELS: Record<StructureCategory, string> = {
+    [StructureCategory.DEFENSE]: 'Bâtiments - Défense',
+    [StructureCategory.BASE]: 'Bâtiments - Base',
+    [StructureCategory.PRODUCTION]: 'Bâtiments - Production',
+    [StructureCategory.LOGISTIQUE]: 'Bâtiments - Logistique',
+};
+
+// Regroupe les bâtiments du wiki en un sous-menu par catégorie (sinon la liste serait trop longue).
+// Les catégories vides ne sont pas ajoutées.
+const groupStructures = (structures: StructureData[], categories: StructureCategory[]): Action[] =>
+    categories
+        .map(categorie => ({
+            name: `bat_${categorie.toLowerCase()}`,
+            label: STRUCTURE_CATEGORY_LABELS[categorie],
+            description: STRUCTURE_CATEGORY_LABELS[categorie],
+            subActions: structures.filter(s => s.categorie === categorie),
+        }))
+        .filter(group => group.subActions.length > 0);
+
+const updateNameActionsList =(action: Action, parentName = ''): Action => {
     const updatedName = parentName ? `${parentName}.${action.name}` : action.name;
 
     return {
@@ -116,6 +127,15 @@ export const initConst = async (): Promise<void> => {
     const VEHICLE: VehicleData[] = [...WARDEN_VEHICLE, ...COLO_VEHICLE, ...BOTH_VEHICLE];
     const ALL_UNITS: VehicleData[] = [...PLANE, ...TANK, ...SHIP, ...VEHICLE];
 
+    // "?? []" : un ancien cache disque (antérieur à l'ajout des bâtiments) n'a pas ces listes
+    const WARDEN_STRUCTURE = data.WARDEN_STRUCTURE ?? [];
+    const COLO_STRUCTURE = data.COLO_STRUCTURE ?? [];
+    const BOTH_STRUCTURE = data.BOTH_STRUCTURE ?? [];
+    const ALL_STRUCTURES: StructureData[] = [...WARDEN_STRUCTURE, ...COLO_STRUCTURE, ...BOTH_STRUCTURE];
+    // Bâtiments constructibles par le régiment (Colonial + neutres), comme pour "Fabriquer"
+    const OWN_STRUCTURES: StructureData[] = [...COLO_STRUCTURE, ...BOTH_STRUCTURE];
+    const ALL_CATEGORIES = Object.values(StructureCategory);
+
     const tree: Action = {
         description: 'Actions',
         name: '',
@@ -131,7 +151,7 @@ export const initConst = async (): Promise<void> => {
                         label: 'Éliminer',
                         description: 'Éliminer',
                         typeAction: typeAction.ACTION_KILL,
-                        subActions: [...ALL_UNITS, ...STRUCTURE]
+                        subActions: [...ALL_UNITS, ...groupStructures(ALL_STRUCTURES, ALL_CATEGORIES)]
                     },
                     {
                         name: 'steel',
@@ -145,7 +165,7 @@ export const initConst = async (): Promise<void> => {
                         label: 'Construire',
                         description: 'Construire',
                         typeAction: typeAction.ACTION_BUILD,
-                        subActions: [...FRONT_STRUCTURE]
+                        subActions: [...groupStructures(OWN_STRUCTURES, [StructureCategory.DEFENSE, StructureCategory.BASE])]
                     }
                 ]
             },
@@ -187,7 +207,7 @@ export const initConst = async (): Promise<void> => {
                         label: 'Construire',
                         description: 'Construire',
                         typeAction: typeAction.ACTION_BUILD,
-                        subActions: [...BACK_STRUCTURE]
+                        subActions: [...groupStructures(OWN_STRUCTURES, [StructureCategory.PRODUCTION, StructureCategory.LOGISTIQUE])]
                     }
                 ]
             }
