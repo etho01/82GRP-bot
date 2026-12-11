@@ -10,6 +10,7 @@ import {
     classifyTypeArme,
     StructureCategory,
     loadFoxholeData,
+    resetFoxholeDataCacheForTests,
     VehicleCategory,
     Velocite,
     Materiau,
@@ -168,6 +169,7 @@ describe('classifyTypeArme', () => {
 
 describe('loadFoxholeData (repli sur cache local)', () => {
     it('retombe sur le cache disque si l\'API est injoignable', async () => {
+        resetFoxholeDataCacheForTests();
         const originalFetch = global.fetch;
         global.fetch = (async () => {
             throw new Error('Simulated network failure');
@@ -177,6 +179,31 @@ describe('loadFoxholeData (repli sur cache local)', () => {
             const data = await loadFoxholeData();
             assert.ok(Array.isArray(data.WARDEN_TANK));
             assert.ok(Object.keys(data.RESISTANCE_TABLE).length > 0);
+        } finally {
+            global.fetch = originalFetch;
+        }
+    });
+
+    it('ne recharge les données qu\'une seule fois (singleton)', async () => {
+        resetFoxholeDataCacheForTests();
+        let fetchCalls = 0;
+        const originalFetch = global.fetch;
+        global.fetch = (async () => {
+            fetchCalls++;
+            throw new Error('Simulated network failure');
+        }) as typeof fetch;
+
+        try {
+            const [first, second] = await Promise.all([loadFoxholeData(), loadFoxholeData()]);
+            assert.strictEqual(first, second);
+            const third = await loadFoxholeData();
+            assert.strictEqual(first, third);
+            // Chaque appel au wiki fait plusieurs requêtes (vehicles, armament2...) : on vérifie
+            // juste qu'un seul chargement global a eu lieu, pas un par appel à loadFoxholeData().
+            assert.ok(fetchCalls > 0, 'le premier chargement doit avoir appelé fetch');
+            const callsAfterFirstLoad = fetchCalls;
+            await loadFoxholeData();
+            assert.equal(fetchCalls, callsAfterFirstLoad, 'aucun nouvel appel réseau après le premier chargement');
         } finally {
             global.fetch = originalFetch;
         }

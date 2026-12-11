@@ -681,7 +681,7 @@ function writeCache(data: FoxholeData): void {
 
 // Récupère les véhicules/stats/résistances depuis l'API du wiki Foxhole.
 // En cas d'échec (API injoignable), retombe sur le dernier cache écrit sur disque.
-export async function loadFoxholeData(): Promise<FoxholeData> {
+async function fetchAndLoadFoxholeData(): Promise<FoxholeData> {
     try {
         const data = await fetchFoxholeData();
         writeCache(data);
@@ -696,4 +696,30 @@ export async function loadFoxholeData(): Promise<FoxholeData> {
         }
         throw new Error('Aucune donnée véhicule disponible (API injoignable et aucun cache local).');
     }
+}
+
+// Singleton : les données ne sont chargées (API ou, à défaut, cache disque) qu'une seule fois par
+// processus. Les appels suivants renvoient immédiatement l'instance déjà chargée.
+let foxholeDataInstance: FoxholeData | null = null;
+let foxholeDataLoading: Promise<FoxholeData> | null = null;
+
+export async function loadFoxholeData(): Promise<FoxholeData> {
+    if (foxholeDataInstance) return foxholeDataInstance;
+    if (!foxholeDataLoading) {
+        foxholeDataLoading = fetchAndLoadFoxholeData()
+            .then(data => {
+                foxholeDataInstance = data;
+                return data;
+            })
+            .finally(() => {
+                foxholeDataLoading = null;
+            });
+    }
+    return foxholeDataLoading;
+}
+
+// Réservé aux tests : force un rechargement au prochain appel de loadFoxholeData().
+export function resetFoxholeDataCacheForTests(): void {
+    foxholeDataInstance = null;
+    foxholeDataLoading = null;
 }
