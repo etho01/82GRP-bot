@@ -1,4 +1,4 @@
-import { loadFoxholeData, VehicleData, StructureData, StructureCategory, Resistance, DamageType } from './foxholeApi';
+import { loadFoxholeData, VehicleData, StructureData, StructureCategory, ArmeMeleeData, ArmeInfanterieData, Resistance, DamageType } from './foxholeApi';
 
 const COMMANDS_DIR = '../commands';
 
@@ -136,6 +136,22 @@ export const initConst = async (): Promise<void> => {
     const OWN_STRUCTURES: StructureData[] = [...COLO_STRUCTURE, ...BOTH_STRUCTURE];
     const ALL_CATEGORIES = Object.values(StructureCategory);
 
+    // "?? []" : un ancien cache disque (antérieur à l'ajout des armes de mêlée) n'a pas ces listes
+    const WARDEN_MELEE = data.WARDEN_MELEE ?? [];
+    const COLO_MELEE = data.COLO_MELEE ?? [];
+    const BOTH_MELEE = data.BOTH_MELEE ?? [];
+    const ALL_MELEE: ArmeMeleeData[] = [...WARDEN_MELEE, ...COLO_MELEE, ...BOTH_MELEE];
+    // Armes de mêlée du régiment (Colonial + neutres), comme pour "Fabriquer"
+    const OWN_MELEE: ArmeMeleeData[] = [...COLO_MELEE, ...BOTH_MELEE];
+
+    // "?? []" : un ancien cache disque (antérieur à l'ajout des armes d'infanterie) n'a pas ces listes
+    const WARDEN_INFANTERIE = data.WARDEN_INFANTERIE ?? [];
+    const COLO_INFANTERIE = data.COLO_INFANTERIE ?? [];
+    const BOTH_INFANTERIE = data.BOTH_INFANTERIE ?? [];
+    const ALL_INFANTERIE: ArmeInfanterieData[] = [...WARDEN_INFANTERIE, ...COLO_INFANTERIE, ...BOTH_INFANTERIE];
+    // Armes d'infanterie du régiment (Colonial + neutres), comme pour "Fabriquer"
+    const OWN_INFANTERIE: ArmeInfanterieData[] = [...COLO_INFANTERIE, ...BOTH_INFANTERIE];
+
     const tree: Action = {
         description: 'Actions',
         name: '',
@@ -151,7 +167,7 @@ export const initConst = async (): Promise<void> => {
                         label: 'Éliminer',
                         description: 'Éliminer',
                         typeAction: typeAction.ACTION_KILL,
-                        subActions: [...ALL_UNITS, ...groupStructures(ALL_STRUCTURES, ALL_CATEGORIES)]
+                        subActions: [...ALL_UNITS, ...groupStructures(ALL_STRUCTURES, ALL_CATEGORIES), ...ALL_MELEE, ...ALL_INFANTERIE]
                     },
                     {
                         name: 'steel',
@@ -179,7 +195,7 @@ export const initConst = async (): Promise<void> => {
                         label: 'Fabriquer',
                         description: 'Fabriquer',
                         typeAction: typeAction.ACTION_BUILD,
-                        subActions: [...COLO_PLANE, ...COLO_TANK, ...COLO_PLANE, ...COLO_SHIP, ...COLO_VEHICLE, ...BOTH_PLANE, ...BOTH_TANK, ...BOTH_PLANE, ...BOTH_SHIP, ...BOTH_VEHICLE]
+                        subActions: [...COLO_PLANE, ...COLO_TANK, ...COLO_PLANE, ...COLO_SHIP, ...COLO_VEHICLE, ...BOTH_PLANE, ...BOTH_TANK, ...BOTH_PLANE, ...BOTH_SHIP, ...BOTH_VEHICLE, ...OWN_MELEE, ...OWN_INFANTERIE]
                     },
                     {
                         name: 'mine',

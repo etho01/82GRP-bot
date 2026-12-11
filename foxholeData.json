@@ -8505,6 +8505,898 @@
       ]
     }
   ],
+  "WARDEN_MELEE": [
+    {
+      "name": "falias_raiding_club",
+      "label": "Falias Raiding Club",
+      "degat": 80,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    }
+  ],
+  "COLO_MELEE": [
+    {
+      "name": "eleos_infantry_dagger",
+      "label": "Eleos Infantry Dagger",
+      "degat": 80,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 200
+        }
+      ]
+    }
+  ],
+  "BOTH_MELEE": [
+    {
+      "name": "buckhorn_ccq_18",
+      "label": "Buckhorn CCQ-18",
+      "degat": 55,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 40
+        }
+      ]
+    }
+  ],
+  "WARDEN_INFANTERIE": [
+    {
+      "name": "228_satterley_heavy_storm_rifle",
+      "label": "228 Satterley Heavy Storm Rifle",
+      "type": "Fusil d'assaut",
+      "munitions": [
+        "14.5mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 3
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "aalto_storm_rifle_24",
+      "label": "Aalto Storm Rifle 24",
+      "type": "Fusil d'assaut",
+      "munitions": [
+        "7.92mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "ahti_model_2",
+      "label": "Ahti Model 2",
+      "type": "Pistolet",
+      "munitions": [
+        "8mm"
+      ],
+      "cout": null
+    },
+    {
+      "name": "blakerow_871",
+      "label": "Blakerow 871",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 140
+        }
+      ]
+    },
+    {
+      "name": "bonesaw_mk_3",
+      "label": "Bonesaw MK.3",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [
+        "ARC⧸RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "booker_greyhound_model_910",
+      "label": "Booker Greyhound Model 910",
+      "type": "Fusil anti-char",
+      "munitions": [
+        "14.5mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 3
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "booker_storm_rifle_model_838",
+      "label": "Booker Storm Rifle Model 838",
+      "type": "Fusil d'assaut",
+      "munitions": [
+        "7.92mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "carnyx_anti_tank_rocket_launcher",
+      "label": "Carnyx Anti-Tank Rocket Launcher",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [
+        "AP⧸RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "cascadier_873",
+      "label": "Cascadier 873",
+      "type": "Pistolet",
+      "munitions": [
+        "8mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "clancy_cinder_m3",
+      "label": "Clancy Cinder M3",
+      "type": "Fusil long",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 130
+        }
+      ]
+    },
+    {
+      "name": "clancy_raca_m4",
+      "label": "Clancy-Raca M4",
+      "type": "Fusil de précision",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 50
+        },
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 40
+        }
+      ]
+    },
+    {
+      "name": "cutler_foebreaker",
+      "label": "Cutler Foebreaker",
+      "type": "Lance-roquettes monté",
+      "munitions": [
+        "RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "cutler_launcher_4",
+      "label": "Cutler Launcher 4",
+      "type": "Lance-roquettes",
+      "munitions": [
+        "RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "fiddler_submachine_gun_model_868",
+      "label": "Fiddler Submachine Gun Model 868",
+      "type": "Pistolet-mitrailleur",
+      "munitions": [
+        "9mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "malone_mk_2",
+      "label": "Malone MK.2",
+      "type": "Mitrailleuse",
+      "munitions": [
+        "12.7mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "malone_ratcatcher_mk_1",
+      "label": "Malone Ratcatcher MK.1",
+      "type": "Mitrailleuse montée",
+      "munitions": [
+        "12.7mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "mounted_bonesaw_mk_3",
+      "label": "Mounted Bonesaw MK.3",
+      "type": "Lance-roquettes anti-char monté",
+      "munitions": [
+        "ARC⧸RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "neville_anti_tank_rifle",
+      "label": "Neville Anti-Tank Rifle",
+      "type": "Fusil anti-char",
+      "munitions": [
+        "14.5mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "no_1_the_liar_submachine_gun",
+      "label": "No.1 “The Liar” Submachine Gun",
+      "type": "Pistolet-mitrailleur",
+      "munitions": [
+        "9mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "no_2_loughcaster",
+      "label": "No.2 Loughcaster",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "no_2b_hawthorne",
+      "label": "No.2B Hawthorne",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 70
+        }
+      ]
+    },
+    {
+      "name": "no_4_the_pillory_scattergun",
+      "label": "No.4 The Pillory Scattergun",
+      "type": "Fusil à pompe",
+      "munitions": [
+        "Buckshot"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "sampo_auto_rifle_77",
+      "label": "Sampo Auto-Rifle 77",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "the_hangman_757",
+      "label": "The Hangman 757",
+      "type": "Fusil lourd",
+      "munitions": [
+        ".44 Mag"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "the_p_a_c_bastard_burst_launcher",
+      "label": "The P-A-C “Bastard” Burst Launcher",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [
+        "White Arrow"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 3
+        }
+      ]
+    },
+    {
+      "name": "willow_s_bane_model_845",
+      "label": "Willow's Bane Model 845",
+      "type": "Lance-flammes",
+      "munitions": [
+        "Willow's Bane Ammo",
+        "“Molten Wind” v.II Ammo"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 165
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 30
+        }
+      ]
+    }
+  ],
+  "COLO_INFANTERIE": [
+    {
+      "name": "dawn_ve_ii",
+      "label": "“Dawn” Ve.II",
+      "type": "Fusil anti-char",
+      "munitions": [
+        "14.5mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 3
+        },
+        {
+          "materiau": "Matériaux d'Assemblage II",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "dusk_ce_iii",
+      "label": "“Dusk” ce.III",
+      "type": "Fusil d'assaut",
+      "munitions": [
+        "7.92mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "lionclaw_mc_viii",
+      "label": "“Lionclaw” mc.VIII",
+      "type": "Pistolet-mitrailleur",
+      "munitions": [
+        "9mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "molten_wind_v_ii_flame_torch",
+      "label": "“Molten Wind” v.II Flame Torch",
+      "type": "Lance-flammes",
+      "munitions": [
+        "“Molten Wind” v.II Ammo",
+        "Willow's Bane Ammo"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 185
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "quickhatch_rt_i",
+      "label": "“Quickhatch” Rt.I",
+      "type": "Fusil de précision",
+      "munitions": [
+        "14.5mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 25
+        },
+        {
+          "materiau": "Matériaux d'Assemblage I",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "the_pitch_gun_mc_v",
+      "label": "“The Pitch Gun” mc.V",
+      "type": "Pistolet-mitrailleur",
+      "munitions": [
+        "9mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "typhon_ra_xii",
+      "label": "“Typhon” ra.XII",
+      "type": "Fusil anti-char monté",
+      "munitions": [
+        "14.5mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "argenti_r_ii_rifle",
+      "label": "Argenti r.II Rifle",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "bane_45",
+      "label": "Bane 45",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [
+        "AP⧸RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 40
+        }
+      ]
+    },
+    {
+      "name": "bolt_of_zeus",
+      "label": "Bolt of Zeus",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 10
+        },
+        {
+          "materiau": "Matériaux d'Assemblage III",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "catara_mo_ii",
+      "label": "Catara mo.II",
+      "type": "Mitrailleuse légère",
+      "munitions": [
+        "12.7mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "catena_rt_iv_auto_rifle",
+      "label": "Catena rt.IV Auto-Rifle",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "daucus_isg_iii",
+      "label": "Daucus isg.III",
+      "type": "Canon d'appui monté",
+      "munitions": [
+        "30mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "ferro_879",
+      "label": "Ferro 879",
+      "type": "Pistolet",
+      "munitions": [
+        "8mm"
+      ],
+      "cout": null
+    },
+    {
+      "name": "fuscina_pi_i",
+      "label": "Fuscina pi.I",
+      "type": "Fusil",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 140
+        }
+      ]
+    },
+    {
+      "name": "ignifist_30",
+      "label": "Ignifist 30",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 85
+        }
+      ]
+    },
+    {
+      "name": "klg901_2_lunaire_f",
+      "label": "KLG901-2 Lunaire F",
+      "type": "Lance-grenades",
+      "munitions": [
+        "Tremola Grenade GPb-1",
+        "Green Ash Grenade",
+        "PT-815 Smoke Grenade"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 35
+        }
+      ]
+    },
+    {
+      "name": "krf1_750_dragonfly",
+      "label": "KRF1-750 Dragonfly",
+      "type": "Fusil à pompe",
+      "munitions": [
+        "Buckshot"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 130
+        }
+      ]
+    },
+    {
+      "name": "krn886_127_gast_machine_gun",
+      "label": "KRN886-127 Gast Machine Gun",
+      "type": "Mitrailleuse",
+      "munitions": [
+        "12.7mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "krr2_790_omen",
+      "label": "KRR2-790 Omen",
+      "type": "Fusil long",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 155
+        }
+      ]
+    },
+    {
+      "name": "krr3_792_auger",
+      "label": "KRR3-792 Auger",
+      "type": "Fusil de précision",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 50
+        },
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 40
+        }
+      ]
+    },
+    {
+      "name": "lamentum_mm_iv",
+      "label": "Lamentum mm.IV",
+      "type": "Mitrailleuse montée",
+      "munitions": [
+        "12.7mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "mounted_fissura_gd_i",
+      "label": "Mounted Fissura gd.I",
+      "type": "Lance-grenades monté",
+      "munitions": [
+        "Tremola Grenade GPb-1",
+        "Green Ash Grenade",
+        "PT-815 Smoke Grenade"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "venom_c_ii_35",
+      "label": "Venom c.II 35",
+      "type": "Lance-roquettes anti-char",
+      "munitions": [
+        "AP⧸RPG"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 15
+        }
+      ]
+    },
+    {
+      "name": "volta_r_i_repeater",
+      "label": "Volta r.I Repeater",
+      "type": "Fusil lourd",
+      "munitions": [
+        "7.62mm"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    }
+  ],
+  "BOTH_INFANTERIE": [
+    {
+      "name": "cometa_t2_9",
+      "label": "Cometa T2-9",
+      "type": "Revolver",
+      "munitions": [
+        ".44 Mag"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "cremari_mortar",
+      "label": "Cremari Mortar",
+      "type": "Mortier",
+      "munitions": [
+        "Mortar Shell",
+        "Shrapnel Mortar Shell",
+        "Flare Mortar Shell",
+        "Incendiary Mortar Shell"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux Raffinés",
+          "quantite": 25
+        }
+      ]
+    },
+    {
+      "name": "manticore_mortar",
+      "label": "Manticore Mortar",
+      "type": "Mortier",
+      "munitions": [
+        "White Ember Bomblet"
+      ],
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 100
+        },
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 40
+        }
+      ]
+    }
+  ],
   "RESISTANCE_TABLE": {
     "Véhicule léger": {
       "Explosif anti-char": 25,
@@ -8827,5 +9719,5 @@
       "Fumée": 100
     }
   },
-  "fetchedAt": "2026-12-10T14:17:14.644Z"
+  "fetchedAt": "2026-12-10T14:29:28.416Z"
 }

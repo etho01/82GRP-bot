@@ -42,6 +42,23 @@ export interface StructureData {
     cout: CoutMateriau[] | null;
 }
 
+export interface ArmeMeleeData {
+    name: string;
+    label: string;
+    degat: number | null;
+    // Coût de production (matériaux nécessaires), null si inconnu du wiki
+    cout: CoutMateriau[] | null;
+}
+
+export interface ArmeInfanterieData {
+    name: string;
+    label: string;
+    type: TypeArme;
+    munitions: string[];
+    // Coût de production (matériaux nécessaires), null si inconnu du wiki
+    cout: CoutMateriau[] | null;
+}
+
 export interface FoxholeData {
     WARDEN_VEHICLE: VehicleData[];
     WARDEN_TANK: VehicleData[];
@@ -60,6 +77,14 @@ export interface FoxholeData {
     WARDEN_STRUCTURE: StructureData[];
     COLO_STRUCTURE: StructureData[];
     BOTH_STRUCTURE: StructureData[];
+    // Armes de mêlée (couteaux, baïonnettes...)
+    WARDEN_MELEE: ArmeMeleeData[];
+    COLO_MELEE: ArmeMeleeData[];
+    BOTH_MELEE: ArmeMeleeData[];
+    // Armes d'infanterie (fusils, mitrailleuses, lance-roquettes, mortiers portatifs...)
+    WARDEN_INFANTERIE: ArmeInfanterieData[];
+    COLO_INFANTERIE: ArmeInfanterieData[];
+    BOTH_INFANTERIE: ArmeInfanterieData[];
     // Pourcentage de dégâts en moins par type de dégât, selon le type de blindage (clé = VehicleData.resistance)
     RESISTANCE_TABLE: Record<Resistance, Record<DamageType, number>>;
     fetchedAt: string;
@@ -166,6 +191,35 @@ export enum StructureCategory {
     BASE = 'BASE',
     PRODUCTION = 'PRODUCTION',
     LOGISTIQUE = 'LOGISTIQUE',
+}
+
+// Type d'arme d'infanterie (valeur brute du champ "type" de la table Cargo "itemdata", traduite)
+export enum TypeArme {
+    PISTOLET = 'Pistolet',
+    REVOLVER = 'Revolver',
+    FUSIL = 'Fusil',
+    FUSIL_LONG = 'Fusil long',
+    FUSIL_LOURD = 'Fusil lourd',
+    FUSIL_ASSAUT = "Fusil d'assaut",
+    FUSIL_PRECISION = 'Fusil de précision',
+    FUSIL_ANTI_CHAR = 'Fusil anti-char',
+    FUSIL_ANTI_CHAR_MONTE = 'Fusil anti-char monté',
+    PISTOLET_MITRAILLEUR = 'Pistolet-mitrailleur',
+    FUSIL_A_POMPE = 'Fusil à pompe',
+    MITRAILLEUSE_LEGERE = 'Mitrailleuse légère',
+    MITRAILLEUSE = 'Mitrailleuse',
+    MITRAILLEUSE_MONTEE = 'Mitrailleuse montée',
+    CANON_APPUI_MONTE = "Canon d'appui monté",
+    LANCE_ROQUETTES_ANTI_CHAR = 'Lance-roquettes anti-char',
+    LANCE_ROQUETTES_ANTI_CHAR_MONTE = 'Lance-roquettes anti-char monté',
+    LANCE_ROQUETTES = 'Lance-roquettes',
+    LANCE_ROQUETTES_MONTE = 'Lance-roquettes monté',
+    LANCE_GRENADES = 'Lance-grenades',
+    LANCE_GRENADES_MONTE = 'Lance-grenades monté',
+    MORTIER = 'Mortier',
+    LANCE_FLAMMES = 'Lance-flammes',
+    // Type du wiki non reconnu (ex: nouveau contenu pas encore mappé)
+    INCONNU = 'Inconnu',
 }
 
 type CargoRow = Record<string, string>;
@@ -296,8 +350,35 @@ const MATERIAU_FR: Record<string, Materiau> = {
 
 const COUT_INPUT_SLOTS = ['1', '2', '3', '4', '5', '6'];
 
+const TYPE_ARME_FR: Record<string, TypeArme> = {
+    'Pistol': TypeArme.PISTOLET,
+    'Revolver': TypeArme.REVOLVER,
+    'Rifle': TypeArme.FUSIL,
+    'Long Rifle': TypeArme.FUSIL_LONG,
+    'Heavy Rifle': TypeArme.FUSIL_LOURD,
+    'Assault Rifle': TypeArme.FUSIL_ASSAUT,
+    'Sniper Rifle': TypeArme.FUSIL_PRECISION,
+    'Anti-Tank Rifle': TypeArme.FUSIL_ANTI_CHAR,
+    'Mounted Anti-Tank Rifle': TypeArme.FUSIL_ANTI_CHAR_MONTE,
+    'Submachine Gun': TypeArme.PISTOLET_MITRAILLEUR,
+    'Shotgun': TypeArme.FUSIL_A_POMPE,
+    'Light Machine Gun': TypeArme.MITRAILLEUSE_LEGERE,
+    'Machine Gun': TypeArme.MITRAILLEUSE,
+    'Mounted Machinegun': TypeArme.MITRAILLEUSE_MONTEE,
+    'Mounted Infantry Support Gun': TypeArme.CANON_APPUI_MONTE,
+    'Anti-Tank RPG': TypeArme.LANCE_ROQUETTES_ANTI_CHAR,
+    'Mounted Anti-Tank RPG': TypeArme.LANCE_ROQUETTES_ANTI_CHAR_MONTE,
+    'RPG Launcher': TypeArme.LANCE_ROQUETTES,
+    'Mounted RPG Launcher': TypeArme.LANCE_ROQUETTES_MONTE,
+    'Grenade Launcher': TypeArme.LANCE_GRENADES,
+    'Mounted Grenade Launcher': TypeArme.LANCE_GRENADES_MONTE,
+    'Mortar': TypeArme.MORTIER,
+    'Flamethrower': TypeArme.LANCE_FLAMMES,
+};
+
 const WEAPON_SLOTS = ['A1', 'A2', 'A3', 'A4'];
 const AMMO_SUFFIXES = ['', '2', '3', '4', '5'];
+const ITEM_AMMO_SUFFIXES = ['', '2', '3', '4'];
 
 // Classe un véhicule du wiki (champ "type") dans une des 4 catégories du bot, d'après des
 // mots-clés observés sur l'ensemble des types du jeu (chars/tankettes/mechs, avions/gunships,
@@ -356,6 +437,12 @@ export function buildStructureCout(row: CargoRow): CoutMateriau[] {
     return [{ materiau, quantite }];
 }
 
+// Traduit le type brut du wiki (champ "type" de la table "itemdata") en TypeArme, avec un
+// repli sur TypeArme.INCONNU pour un type du wiki pas encore mappé.
+export function classifyTypeArme(type: string): TypeArme {
+    return TYPE_ARME_FR[type] ?? TypeArme.INCONNU;
+}
+
 async function fetchFoxholeData(): Promise<FoxholeData> {
     const vehicleFields = [
         'name', 'faction', 'type', 'vehicle_hp', 'armour_type', 'armour_hp',
@@ -369,13 +456,16 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
 
     const structureFields = 'name,faction,type,status,structure_hp,structure_hp_entrenched,armour_type,build_material,build_amount';
 
-    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows] = await Promise.all([
+    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows, meleeRows, itemCostRows, infanterieRows] = await Promise.all([
         fetchAllCargo('vehicles', vehicleFields),
         fetchAllCargo('armament2', 'parent_name,ArmamentName,RangeMax,VelocityMod,DeploymentNeeded'),
         fetchAllCargo('damagetypes', ['name', ...TIER_COLUMNS.map(([col]) => col)].join(',')),
         fetchAllCargo('Production', costFields, { where: 'OutputType="vehicle"' }),
         fetchAllCargo('structures', structureFields),
         fetchAllCargo('Production', costFields, { where: 'OutputType="structure"' }),
+        fetchAllCargo('itemdata', 'name,type,faction,damage', { where: 'damage_type="Melee" AND type!=""' }),
+        fetchAllCargo('Production', costFields, { where: 'OutputType="item"' }),
+        fetchAllCargo('itemdata', ['name', 'type', 'faction', ...ITEM_AMMO_SUFFIXES.map(n => `ammo${n}`)].join(','), { where: 'ItemProfileType="HandheldWeapon" AND (ItemCategory="SmallArms" OR ItemCategory="HeavyArms")' }),
     ]);
 
     const velocityByKey = new Map<string, CargoRow>();
@@ -489,6 +579,61 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         });
     }
 
+    // Armes de mêlée (couteaux, baïonnettes...) et armes d'infanterie : coût issu de la table "Production"
+    const costByItem = new Map<string, CoutMateriau[]>();
+    for (const row of itemCostRows) {
+        if (costByItem.has(row.Output)) continue;
+        const cout = buildCout(row);
+        if (cout.length) costByItem.set(row.Output, cout);
+    }
+
+    const melee: Record<Faction, ArmeMeleeData[]> = {
+        [Faction.WARDEN]: [], [Faction.COLONIAL]: [], [Faction.BOTH]: [],
+    };
+
+    for (const m of meleeRows) {
+        const faction = m.faction;
+        if (faction !== Faction.WARDEN && faction !== Faction.COLONIAL && faction !== Faction.BOTH) continue;
+
+        let slug = slugify(m.name);
+        if (usedSlugs.has(slug)) slug = `${slug}_melee`;
+        usedSlugs.add(slug);
+
+        melee[faction].push({
+            name: slug,
+            label: m.name,
+            degat: m.damage ? parseInt(m.damage, 10) : null,
+            cout: costByItem.get(m.name) ?? null,
+        });
+    }
+
+    const infanterie: Record<Faction, ArmeInfanterieData[]> = {
+        [Faction.WARDEN]: [], [Faction.COLONIAL]: [], [Faction.BOTH]: [],
+    };
+
+    for (const i of infanterieRows) {
+        const faction = i.faction;
+        if (faction !== Faction.WARDEN && faction !== Faction.COLONIAL && faction !== Faction.BOTH) continue;
+
+        let slug = slugify(i.name);
+        if (usedSlugs.has(slug)) slug = `${slug}_infanterie`;
+        usedSlugs.add(slug);
+
+        const munitions: string[] = [];
+        for (const n of ITEM_AMMO_SUFFIXES) {
+            const ammo = i[`ammo${n}`];
+            if (ammo && !munitions.includes(ammo)) munitions.push(ammo);
+        }
+
+        infanterie[faction].push({
+            name: slug,
+            label: i.name,
+            type: classifyTypeArme(i.type || ''),
+            munitions,
+            cout: costByItem.get(i.name) ?? null,
+        });
+    }
+
     return {
         WARDEN_VEHICLE: categories.WARDEN_VEHICLE,
         WARDEN_TANK: categories.WARDEN_TANK,
@@ -505,6 +650,12 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         WARDEN_STRUCTURE: structures[Faction.WARDEN],
         COLO_STRUCTURE: structures[Faction.COLONIAL],
         BOTH_STRUCTURE: structures[Faction.BOTH],
+        WARDEN_MELEE: melee[Faction.WARDEN],
+        COLO_MELEE: melee[Faction.COLONIAL],
+        BOTH_MELEE: melee[Faction.BOTH],
+        WARDEN_INFANTERIE: infanterie[Faction.WARDEN],
+        COLO_INFANTERIE: infanterie[Faction.COLONIAL],
+        BOTH_INFANTERIE: infanterie[Faction.BOTH],
         RESISTANCE_TABLE: resistanceTable,
         fetchedAt: new Date().toISOString(),
     };

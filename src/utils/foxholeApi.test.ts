@@ -7,11 +7,13 @@ import {
     buildCout,
     buildStructureCout,
     classifyStructureCategory,
+    classifyTypeArme,
     StructureCategory,
     loadFoxholeData,
     VehicleCategory,
     Velocite,
     Materiau,
+    TypeArme,
 } from './foxholeApi';
 
 describe('classifyVehicleCategory', () => {
@@ -142,6 +144,25 @@ describe('buildStructureCout', () => {
 
     it('renvoie un tableau vide sans matériau (ex: tranchée creusée à la pelle)', () => {
         assert.deepEqual(buildStructureCout({ 'build material': '', 'build amount': '75' }), []);
+    });
+});
+
+describe('classifyTypeArme', () => {
+    it('traduit les types d\'armes légères et lourdes connus', () => {
+        assert.equal(classifyTypeArme('Rifle'), TypeArme.FUSIL);
+        assert.equal(classifyTypeArme('Assault Rifle'), TypeArme.FUSIL_ASSAUT);
+        assert.equal(classifyTypeArme('Submachine Gun'), TypeArme.PISTOLET_MITRAILLEUR);
+        assert.equal(classifyTypeArme('Mortar'), TypeArme.MORTIER);
+    });
+
+    it('traduit aussi les variantes montées sur trépied', () => {
+        assert.equal(classifyTypeArme('Mounted Machinegun'), TypeArme.MITRAILLEUSE_MONTEE);
+        assert.equal(classifyTypeArme('Mounted Anti-Tank RPG'), TypeArme.LANCE_ROQUETTES_ANTI_CHAR_MONTE);
+        assert.equal(classifyTypeArme('Mounted Infantry Support Gun'), TypeArme.CANON_APPUI_MONTE);
+    });
+
+    it('renvoie INCONNU pour un type du wiki pas encore mappé', () => {
+        assert.equal(classifyTypeArme('Type Futur Inconnu'), TypeArme.INCONNU);
     });
 });
 
