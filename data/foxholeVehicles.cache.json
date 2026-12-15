@@ -9397,6 +9397,839 @@
       ]
     }
   ],
+  "WARDEN_MUNITION": [
+    {
+      "name": "a3_harpa_fragmentation_grenade",
+      "label": "A3 Harpa Fragmentation Grenade",
+      "degat": 200,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "alligator_charge",
+      "label": "Alligator Charge",
+      "degat": 550,
+      "typeDegat": "Démolition",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "b2_varsi_anti_tank_grenade",
+      "label": "B2 Varsi Anti-Tank Grenade",
+      "degat": 412,
+      "typeDegat": "Explosif anti-char",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 95
+        }
+      ]
+    },
+    {
+      "name": "bf5_white_ash_flask_grenade",
+      "label": "BF5 White Ash Flask Grenade",
+      "degat": 280,
+      "typeDegat": "Explosif anti-char",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "cloud_tooth_rocket",
+      "label": "Cloud Tooth Rocket",
+      "degat": 220,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 4
+        }
+      ]
+    },
+    {
+      "name": "white_arrow",
+      "label": "White Arrow",
+      "degat": 100,
+      "typeDegat": "Explosif anti-char",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 65
+        }
+      ]
+    },
+    {
+      "name": "willow_s_bane_ammo",
+      "label": "Willow's Bane Ammo",
+      "degat": 15,
+      "typeDegat": "Incendiaire",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 135
+        }
+      ]
+    }
+  ],
+  "COLO_MUNITION": [
+    {
+      "name": "molten_wind_v_ii_ammo",
+      "label": "“Molten Wind” v.II Ammo",
+      "degat": 15,
+      "typeDegat": "Incendiaire",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 160
+        }
+      ]
+    },
+    {
+      "name": "912_shrike_rounds",
+      "label": "912 Shrike Rounds",
+      "degat": 937,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 1
+        }
+      ]
+    },
+    {
+      "name": "bolt_of_zeus_munition",
+      "label": "Bolt of Zeus",
+      "degat": 1000,
+      "typeDegat": "Perforant",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 10
+        },
+        {
+          "materiau": "Matériaux d'Assemblage III",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "bomastone_grenade",
+      "label": "Bomastone Grenade",
+      "degat": 125,
+      "typeDegat": "Éclats",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "hydra_s_whisper",
+      "label": "Hydra's Whisper",
+      "degat": 550,
+      "typeDegat": "Démolition",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "ignifist_30_munition",
+      "label": "Ignifist 30",
+      "degat": 359,
+      "typeDegat": "Perforant",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 85
+        }
+      ]
+    }
+  ],
+  "BOTH_MUNITION": [
+    {
+      "name": "44_mag",
+      "label": ".44 Mag",
+      "degat": 60,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 40
+        }
+      ]
+    },
+    {
+      "name": "12_7mm",
+      "label": "12.7mm",
+      "degat": 55,
+      "typeDegat": "Cinétique lourd",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "120mm",
+      "label": "120mm",
+      "degat": 400,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "14_5mm",
+      "label": "14.5mm",
+      "degat": 150,
+      "typeDegat": "Cinétique anti-char",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "150mm",
+      "label": "150mm",
+      "degat": 900,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "20mm",
+      "label": "20mm",
+      "degat": 65,
+      "typeDegat": "Éclats",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "250mm_fury_shell",
+      "label": "250mm “Fury” Shell",
+      "degat": 787,
+      "typeDegat": "Démolition",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "250mm_purity_shell",
+      "label": "250mm “Purity” Shell",
+      "degat": 787,
+      "typeDegat": "Démolition",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "300mm",
+      "label": "300mm",
+      "degat": 3000,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Substances Instables",
+          "quantite": 2
+        },
+        {
+          "materiau": "Matériaux d'Assemblage IV",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "30mm",
+      "label": "30mm",
+      "degat": 400,
+      "typeDegat": "Explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "3c_high_explosive_rocket",
+      "label": "3C-High Explosive Rocket",
+      "degat": 700,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "40mm",
+      "label": "40mm",
+      "degat": 600,
+      "typeDegat": "Explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 160
+        }
+      ]
+    },
+    {
+      "name": "4c_fire_rocket",
+      "label": "4C-Fire Rocket",
+      "degat": 145,
+      "typeDegat": "Haut-explosif incendiaire",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "68mm",
+      "label": "68mm",
+      "degat": 600,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "7_62mm",
+      "label": "7.62mm",
+      "degat": 45,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "7_92mm",
+      "label": "7.92mm",
+      "degat": 35,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 120
+        }
+      ]
+    },
+    {
+      "name": "75mm",
+      "label": "75mm",
+      "degat": 1750,
+      "typeDegat": "Explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "8mm",
+      "label": "8mm",
+      "degat": 30,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 40
+        }
+      ]
+    },
+    {
+      "name": "921_ogre_rocket",
+      "label": "921 Ogre Rocket",
+      "degat": 800,
+      "typeDegat": "Éclats",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 10
+        }
+      ]
+    },
+    {
+      "name": "94_5mm",
+      "label": "94.5mm",
+      "degat": 1750,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "950_70b_anti_aircraft_shell",
+      "label": "950-70b Anti-Aircraft Shell",
+      "degat": 1200,
+      "typeDegat": "Éclats",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "9mm",
+      "label": "9mm",
+      "degat": 27,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "abisme_at_99_mine",
+      "label": "Abisme AT-99 Mine",
+      "degat": 850,
+      "typeDegat": "Explosif anti-char",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "absol_anti_aircraft_rounds",
+      "label": "Absol Anti-Aircraft Rounds",
+      "degat": 600,
+      "typeDegat": "Éclats",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 150
+        }
+      ]
+    },
+    {
+      "name": "anti_tank_sticky_bomb",
+      "label": "Anti-Tank Sticky Bomb",
+      "degat": 407,
+      "typeDegat": "Explosif anti-char",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 50
+        }
+      ]
+    },
+    {
+      "name": "ap_rpg",
+      "label": "AP⧸RPG",
+      "degat": 528,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "arc_rpg",
+      "label": "ARC⧸RPG",
+      "degat": 647,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "buckshot",
+      "label": "Buckshot",
+      "degat": 70,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "crow_s_foot_mine",
+      "label": "Crow's Foot Mine",
+      "degat": 250,
+      "typeDegat": "Cinétique léger",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "e680_s_rudder_lock",
+      "label": "E680-S Rudder Lock",
+      "degat": 1350,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 1
+        }
+      ]
+    },
+    {
+      "name": "e681_b_hullbreaker_mine",
+      "label": "E681-B Hullbreaker Mine",
+      "degat": 650,
+      "typeDegat": "Perforant",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "flame_ammo",
+      "label": "Flame Ammo",
+      "degat": 25,
+      "typeDegat": "Incendiaire",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 1
+        }
+      ]
+    },
+    {
+      "name": "flare_mortar_shell",
+      "label": "Flare Mortar Shell",
+      "degat": null,
+      "typeDegat": "Fusée éclairante",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "green_ash_grenade",
+      "label": "Green Ash Grenade",
+      "degat": 25,
+      "typeDegat": "Gaz toxique",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 140
+        }
+      ]
+    },
+    {
+      "name": "havoc_charge",
+      "label": "Havoc Charge",
+      "degat": 1950,
+      "typeDegat": "Démolition",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "incendiary_mortar_shell",
+      "label": "Incendiary Mortar Shell",
+      "degat": 55,
+      "typeDegat": "Haut-explosif incendiaire",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 5
+        }
+      ]
+    },
+    {
+      "name": "mammon_91_b",
+      "label": "Mammon 91-b",
+      "degat": 229,
+      "typeDegat": "Explosif",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 100
+        }
+      ]
+    },
+    {
+      "name": "mark_ii_raidbreaker",
+      "label": "Mark II Raidbreaker",
+      "degat": 1200,
+      "typeDegat": "Bombe à haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 1
+        }
+      ]
+    },
+    {
+      "name": "model_7_evie",
+      "label": "Model-7 “Evie”",
+      "degat": 890,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "model_8_kappa",
+      "label": "Model-8 “Kappa”",
+      "degat": 400,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "moray_torpedo",
+      "label": "Moray Torpedo",
+      "degat": 3512,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "mortar_shell",
+      "label": "Mortar Shell",
+      "degat": 300,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "pt_815_smoke_grenade",
+      "label": "PT-815 Smoke Grenade",
+      "degat": null,
+      "typeDegat": "Fumée",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 80
+        }
+      ]
+    },
+    {
+      "name": "quillback_torpedo",
+      "label": "Quillback Torpedo",
+      "degat": 494,
+      "typeDegat": "Perforant",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 125
+        }
+      ]
+    },
+    {
+      "name": "rpg",
+      "label": "RPG",
+      "degat": 524,
+      "typeDegat": "Explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "shatter_missile",
+      "label": "Shatter Missile",
+      "degat": 250,
+      "typeDegat": "Démolition",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 250
+        }
+      ]
+    },
+    {
+      "name": "shrapnel_mortar_shell",
+      "label": "Shrapnel Mortar Shell",
+      "degat": 125,
+      "typeDegat": "Éclats",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 60
+        }
+      ]
+    },
+    {
+      "name": "tenta_torpedo",
+      "label": "Tenta Torpedo",
+      "degat": 1483,
+      "typeDegat": "Haut-explosif",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction Traités",
+          "quantite": 2
+        }
+      ]
+    },
+    {
+      "name": "tremola_grenade_gpb_1",
+      "label": "Tremola Grenade GPb-1",
+      "degat": 388,
+      "typeDegat": "Explosif",
+      "utilisableSeul": true,
+      "cout": [
+        {
+          "materiau": "Matériaux Basiques",
+          "quantite": 75
+        }
+      ]
+    },
+    {
+      "name": "white_ember_bomblet",
+      "label": "White Ember Bomblet",
+      "degat": 50,
+      "typeDegat": "Explosif anti-char",
+      "utilisableSeul": false,
+      "cout": [
+        {
+          "materiau": "Matériaux de Construction",
+          "quantite": 50
+        }
+      ]
+    }
+  ],
   "RESISTANCE_TABLE": {
     "Véhicule léger": {
       "Explosif anti-char": 25,
@@ -9719,5 +10552,5 @@
       "Fumée": 100
     }
   },
-  "fetchedAt": "2026-12-10T14:33:14.292Z"
+  "fetchedAt": "2026-12-11T11:44:41.647Z"
 }

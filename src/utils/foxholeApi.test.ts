@@ -9,6 +9,7 @@ import {
     classifyStructureCategory,
     classifyTypeArme,
     StructureCategory,
+    classifyMunition,
     loadFoxholeData,
     resetFoxholeDataCacheForTests,
     VehicleCategory,
@@ -164,6 +165,30 @@ describe('classifyTypeArme', () => {
 
     it('renvoie INCONNU pour un type du wiki pas encore mappé', () => {
         assert.equal(classifyTypeArme('Type Futur Inconnu'), TypeArme.INCONNU);
+    });
+});
+
+describe('classifyMunition', () => {
+    it('les munitions tirées par une arme ne sont pas utilisables seules', () => {
+        assert.deepEqual(classifyMunition({ name: '7.62mm', type: 'Magazine', damage: '45' }), { utilisableSeul: false });
+        assert.deepEqual(classifyMunition({ name: '150mm', type: 'Artillery Ammo', damage: '900' }), { utilisableSeul: false });
+        assert.deepEqual(classifyMunition({ name: 'RPG', type: 'Propelled Explosive', damage: '524' }), { utilisableSeul: false });
+    });
+
+    it('les grenades (y compris sans dégâts, ex: fumigène) sont utilisables seules', () => {
+        assert.deepEqual(classifyMunition({ name: 'Bomastone Grenade', type: 'Grenade', ItemProfileType: 'Throwable', damage: '125' }), { utilisableSeul: true });
+        assert.deepEqual(classifyMunition({ name: 'Smoke Grenade', type: 'Smoke Grenade', ItemProfileType: 'Throwable', damage: '' }), { utilisableSeul: true });
+    });
+
+    it('les charges, mines et lance-roquettes jetables sont utilisables seuls', () => {
+        assert.deepEqual(classifyMunition({ name: 'Alligator Charge', type: 'Explosive Charge', damage: '550', 'damage type': 'Demolition', ammo: '' }), { utilisableSeul: true });
+        assert.deepEqual(classifyMunition({ name: 'Ignifist 30', type: 'Anti-Tank RPG', damage: '359', 'damage type': 'Armour Piercing', ammo: '' }), { utilisableSeul: true });
+    });
+
+    it('ignore les armes qui tirent une munition, les armes de mêlée et le reste', () => {
+        assert.equal(classifyMunition({ name: 'Argenti r.II Rifle', type: 'Rifle', damage: '', ammo: '7.92mm' }), null);
+        assert.equal(classifyMunition({ name: 'Eleos Infantry Dagger', type: 'Melee Weapon', damage: '80', 'damage type': 'Melee' }), null);
+        assert.equal(classifyMunition({ name: 'Basic Materials', type: 'Material', damage: '' }), null);
     });
 });
 

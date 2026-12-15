@@ -59,6 +59,19 @@ export interface ArmeInfanterieData {
     cout: CoutMateriau[] | null;
 }
 
+export interface MunitionData {
+    name: string;
+    label: string;
+    // Dégâts de base d'un projectile / d'une charge, null si inconnu (ex: fumigène)
+    degat: number | null;
+    typeDegat: DamageType | null;
+    // true : s'utilise sans arme (grenade, charge, mine, lance-roquette jetable...)
+    // false : doit être tirée par une arme ou un véhicule
+    utilisableSeul: boolean;
+    // Coût de production (matériaux nécessaires), null si inconnu du wiki
+    cout: CoutMateriau[] | null;
+}
+
 export interface FoxholeData {
     WARDEN_VEHICLE: VehicleData[];
     WARDEN_TANK: VehicleData[];
@@ -85,6 +98,10 @@ export interface FoxholeData {
     WARDEN_INFANTERIE: ArmeInfanterieData[];
     COLO_INFANTERIE: ArmeInfanterieData[];
     BOTH_INFANTERIE: ArmeInfanterieData[];
+    // Munitions (chargeurs, obus, roquettes...) et objets à usage unique (grenades, charges, mines...)
+    WARDEN_MUNITION: MunitionData[];
+    COLO_MUNITION: MunitionData[];
+    BOTH_MUNITION: MunitionData[];
     // Pourcentage de dégâts en moins par type de dégât, selon le type de blindage (clé = VehicleData.resistance)
     RESISTANCE_TABLE: Record<Resistance, Record<DamageType, number>>;
     fetchedAt: string;
@@ -443,6 +460,25 @@ export function classifyTypeArme(type: string): TypeArme {
     return TYPE_ARME_FR[type] ?? TypeArme.INCONNU;
 }
 
+// Types d'objet du wiki qui sont des munitions tirées par une arme ou un véhicule
+const AMMO_ITEM_TYPES = new Set([
+    'Magazine', 'Shell', 'Artillery Ammo', 'Propelled Explosive', 'Bomb',
+    'Flamethrower Ammo', 'Depth Charge', 'Torpedo',
+]);
+
+// Indique si une ligne de "itemdata" est une munition, et si oui si elle s'utilise seule.
+// - Munition classique (chargeur, obus, roquette...) : utilisable seule = false
+// - Objet lancé (grenade, fumigène) : utilisable seul = true
+// - Objet qui inflige lui-même des dégâts sans référencer de munition (charge, mine,
+//   lance-roquette jetable) : utilisable seul = true. Les armes de mêlée sont exclues.
+// Renvoie null si l'objet n'est pas une munition (arme, uniforme, matériau...).
+export function classifyMunition(row: CargoRow): { utilisableSeul: boolean } | null {
+    if (AMMO_ITEM_TYPES.has(row.type)) return { utilisableSeul: false };
+    if (row.ItemProfileType === 'Throwable') return { utilisableSeul: true };
+    if (row.damage && !row.ammo && row['damage type'] !== 'Melee') return { utilisableSeul: true };
+    return null;
+}
+
 async function fetchFoxholeData(): Promise<FoxholeData> {
     const vehicleFields = [
         'name', 'faction', 'type', 'vehicle_hp', 'armour_type', 'armour_hp',
@@ -456,7 +492,7 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
 
     const structureFields = 'name,faction,type,status,structure_hp,structure_hp_entrenched,armour_type,build_material,build_amount';
 
-    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows, meleeRows, itemCostRows, infanterieRows] = await Promise.all([
+    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows, meleeRows, itemCostRows, infanterieRows, munitionRows] = await Promise.all([
         fetchAllCargo('vehicles', vehicleFields),
         fetchAllCargo('armament2', 'parent_name,ArmamentName,RangeMax,VelocityMod,DeploymentNeeded'),
         fetchAllCargo('damagetypes', ['name', ...TIER_COLUMNS.map(([col]) => col)].join(',')),
@@ -466,6 +502,7 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         fetchAllCargo('itemdata', 'name,type,faction,damage', { where: 'damage_type="Melee" AND type!=""' }),
         fetchAllCargo('Production', costFields, { where: 'OutputType="item"' }),
         fetchAllCargo('itemdata', ['name', 'type', 'faction', ...ITEM_AMMO_SUFFIXES.map(n => `ammo${n}`)].join(','), { where: 'ItemProfileType="HandheldWeapon" AND (ItemCategory="SmallArms" OR ItemCategory="HeavyArms")' }),
+        fetchAllCargo('itemdata', 'name,type,ItemProfileType,faction,damage,damage_type,ammo,status'),
     ]);
 
     const velocityByKey = new Map<string, CargoRow>();
@@ -634,6 +671,33 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         });
     }
 
+    const munitionsParFaction: Record<Faction, MunitionData[]> = {
+        [Faction.WARDEN]: [], [Faction.COLONIAL]: [], [Faction.BOTH]: [],
+    };
+
+    for (const item of munitionRows) {
+        if (item.status === 'Unavailable') continue; // objet retiré du jeu
+        const classification = classifyMunition(item);
+        if (!classification) continue;
+        // Faction vide sur le wiki (ex: munitions communes) => utilisable par les deux factions
+        const faction = item.faction === Faction.WARDEN || item.faction === Faction.COLONIAL ? item.faction : Faction.BOTH;
+
+        let slug = slugify(item.name);
+        if (usedSlugs.has(slug)) slug = `${slug}_munition`;
+        usedSlugs.add(slug);
+
+        const degat = parseInt(item.damage, 10);
+
+        munitionsParFaction[faction].push({
+            name: slug,
+            label: item.name,
+            degat: Number.isNaN(degat) ? null : degat,
+            typeDegat: DAMAGE_TYPE_FR[item['damage type']] ?? null,
+            utilisableSeul: classification.utilisableSeul,
+            cout: costByItem.get(item.name) ?? null,
+        });
+    }
+
     return {
         WARDEN_VEHICLE: categories.WARDEN_VEHICLE,
         WARDEN_TANK: categories.WARDEN_TANK,
@@ -656,6 +720,9 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         WARDEN_INFANTERIE: infanterie[Faction.WARDEN],
         COLO_INFANTERIE: infanterie[Faction.COLONIAL],
         BOTH_INFANTERIE: infanterie[Faction.BOTH],
+        WARDEN_MUNITION: munitionsParFaction[Faction.WARDEN],
+        COLO_MUNITION: munitionsParFaction[Faction.COLONIAL],
+        BOTH_MUNITION: munitionsParFaction[Faction.BOTH],
         RESISTANCE_TABLE: resistanceTable,
         fetchedAt: new Date().toISOString(),
     };
