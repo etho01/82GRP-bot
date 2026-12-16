@@ -10,6 +10,9 @@ import {
     classifyTypeArme,
     StructureCategory,
     classifyMunition,
+    buildAll,
+    imageUrl,
+    CategorieElement,
     loadFoxholeData,
     resetFoxholeDataCacheForTests,
     VehicleCategory,
@@ -189,6 +192,58 @@ describe('classifyMunition', () => {
         assert.equal(classifyMunition({ name: 'Argenti r.II Rifle', type: 'Rifle', damage: '', ammo: '7.92mm' }), null);
         assert.equal(classifyMunition({ name: 'Eleos Infantry Dagger', type: 'Melee Weapon', damage: '80', 'damage type': 'Melee' }), null);
         assert.equal(classifyMunition({ name: 'Basic Materials', type: 'Material', damage: '' }), null);
+    });
+});
+
+describe('imageUrl', () => {
+    it('construit l\'URL directe du fichier sur le wiki (espaces -> _)', () => {
+        assert.equal(imageUrl('RevolverAmmoItemIcon.png'), 'https://foxhole.wiki.gg/images/RevolverAmmoItemIcon.png');
+        assert.equal(imageUrl('Light Artillery Ammo.png'), 'https://foxhole.wiki.gg/images/Light_Artillery_Ammo.png');
+    });
+
+    it('renvoie null sans fichier', () => {
+        assert.equal(imageUrl(''), null);
+        assert.equal(imageUrl(undefined), null);
+    });
+});
+
+describe('buildAll', () => {
+    const localization = [
+        { en: 'Bomastone Grenade', fr: 'Grenade Bomastone' },
+        { en: 'Bunker Base', fr: 'Base Bunker' },
+        { en: 'Garrisoned House', fr: 'Maison Fortifiée' },
+        { en: 'The P-A-C "Bastard" Burst Launcher', fr: 'Lance-rafale P-A-C "Bastard"' },
+    ];
+
+    it('traduit les noms connus et garde le nom anglais sinon', () => {
+        const all = buildAll(localization, [
+            [CategorieElement.OBJET, [{ name: 'Bomastone Grenade', image: 'GrenadeItemIcon.png', imageOverride: '' }, { name: 'Radio' }]],
+        ]);
+        assert.deepEqual(all, [
+            { en: 'Bomastone Grenade', fr: 'Grenade Bomastone', categorie: CategorieElement.OBJET, image: 'https://foxhole.wiki.gg/images/GrenadeItemIcon.png' },
+            { en: 'Radio', fr: 'Radio', categorie: CategorieElement.OBJET, image: null },
+        ]);
+    });
+
+    it('ignore la différence de guillemets typographiques', () => {
+        const all = buildAll(localization, [[CategorieElement.OBJET, [{ name: 'The P-A-C “Bastard” Burst Launcher' }]]]);
+        assert.equal(all[0].fr, 'Lance-rafale P-A-C "Bastard"');
+    });
+
+    it('traduit le nom de base quand le wiki ajoute une précision (niveau, taille)', () => {
+        const all = buildAll(localization, [[CategorieElement.BATIMENT, [
+            { name: 'Bunker Base (Tier 2)' },
+            { name: 'Garrisoned House - Large (Tier 1)' },
+        ]]]);
+        assert.deepEqual(all.map(x => x.fr), ['Base Bunker (Niveau 2)', 'Maison Fortifiée - Grand (Niveau 1)']);
+    });
+
+    it('ignore les éléments retirés du jeu et les doublons', () => {
+        const all = buildAll(localization, [
+            [CategorieElement.VEHICULE, [{ name: 'Radio' }]],
+            [CategorieElement.OBJET, [{ name: 'Radio' }, { name: 'Old Thing', status: 'Unavailable' }]],
+        ]);
+        assert.deepEqual(all, [{ en: 'Radio', fr: 'Radio', categorie: CategorieElement.VEHICULE, image: null }]);
     });
 });
 

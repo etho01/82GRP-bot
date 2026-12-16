@@ -10230,6 +10230,4298 @@
       ]
     }
   ],
+  "ALL": [
+    {
+      "en": ".44 Mag",
+      "fr": ".44 Mag",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RevolverAmmoItemIcon.png"
+    },
+    {
+      "en": "“Dawn” Ve.II",
+      "fr": "“Dawn” Ve.II",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleLightCIcon.png"
+    },
+    {
+      "en": "“Dusk” ce.III",
+      "fr": "“Dusk” ce.III",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssaultRifleHeavyCItemIcon.png"
+    },
+    {
+      "en": "“Lionclaw” mc.VIII",
+      "fr": "“Lionclaw” mc.VIII",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SMGHeavyCItemIcon.png"
+    },
+    {
+      "en": "“Molten Wind” v.II Ammo",
+      "fr": "Munitions de \"Molten Wind\" v.II",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FlamePackCIcon.png"
+    },
+    {
+      "en": "“Molten Wind” v.II Flame Torch",
+      "fr": "Torche \"Molten Wind\" v.II",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FlamegunCICon.png"
+    },
+    {
+      "en": "“Quickhatch” Rt.I",
+      "fr": "“Quickhatch” Rt.I",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleSniperCIcontga.png"
+    },
+    {
+      "en": "“The Pitch Gun” mc.V",
+      "fr": "\"Le Pitch Gun\" mc.V",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SMGCItemIcon.png"
+    },
+    {
+      "en": "“Typhon” ra.XII",
+      "fr": "“Typhon” ra.XII",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleTCIcon.png"
+    },
+    {
+      "en": "00MS “Stinger”",
+      "fr": "00MS “Stinger”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MotorcycleOffensiveVehicleIcon.png"
+    },
+    {
+      "en": "03MM “Caster”",
+      "fr": "03MM “Caster”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MotorcycleVehicleIcon.png"
+    },
+    {
+      "en": "12.7mm",
+      "fr": "12,7mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MachineGunAmmoIcon.png"
+    },
+    {
+      "en": "120-68 “Koronides” Field Gun",
+      "fr": "Canon de campagne 120-68 \"Koronides\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldArtilleryColVehicleIcon.png"
+    },
+    {
+      "en": "120mm",
+      "fr": "120 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LightArtilleryAmmoItemIcon.png"
+    },
+    {
+      "en": "14.5mm",
+      "fr": "14.5mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleAmmoItemIcon.png"
+    },
+    {
+      "en": "150mm",
+      "fr": "150 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HeavyArtilleryAmmoItemIcon.png"
+    },
+    {
+      "en": "20mm",
+      "fr": "20 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftAmmoIcon.png"
+    },
+    {
+      "en": "228 Satterley Heavy Storm Rifle",
+      "fr": "228 Satterley Heavy Storm Rifle",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleAssaultWIcontga.png"
+    },
+    {
+      "en": "250mm “Fury” Shell",
+      "fr": "250mm “Fury” Shell",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarTankAmmoBRIcon.png"
+    },
+    {
+      "en": "250mm “Purity” Shell",
+      "fr": "250mm “Purity” Shell",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarTankIcon.png"
+    },
+    {
+      "en": "30-250 “Tisiphone” Field Cannon",
+      "fr": "Canon de Campagne 30-250 “Tisiphone”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldMortarCIcon.png"
+    },
+    {
+      "en": "300mm",
+      "fr": "300 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LRArtilleryAmmoItemIcon.png"
+    },
+    {
+      "en": "30mm",
+      "fr": "30 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MiniTankAmmoItemIcon.png"
+    },
+    {
+      "en": "3C-High Explosive Rocket",
+      "fr": "Roquette Explosif Lourd 3C",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HERocketAmmoIcon.png"
+    },
+    {
+      "en": "40-250 “Alekto” Heavy Cannon",
+      "fr": "40-250 “Alekto” Heavy Cannon",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeFieldMortarCIcon.png"
+    },
+    {
+      "en": "40-45 “Smelter”",
+      "fr": "40-45 “Smelter”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldATOffensiveCIcon.png"
+    },
+    {
+      "en": "40mm",
+      "fr": "40 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LightTankAmmoItemIcon.png"
+    },
+    {
+      "en": "4C-Fire Rocket",
+      "fr": "Roquette Incendiaire 4C",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FlameRocketAmmoIcon.png"
+    },
+    {
+      "en": "50-500 “Thunderbolt” Cannon",
+      "fr": "50-500 “Thunderbolt” Cannon",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/HeavyArtilleryCIcon.png"
+    },
+    {
+      "en": "68A-4 Ronan Fathomer",
+      "fr": "68A-4 Ronan Fathomer",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightBoatInfantryWVehicleIcon.png"
+    },
+    {
+      "en": "68mm",
+      "fr": "68 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATAmmoIcon.png"
+    },
+    {
+      "en": "7.62mm",
+      "fr": "7,62 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleAmmoItemIcon.png"
+    },
+    {
+      "en": "7.92mm",
+      "fr": "7,92 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssaultRifleAmmoItemIcon.png"
+    },
+    {
+      "en": "74b-1 Ronan Gunship",
+      "fr": "74b-1 Ronan Gunship",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/GunboatWIcon.png"
+    },
+    {
+      "en": "74c-2 Ronan Meteora Gunship",
+      "fr": "74c-2 Ronan Meteora Gunship",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/74c-2_Ronan_Meteora_Gunship_Vehicle_Icon.png"
+    },
+    {
+      "en": "75mm",
+      "fr": "75 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BattleTankAmmoItemIcon.png"
+    },
+    {
+      "en": "81f-f Ronan Blackguard",
+      "fr": "81f-f Ronan Blackguard",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Gunboat2WIcon.png"
+    },
+    {
+      "en": "85K-a “Spatha”",
+      "fr": "85K-a “Spatha”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ColonialMediumTankOffensive.png"
+    },
+    {
+      "en": "85K-b “Falchion”",
+      "fr": "85K-b “Falchion”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ColonialMediumTankIcon.png"
+    },
+    {
+      "en": "85V-g “Talos”",
+      "fr": "85V-g “Talos”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTankLargeCIcon.png"
+    },
+    {
+      "en": "86K-a “Bardiche”",
+      "fr": "86K-a “Bardiche”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank2CIcon.png"
+    },
+    {
+      "en": "86K-c “Ranseur”",
+      "fr": "86K-c “Ranseur”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank2TwinCVehicleIcon.png"
+    },
+    {
+      "en": "8mm",
+      "fr": "8 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PistolAmmoItemIcon.png"
+    },
+    {
+      "en": "90T-v “Nemesis”",
+      "fr": "90T-v “Nemesis”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank3CItemIcon.png"
+    },
+    {
+      "en": "912 Shrike Rounds",
+      "fr": "912 Shrike Rounds",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DiveBomberAmmoIcon.png"
+    },
+    {
+      "en": "921 Ogre Rocket",
+      "fr": "921 Ogre Rocket",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AARocketAmmoIcon.png"
+    },
+    {
+      "en": "94.5mm",
+      "fr": "94,5 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATLargeAmmoIcon.png"
+    },
+    {
+      "en": "945g “Stygian Bolt”",
+      "fr": "945g “Stygian Bolt”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldATHeavyCIcon.png"
+    },
+    {
+      "en": "950-70b Anti-Aircraft Shell",
+      "fr": "Obus Antiaérien 950-70b",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AAAmmoIcon.png"
+    },
+    {
+      "en": "9mm",
+      "fr": "9 mm",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SubMachineGunAmmoIcon.png"
+    },
+    {
+      "en": "A0E-9 Rocket",
+      "fr": "Fusée A0E-9",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Rocket.jpg"
+    },
+    {
+      "en": "A0E-9 Rocket Body",
+      "fr": "Corps de Fusée A0E-9",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RocketPartCenterIcon.png"
+    },
+    {
+      "en": "A0E-9 Rocket Booster",
+      "fr": "Propulseur de Fusée A0E-9",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RocketPartBottomIcon.png"
+    },
+    {
+      "en": "A0E-9 Rocket Platform",
+      "fr": "Plateforme de Fusée A0E-9",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RocketSiteIcon.png"
+    },
+    {
+      "en": "A0E-9 Rocket Warhead",
+      "fr": "Ogive de Fusée A0E-9",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RocketPartTopIcon.png"
+    },
+    {
+      "en": "A3 Harpa Fragmentation Grenade",
+      "fr": "Grenade à Fragmentation A3 Harpa",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GrenadeItemIcon.png"
+    },
+    {
+      "en": "A51 Venti “Daedalus”",
+      "fr": "A51 Venti “Daedalus”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftScoutCIcon.png"
+    },
+    {
+      "en": "A59 Venti “Perdix”",
+      "fr": "A59 Venti “Perdix”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftScout2CIcon.png"
+    },
+    {
+      "en": "AA-2 “Battering Ram”",
+      "fr": "AA-2 “Battering Ram”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldAntiTankColVehicleIcon.png"
+    },
+    {
+      "en": "Aalto Storm Rifle 24",
+      "fr": "Fusil d'Assaut Aalto 24",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssaultRifleItemIcon.png"
+    },
+    {
+      "en": "AB-11 “Doru”",
+      "fr": "AB-11 “Doru”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LandingCraftOffensiveVehicleIcon.png"
+    },
+    {
+      "en": "AB-8 “Acheron”",
+      "fr": "AB-8 “Acheron”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LandingCraftVehicleIcon.png"
+    },
+    {
+      "en": "Abisme AT-99 Mine",
+      "fr": "Abisme AT-99 Mine",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AntiTankMineItemIcon.png"
+    },
+    {
+      "en": "Abisme AT-99 Minefield",
+      "fr": "Abisme AT-99 Minefield",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AntiTankMineSplineIcon.png"
+    },
+    {
+      "en": "Absol Anti-Aircraft Rounds",
+      "fr": "Munitions Antiaériennes Absol",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LightAAAmmoIcon.png"
+    },
+    {
+      "en": "AC-b “Trident”",
+      "fr": "AC-b “Trident”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipSubmarineCIcon.png"
+    },
+    {
+      "en": "Aegis Steelbreaker K5a",
+      "fr": "Aegis Steelbreaker K5a",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/CombatCarCVehicleIcon.png"
+    },
+    {
+      "en": "AF-e “Palaemon”",
+      "fr": "AF-e “Palaemon”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SubmarineLightCItemIcon.png"
+    },
+    {
+      "en": "Ahti Model 2",
+      "fr": "Ahti Model 2",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PistolWItemIcon.png"
+    },
+    {
+      "en": "Air Raid Siren",
+      "fr": "Sirène de Raid Aérien",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AirSirenTIcon.png"
+    },
+    {
+      "en": "Aircraft Depot",
+      "fr": "Entrepôt à Avions",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AircraftDepotIcon.png"
+    },
+    {
+      "en": "Aircraft Hangar",
+      "fr": "Hangar à Avion",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AircraftFactoryIcon.png"
+    },
+    {
+      "en": "Aircraft Maintenance Factory",
+      "fr": "Usine de Maintenance d'Avion",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityFactoryAircraftIcon.png"
+    },
+    {
+      "en": "Aircraft Runway (Tier 1)",
+      "fr": "Piste d'Atterrissage (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AircraftRunwayTier1Squared.png"
+    },
+    {
+      "en": "Aircraft Runway (Tier 2)",
+      "fr": "Piste d'Atterrissage (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AircraftRunwayTier2Squared.png"
+    },
+    {
+      "en": "Airy Runestone",
+      "fr": "Airy Runestone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RunestoneGIcon.png"
+    },
+    {
+      "en": "Alligator Charge",
+      "fr": "Alligator Charge",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SatchelCharge.png"
+    },
+    {
+      "en": "Aluminum",
+      "fr": "Aluminium",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResouceAluminumIcon.png"
+    },
+    {
+      "en": "Aluminum Alloy",
+      "fr": "Alliage d'Aluminium",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResouceAluminumRefinedIcon.png"
+    },
+    {
+      "en": "Ammunition Factory",
+      "fr": "Usine de Munitions",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AmmoFactoryBaseIcon.png"
+    },
+    {
+      "en": "Anti-Air Gun",
+      "fr": "Canon Antiaérien",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Colonial_Anti-Air_Gun_Front_Squared.png"
+    },
+    {
+      "en": "Anti-Tank Rifle Pillbox",
+      "fr": "Casemate à Fusil Antichar",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ATPillboxIcon.png"
+    },
+    {
+      "en": "Anti-Tank Sticky Bomb",
+      "fr": "Bombe Collante Antichar",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/StickyBombIcon.png"
+    },
+    {
+      "en": "AP⧸RPG",
+      "fr": "AP⧸RPG",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRpgAmmoItemIcon.png"
+    },
+    {
+      "en": "ARC⧸RPG",
+      "fr": "ARC⧸RPG",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATMortarAmmoItemIcon.png"
+    },
+    {
+      "en": "Argenti r.II Rifle",
+      "fr": "Fusil Argenti r.II",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleCItemIcon.png"
+    },
+    {
+      "en": "Armoured Fighting Tractor",
+      "fr": "Tracteur blindé de combat",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/RelicArmouredCarVehicleIcon.png"
+    },
+    {
+      "en": "Artillery Garrison (Tier 1)",
+      "fr": "Garnison d'Artillerie (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1HowitzerAIIcon.png"
+    },
+    {
+      "en": "Artillery Garrison (Tier 2)",
+      "fr": "Garnison d'Artillerie (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2HowitzerAIIcon.png"
+    },
+    {
+      "en": "Artillery Garrison (Tier 3)",
+      "fr": "Garnison d'Artillerie (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3HowitzerAIIcon.png"
+    },
+    {
+      "en": "Artillery Shelter Room (Tier 2)",
+      "fr": "Abri Anti-artillerie (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortArtilleryShelterIcon.png"
+    },
+    {
+      "en": "Artillery Shelter Room (Tier 3)",
+      "fr": "Abri Anti-artillerie (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortArtilleryShelterIcon.png"
+    },
+    {
+      "en": "Assembly Materials I",
+      "fr": "Matériaux d'Assemblage I",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssemblyMaterials1Icon.png"
+    },
+    {
+      "en": "Assembly Materials II",
+      "fr": "Matériaux d'Assemblage II",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssemblyMaterials2Icon.png"
+    },
+    {
+      "en": "Assembly Materials III",
+      "fr": "Matériaux d'Assemblage III",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssemblyMaterials3Icon.png"
+    },
+    {
+      "en": "Assembly Materials IV",
+      "fr": "Matériaux d'Assemblage IV",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssemblyMaterials4Icon.png"
+    },
+    {
+      "en": "Assembly Materials V",
+      "fr": "Matériaux d'Assemblage V",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssemblyMaterials5Icon.png"
+    },
+    {
+      "en": "AT Gun Garrison (Tier 1)",
+      "fr": "Garnison de Canon Antichar (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1ATGunAIIcon.png"
+    },
+    {
+      "en": "AT Gun Garrison (Tier 2)",
+      "fr": "Garnison de Canon Antichar (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2ATGunAIIcon.png"
+    },
+    {
+      "en": "AT Gun Garrison (Tier 3)",
+      "fr": "Garnison de Canon Antichar (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3ATGunAIIcon.png"
+    },
+    {
+      "en": "AU-A150 Taurine Rigger",
+      "fr": "AU-A150 Taurine Rigger",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HeavyTruckCVehicleIcon.png"
+    },
+    {
+      "en": "Auster's Harness",
+      "fr": "Harnais Auster",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ParatrooperUniformCIcon.png"
+    },
+    {
+      "en": "Aviator's Raiment",
+      "fr": "Vêtement d'Aviateur",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PilotUniformWIcon.png"
+    },
+    {
+      "en": "B2 Varsi Anti-Tank Grenade",
+      "fr": "B2 Varsi Anti-Tank Grenade",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATLaunchedGrenadeWIcon.png"
+    },
+    {
+      "en": "Balfour Falconer 250mm",
+      "fr": "Balfour Falconer 250mm",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldMortarWIcon.png"
+    },
+    {
+      "en": "Balfour Rampart 68mm",
+      "fr": "Balfour Rampart 68 mm",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldCannonOffensiveWIcon.png"
+    },
+    {
+      "en": "Balfour Stockade 75mm",
+      "fr": "Balfour Stockade 75 mm",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldCannonHeavyWIcon.png"
+    },
+    {
+      "en": "Balfour Wolfhound 40mm",
+      "fr": "Balfour Wolfhound 40 mm",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldCannonWVehicleIcon.png"
+    },
+    {
+      "en": "Bandages",
+      "fr": "Bandages",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BandagesItemIcon.png"
+    },
+    {
+      "en": "Bane 45",
+      "fr": "Bane 45",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRpgItemIcon.png"
+    },
+    {
+      "en": "Barbed Wire",
+      "fr": "Fil Barbelé",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BarbedWireStructureIcon.png"
+    },
+    {
+      "en": "Barbed Wire Fence",
+      "fr": "Clôture de barbelés",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BarbedWireFenceStructureIcon.png"
+    },
+    {
+      "en": "Barracks",
+      "fr": "Barracks",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Appearance_Selection_Barracks_Squared.png"
+    },
+    {
+      "en": "Basic Materials",
+      "fr": "Matériaux Basiques",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BasicMaterialsIcon.png"
+    },
+    {
+      "en": "Bellweather by VAC",
+      "fr": "Bellweather by VAC",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MineboatIcon.png"
+    },
+    {
+      "en": "BF5 White Ash Flask Grenade",
+      "fr": "Grenade Flacon BF5 White Ash",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATGrenadeWIcon.png"
+    },
+    {
+      "en": "Binoculars",
+      "fr": "Jumelles",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BinocularsItemIcon.png"
+    },
+    {
+      "en": "Blackened Runestone",
+      "fr": "Blackened Runestone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RunestoneSIcon.png"
+    },
+    {
+      "en": "Blacksteele",
+      "fr": "Blacksteele",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipDestroyerWIcon.png"
+    },
+    {
+      "en": "Blakerow 871",
+      "fr": "Blakerow 871",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/CarbineItemIcon.png"
+    },
+    {
+      "en": "Blood Plasma",
+      "fr": "Plasma Sanguin",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BloodPlasmaItemIcon.png"
+    },
+    {
+      "en": "Bloodied Rifle",
+      "fr": "Bloodied Rifle",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleItemIcon.png"
+    },
+    {
+      "en": "Blumfield LK205",
+      "fr": "Blumfield LK205",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/RelicBicycleVehicleIcon.png"
+    },
+    {
+      "en": "BMS - Aquatipper",
+      "fr": "BMS - Aquatipper",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BargeVehicleIcon.png"
+    },
+    {
+      "en": "BMS - Bluefin",
+      "fr": "BMS - Bluefin",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipStorageShipIcon.png"
+    },
+    {
+      "en": "BMS - Bowhead",
+      "fr": "BMS - Bowhead",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipResourceIcon.png"
+    },
+    {
+      "en": "BMS - Class 2 Mobile Auto-Crane",
+      "fr": "Grue Mobile BMS de Classe 2",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/CraneVehicleIcon.png"
+    },
+    {
+      "en": "BMS - Fabricator",
+      "fr": "BMS - Fabricator",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AdvancedConstructionVehicleIcon.png"
+    },
+    {
+      "en": "BMS - Grouper",
+      "fr": "BMS - Grouper",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Motorboat.png"
+    },
+    {
+      "en": "BMS - Ironship",
+      "fr": "BMS - Ironship",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Freighter02ItemIcon.png"
+    },
+    {
+      "en": "BMS - Longhook",
+      "fr": "BMS - Longhook",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipBaseShipIcon.png"
+    },
+    {
+      "en": "BMS - Overseer Sky-Hauler",
+      "fr": "BMS - Overseer Sky-Hauler",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeCraneItemIcon.png"
+    },
+    {
+      "en": "BMS - Packmule Flatbed",
+      "fr": "Camion Plateau BMS - Packmule",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FlatbedTruckVehicleIcon.png"
+    },
+    {
+      "en": "BMS - Scrap Hauler",
+      "fr": "BMS - Scrap Hauler",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Harvester.png"
+    },
+    {
+      "en": "BMS - Stone Camel",
+      "fr": "BMS - Stone Camel",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FlatbedTruckConcreteItemIcon.png"
+    },
+    {
+      "en": "BMS - Universal Assembly Rig",
+      "fr": "BMS - Universal Assembly Rig",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ConstructionVehicleIcon.png"
+    },
+    {
+      "en": "BMS - White Whale",
+      "fr": "BMS - White Whale",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Cargoship.png"
+    },
+    {
+      "en": "BMS Black Bolt",
+      "fr": "BMS Black Bolt",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TrainEngineVehicleIcon.png"
+    },
+    {
+      "en": "BMS Bloodtender",
+      "fr": "BMS Bloodtender",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TrainHospitalItemIcon.png"
+    },
+    {
+      "en": "BMS Foreman Stacker",
+      "fr": "BMS Foreman Stacker",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityCraneIcon.png"
+    },
+    {
+      "en": "BMS Holdout",
+      "fr": "BMS Holdout",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/InfantryCarVehicleIcon.png"
+    },
+    {
+      "en": "BMS Linerunner",
+      "fr": "BMS Linerunner",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SmallGaugeFlatbedCarVehicleIcon.png"
+    },
+    {
+      "en": "BMS Longrider",
+      "fr": "BMS Longrider",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TrainCarVehicleIcon.png"
+    },
+    {
+      "en": "BMS Mineseeker",
+      "fr": "BMS Mineseeker",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SmallGaugeEngineVehicleIcon.png"
+    },
+    {
+      "en": "BMS Railtruck",
+      "fr": "BMS Railtruck",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SmallGaugeResourceCarVehicleIcon.png"
+    },
+    {
+      "en": "BMS Roadhouse",
+      "fr": "BMS Roadhouse",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TrainCabooseItemIcon.png"
+    },
+    {
+      "en": "BMS Rockhold",
+      "fr": "BMS Rockhold",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TrainCoalCarVehicleIcon.png"
+    },
+    {
+      "en": "BMS Stowheel",
+      "fr": "BMS Stowheel",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SmallTrainShippingContainerIcon.png"
+    },
+    {
+      "en": "BMS Tinderbox",
+      "fr": "BMS Tinderbox",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SmallTrainFuelContainerIcon.png"
+    },
+    {
+      "en": "Bolt of Zeus",
+      "fr": "Bolt of Zeus",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRPGShortCIcon.png"
+    },
+    {
+      "en": "Bomastone Grenade",
+      "fr": "Grenade Bomastone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GrenadeCItemIcon.png"
+    },
+    {
+      "en": "Bonesaw MK.3",
+      "fr": "Bonesaw MK.3",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATMortarItemIcon.png"
+    },
+    {
+      "en": "Booker Greyhound Model 910",
+      "fr": "Booker Greyhound Model 910",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleAutomaticWItemIcon.png"
+    },
+    {
+      "en": "Booker Storm Rifle Model 838",
+      "fr": "Fusil d'Assaut Booker Model 838",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AssaultRifleHeavyWItemIcon.png"
+    },
+    {
+      "en": "Border Base",
+      "fr": "Base Frontalière",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Foxhole-Border-Base.png"
+    },
+    {
+      "en": "Buckhorn CCQ-18",
+      "fr": "Buckhorn CCQ-18",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BayonetIcon.png"
+    },
+    {
+      "en": "Buckshot",
+      "fr": "Chevrotines",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ShotgunAmmoItemIcon.png"
+    },
+    {
+      "en": "Bunker (Tier 1)",
+      "fr": "Bunker (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1Icon.png"
+    },
+    {
+      "en": "Bunker (Tier 2)",
+      "fr": "Bunker (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2Icon.png"
+    },
+    {
+      "en": "Bunker (Tier 3)",
+      "fr": "Bunker (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3Icon.png"
+    },
+    {
+      "en": "Bunker Base (Tier 1)",
+      "fr": "Base Bunker (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1BaseIcon.png"
+    },
+    {
+      "en": "Bunker Base (Tier 2)",
+      "fr": "Base Bunker (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2BaseIcon.png"
+    },
+    {
+      "en": "Bunker Base (Tier 3)",
+      "fr": "Base Bunker (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3BaseIcon.png"
+    },
+    {
+      "en": "Bunker Corner (Tier 1)",
+      "fr": "Bunker d'Angle (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1CornerIcon.png"
+    },
+    {
+      "en": "Bunker Corner (Tier 2)",
+      "fr": "Bunker d'angle (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2CornerIcon.png"
+    },
+    {
+      "en": "Bunker Corner (Tier 3)",
+      "fr": "Bunker d'angle (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3CornerIcon.png"
+    },
+    {
+      "en": "Bunker Hearth (Tier 1)",
+      "fr": "Foyer de Bunker (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortFirePitIcon.png"
+    },
+    {
+      "en": "Bunker Hearth (Tier 2)",
+      "fr": "Foyer de Bunker (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortFirePitIcon.png"
+    },
+    {
+      "en": "Bunker Hearth (Tier 3)",
+      "fr": "Foyer de Bunker (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortFirePitIcon.png"
+    },
+    {
+      "en": "Bunker Ramp (Tier 1)",
+      "fr": "Rampe de bunker (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1RampIcon.png"
+    },
+    {
+      "en": "Bunker Ramp (Tier 2)",
+      "fr": "Rampe de bunker (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2RampIcon.png"
+    },
+    {
+      "en": "Bunker Ramp (Tier 3)",
+      "fr": "Rampe de bunker (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3RampIcon.png"
+    },
+    {
+      "en": "Burning Runestone",
+      "fr": "Burning Runestone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RunestoneAIcon.png"
+    },
+    {
+      "en": "Callahan",
+      "fr": "Callahan",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipBattleshipWIcon.png"
+    },
+    {
+      "en": "Caoivish Parka",
+      "fr": "Parka Caoivienne",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SnowUniformWIcon.png"
+    },
+    {
+      "en": "Carnyx Anti-Tank Rocket Launcher",
+      "fr": "Lance-Roquette Antichar Carnyx",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRPGHeavyWIcon.png"
+    },
+    {
+      "en": "Cascadier 873",
+      "fr": "Cascadier 873",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PistolLightWItemIcon.png"
+    },
+    {
+      "en": "Catara mo.II",
+      "fr": "Catara mo.II",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LightMachineGunIcon.png"
+    },
+    {
+      "en": "Catena rt.IV Auto-Rifle",
+      "fr": "Fusil Auto Catena rt.IV",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleAutomaticCIcon.png"
+    },
+    {
+      "en": "Catwalk Bridge",
+      "fr": "Pont de Passerelle",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilitieCatwalkPlatfromIcon.png"
+    },
+    {
+      "en": "Catwalk Platform",
+      "fr": "Plate-forme Passerelle",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityCatwalkRampConnectorIcon.png"
+    },
+    {
+      "en": "Catwalk Stairs",
+      "fr": "Escalier de Passerelle",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityCatwalkRampIcon.png"
+    },
+    {
+      "en": "Centurion MV-2",
+      "fr": "Centurion MV-2",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MechVehicleIcon.png"
+    },
+    {
+      "en": "Clancy Cinder M3",
+      "fr": "Clancy Cinder M3",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleLongW.png"
+    },
+    {
+      "en": "Clancy-Raca M4",
+      "fr": "Clancy-Raca M4",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SniperRifleItemIcon.png"
+    },
+    {
+      "en": "Cloud Tooth Rocket",
+      "fr": "Cloud Tooth Rocket",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftRocketAmmoItemIcon.png"
+    },
+    {
+      "en": "Cloudrunner's Vesture",
+      "fr": "Cloudrunner's Vesture",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ParatrooperUniformWIcon.png"
+    },
+    {
+      "en": "Cnute Cliffwrest",
+      "fr": "Cnute Cliffwrest",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HeavyTruckWItemIcon_copy.png"
+    },
+    {
+      "en": "Coal",
+      "fr": "Charbon",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/CoalIcon.png"
+    },
+    {
+      "en": "Coal Field",
+      "fr": "Gisement de Charbon",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Coal_Field_Image.jpg"
+    },
+    {
+      "en": "Coal Refinery",
+      "fr": "Raffinerie de Charbon",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilitiesCoolRefineryBaseIcon.png"
+    },
+    {
+      "en": "Coastal Gun",
+      "fr": "Canon Côtier",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Coastal_Gun_Image.jpg"
+    },
+    {
+      "en": "Coke",
+      "fr": "Coke",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/CokeIcon.png"
+    },
+    {
+      "en": "Collins Cannon 68mm",
+      "fr": "Canon Collins de 68 mm",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldAntiTankWarVehicleIcon.png"
+    },
+    {
+      "en": "Colonial Aircraft Engine (Large)",
+      "fr": "Moteur d'Avion Colonial (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftEngineIcon.png"
+    },
+    {
+      "en": "Colonial Aircraft Engine (Small)",
+      "fr": "Moteur d'Avion Colonial (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftPartSmallEngineCIcon.png"
+    },
+    {
+      "en": "Colonial Aircraft Mechanical Parts (Large)",
+      "fr": "Pièces Mécaniques d'Avion Colonial (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftFuselageIcon.png"
+    },
+    {
+      "en": "Colonial Aircraft Mechanical Parts (Small)",
+      "fr": "Pièces Mécaniques d'Avion Colonial (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftPartSmallMechanicalCIcon.png"
+    },
+    {
+      "en": "Cometa T2-9",
+      "fr": "Cometa T2-9",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RevolverItemIcon.png"
+    },
+    {
+      "en": "Component Field",
+      "fr": "Gisement de Composants",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Components_Field_Image.jpg"
+    },
+    {
+      "en": "Component Mine",
+      "fr": "Mine de Composants",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ComponentMineIcon.png"
+    },
+    {
+      "en": "Components",
+      "fr": "Composants",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ComponentsIcon.png"
+    },
+    {
+      "en": "Concrete Bridge",
+      "fr": "Pont en béton",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteBridgeIcon.png"
+    },
+    {
+      "en": "Concrete Foundation (1x1)",
+      "fr": "Fondation en béton (1x1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation01Icon.png"
+    },
+    {
+      "en": "Concrete Foundation (1x2)",
+      "fr": "Fondation Béton (1x2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation03Icon.png"
+    },
+    {
+      "en": "Concrete Foundation (2x2)",
+      "fr": "Fondation Béton (2x2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation04Icon.png"
+    },
+    {
+      "en": "Concrete Foundation Corner (1x1)",
+      "fr": "Fondation Béton en Coin (1x1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation02Icon.png"
+    },
+    {
+      "en": "Concrete Materials",
+      "fr": "Béton",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ConcreteBagIcon.png"
+    },
+    {
+      "en": "Concrete Mixer",
+      "fr": "Bétonnière",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteMixerIcon.png"
+    },
+    {
+      "en": "Conqueror",
+      "fr": "Conqueror",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipDestroyerCIcon.png"
+    },
+    {
+      "en": "Construction Equipment",
+      "fr": "Équipement de Construction",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConstructionEquipment.png"
+    },
+    {
+      "en": "Construction Materials",
+      "fr": "Matériaux de Construction",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ConstructionMaterialsIcon.png"
+    },
+    {
+      "en": "Construction Parts",
+      "fr": "Pièces de Construction",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConstructionPartsShippableIcon.png"
+    },
+    {
+      "en": "Construction Yard",
+      "fr": "CHANTIER DE CONSTRUCTION",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Construction_Yard_Image.jpg"
+    },
+    {
+      "en": "Copper",
+      "fr": "Cuivre",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResourceCopperIcon.png"
+    },
+    {
+      "en": "Copper Alloy",
+      "fr": "Alliage de Cuivre",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResourceCopperRefinedIcon.png"
+    },
+    {
+      "en": "Crane Railway Track",
+      "fr": "Voie Ferroviaire pour Grue",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/CraneRailTrackIcon.png"
+    },
+    {
+      "en": "Crate",
+      "fr": "Caisse",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/CrateItemIcon.png"
+    },
+    {
+      "en": "Crate Transfer Station",
+      "fr": "Station de Transfert de Caisses",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityTransferCrateIcon.png"
+    },
+    {
+      "en": "Cremari Mortar",
+      "fr": "Mortier Cremari",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarItemIcon.png"
+    },
+    {
+      "en": "Crespine Netting",
+      "fr": "Filet Crespine",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/WaterWallSplineIcon.png"
+    },
+    {
+      "en": "Critically Wounded Soldier",
+      "fr": "Soldat Grièvement Blessé",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/CriticallyWoundedIcon.png"
+    },
+    {
+      "en": "Crow's Foot Mine",
+      "fr": "Crow's Foot Mine",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/InfantryMineIcon.png"
+    },
+    {
+      "en": "Crow's Foot Minefield",
+      "fr": "Champ de Mines Crow’s Foot",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/InfantryMineSplineIcon.png"
+    },
+    {
+      "en": "Cullen Predator Mk. III",
+      "fr": "Cullen Predator Mk. III",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SuperTankWVehicleIcon.png"
+    },
+    {
+      "en": "Cutler Foebreaker",
+      "fr": "Cutler Foebreaker",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRPGTWIcon.png"
+    },
+    {
+      "en": "Cutler Launcher 4",
+      "fr": "Cutler Launcher 4",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RpgItemIcon.png"
+    },
+    {
+      "en": "DAE 1b-2 “Serra”",
+      "fr": "DAE 1b-2 “Serra”",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedInfantryCIcon.png"
+    },
+    {
+      "en": "DAE 1o-3 “Polybolos”",
+      "fr": "DAE 1o-3 “Polybolos”",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedIndirectCIcon.png"
+    },
+    {
+      "en": "DAE 2a-1 “Ruptura”",
+      "fr": "DAE 2a-1 “Ruptura”",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedCannonLargeC.png"
+    },
+    {
+      "en": "DAE 3b-2 “Hades' Net”",
+      "fr": "DAE 3b-2 “Hades' Net”",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedMultiCStructureIcon.png"
+    },
+    {
+      "en": "DAE 5b “Zeal”",
+      "fr": "DAE 5b “Zeal”",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedAircraftCIcon.png"
+    },
+    {
+      "en": "Daimon aK-5 “Harpy”",
+      "fr": "Daimon aK-5 “Harpy”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftFighter2CIcon.png"
+    },
+    {
+      "en": "Daimon eO-1 “Siren”",
+      "fr": "Daimon eO-1 “Siren”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftTorpedoCIcon.png"
+    },
+    {
+      "en": "Damaged Colonial Aircraft Engine (Large)",
+      "fr": "Moteur d'Avion Colonial Endommagé (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftEngineIcon.png"
+    },
+    {
+      "en": "Damaged Colonial Aircraft Engine (Small)",
+      "fr": "Moteur d'Avion Colonial Endommagé (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftPartSmallEngineCIcon.png"
+    },
+    {
+      "en": "Damaged Colonial Aircraft Mechanical Parts (Large)",
+      "fr": "Pièces Mécaniques d'Avion Colonial Endommagées (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftFuselageIcon.png"
+    },
+    {
+      "en": "Damaged Colonial Aircraft Mechanical Parts (Small)",
+      "fr": "Pièces Mécaniques d'Avion Colonial Endommagées (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftPartSmallMechanicalCIcon.png"
+    },
+    {
+      "en": "Damaged Components",
+      "fr": "Composants Endommagés",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ComponentsDamagedIcon.png"
+    },
+    {
+      "en": "Damaged Warden Aircraft Engine (Large)",
+      "fr": "Moteur d'Avion Warden Endommagé (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftPartLargeEngineWIcon.png"
+    },
+    {
+      "en": "Damaged Warden Aircraft Engine (Small)",
+      "fr": "Moteur d'Avion Warden Endommagé (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftSmallEngineWIcon.png"
+    },
+    {
+      "en": "Damaged Warden Aircraft Mechanical Parts (Large)",
+      "fr": "Pièces Mécaniques d'Avion Warden Endommagées (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftPartLargeMechanicalWIcon.png"
+    },
+    {
+      "en": "Damaged Warden Aircraft Mechanical Parts (Small)",
+      "fr": "Pièces Mécaniques d'Avion Warden Endommagées (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DamagedAircraftWingsIcon.png"
+    },
+    {
+      "en": "Das Krokodil by VAC",
+      "fr": "Das Krokodil par VAC",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightFreighterVehicleIcon.png"
+    },
+    {
+      "en": "Daucus isg.III",
+      "fr": "Daucus isg.III",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/InfantrySupportGunItemIcon.png"
+    },
+    {
+      "en": "Deployed “Typhon” ra.XII",
+      "fr": "Deployed “Typhon” ra.XII",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ATRifleTCIcon.png"
+    },
+    {
+      "en": "Deployed Abisme AT-99 Mine",
+      "fr": "Deployed Abisme AT-99 Mine",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AntiTankMineItemIcon.png"
+    },
+    {
+      "en": "Deployed Air Raid Siren",
+      "fr": "Sirène de Raid Aérien Déployée",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AirSirenTIcon.png"
+    },
+    {
+      "en": "Deployed Alligator Charge",
+      "fr": "Deployed Alligator Charge",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SatchelCharge.png"
+    },
+    {
+      "en": "Deployed Crow's Foot Mine",
+      "fr": "Deployed Crow's Foot Mine",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/InfantryMineIcon.png"
+    },
+    {
+      "en": "Deployed Cutler Foebreaker",
+      "fr": "Deployed Cutler Foebreaker",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ATRPGTWIcon.png"
+    },
+    {
+      "en": "Deployed Daucus isg.III",
+      "fr": "Deployed Daucus isg.III",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/InfantrySupportGunItemIcon.png"
+    },
+    {
+      "en": "Deployed E680-S Rudder Lock",
+      "fr": "Deployed E680-S Rudder Lock",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SeaMineIcon.png"
+    },
+    {
+      "en": "Deployed E681-B Hullbreaker Mine",
+      "fr": "Deployed E681-B Hullbreaker Mine",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SurfaceMineIcon.png"
+    },
+    {
+      "en": "Deployed Havoc Charge",
+      "fr": "Charge Havoc Déployée",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ExplosiveTripodIcon.png"
+    },
+    {
+      "en": "Deployed Havoc Charge Detonator",
+      "fr": "Deployed Havoc Charge Detonator",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SatchelChargeTIcon.png"
+    },
+    {
+      "en": "Deployed Hydra's Whisper",
+      "fr": "Deployed Hydra's Whisper",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BangaloreItemIcon.png"
+    },
+    {
+      "en": "Deployed Lamentum mm.IV",
+      "fr": "Deployed Lamentum mm.IV",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/HeavyMachineGunIcon.png"
+    },
+    {
+      "en": "Deployed Legion Vexillum",
+      "fr": "Deployed Legion Vexillum",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BannerTCItemIcon.png"
+    },
+    {
+      "en": "Deployed Listening Kit",
+      "fr": "Deployed Listening Kit",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ListeningKitIcon.png"
+    },
+    {
+      "en": "Deployed Malone Ratcatcher MK.1",
+      "fr": "Deployed Malone Ratcatcher MK.1",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MGHeavyTWItemIcon.png"
+    },
+    {
+      "en": "Deployed Mounted Bonesaw MK.3",
+      "fr": "Deployed Mounted Bonesaw MK.3",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ATMortarWTripodItemIcon.png"
+    },
+    {
+      "en": "Deployed Mounted Fissura gd.I",
+      "fr": "Deployed Mounted Fissura gd.I",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GrenadeLauncherTCIcon.png"
+    },
+    {
+      "en": "Deployed Tripod",
+      "fr": "Trépied déployé",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/DeployableTripodItemIcon.png"
+    },
+    {
+      "en": "Deployed War Ensign",
+      "fr": "Deployed War Ensign",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BannerTWItemIcon.png"
+    },
+    {
+      "en": "Deployed Wind Sock",
+      "fr": "Deployed Wind Sock",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/WindsockItemIcon.png"
+    },
+    {
+      "en": "Devitt Ironhide Mk. IV",
+      "fr": "Devitt Ironhide Mk. IV",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankWarDefensiveVehicleIcon.png"
+    },
+    {
+      "en": "Devitt Mk. III",
+      "fr": "Devitt Mk. III",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankWarVehicleIcon.png"
+    },
+    {
+      "en": "Devitt-Caine Mk. IV MMR",
+      "fr": "Devitt-Caine Mk. IV MMR",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankArtilleryWar.png"
+    },
+    {
+      "en": "Diesel",
+      "fr": "Diesel",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResourceFuelIcon.png"
+    },
+    {
+      "en": "Diesel Power Plant",
+      "fr": "Centrale Électrique Diesel",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/DiesePowerPlanetBaseIcon.png"
+    },
+    {
+      "en": "Double Bridge",
+      "fr": "Double Bridge",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/DrawbridgeIcon.png"
+    },
+    {
+      "en": "Dragon's Teeth",
+      "fr": "Dents de Dragon",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TankStopT3Icon.png"
+    },
+    {
+      "en": "Drummond 100a",
+      "fr": "Drummond 100a",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleWarVehicleIcon.png"
+    },
+    {
+      "en": "Drummond Loscann 55c",
+      "fr": "Drummond Loscann 55c",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleAmphibiousWarVehicleIcon.png"
+    },
+    {
+      "en": "Drummond Spitfire 100d",
+      "fr": "Drummond Spitfire 100d",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleOffensiveWarVehicleIcon.png"
+    },
+    {
+      "en": "Dry Dock",
+      "fr": "Cale Sèche",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/DryDockItemIcon.png"
+    },
+    {
+      "en": "Duncan's Coin 14.5mm",
+      "fr": "Duncan's Coin 14.5mm",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldAT2WIcon.png"
+    },
+    {
+      "en": "Dunne Caravaner 2f",
+      "fr": "Dunne Caravaner 2f",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BusWarIcon.png"
+    },
+    {
+      "en": "Dunne Dousing Engine 3r",
+      "fr": "Dunne Dousing Engine 3r",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AmbulanceFlameW.png"
+    },
+    {
+      "en": "Dunne Fuelrunner 2d",
+      "fr": "Dunne Fuelrunner 2d",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/OilTankerWarIcon.png"
+    },
+    {
+      "en": "Dunne Landrunner 12c",
+      "fr": "Dunne Landrunner 12c",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckMobilityWarVehicleIcon.png"
+    },
+    {
+      "en": "Dunne Leatherback 2a",
+      "fr": "Dunne Leatherback 2a",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckDefensiveWIcon.png"
+    },
+    {
+      "en": "Dunne Loadlugger 3c",
+      "fr": "Dunne Loadlugger 3c",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckUtilityWarVehicleIcon.png"
+    },
+    {
+      "en": "Dunne Responder 3e",
+      "fr": "Dunne Responder 3e",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AmbulanceWar.png"
+    },
+    {
+      "en": "Dunne Transport",
+      "fr": "Dunne Transport",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckWarVehicleIcon.png"
+    },
+    {
+      "en": "E680-S Rudder Lock",
+      "fr": "E680-S Rudder Lock",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SeaMineIcon.png"
+    },
+    {
+      "en": "E680-S Rudder Lock Minefield",
+      "fr": "E680-S Rudder Lock Minefield",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/WaterMineSplineIcon.png"
+    },
+    {
+      "en": "E681-B Hullbreaker Mine",
+      "fr": "E681-B Hullbreaker Mine",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SurfaceMineIcon.png"
+    },
+    {
+      "en": "E681-B Hullbreaker Minefield",
+      "fr": "E681-B Hullbreaker Minefield",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SurfaceMineSplineIcon.png"
+    },
+    {
+      "en": "Eleos Infantry Dagger",
+      "fr": "Eleos Infantry Dagger",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/StilSwordCIcon.png"
+    },
+    {
+      "en": "Emplacement House",
+      "fr": "MAISON ÉQUIPÉE DE MORTIER",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Emplacement_House_screenshot_squared.jpg"
+    },
+    {
+      "en": "Encampment",
+      "fr": "Campement",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EncampmentIcon.png"
+    },
+    {
+      "en": "Engine Room (Tier 2)",
+      "fr": "Générateur (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EngineRoomIcon.png"
+    },
+    {
+      "en": "Engine Room (Tier 3)",
+      "fr": "Générateur (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EngineRoomIcon.png"
+    },
+    {
+      "en": "Engineering Center",
+      "fr": "CENTRE D'INGÉNIERIE",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Engineering_Center_Screenshot_Squared.png"
+    },
+    {
+      "en": "Enriched Oil",
+      "fr": "Pétrole Enrichi",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/EnrichedOilIcon.png"
+    },
+    {
+      "en": "Explosive Powder",
+      "fr": "Poudre Explosive",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ExplosiveMaterialIcon.png"
+    },
+    {
+      "en": "Fabri Rucksack",
+      "fr": "Sac à dos Fabri",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/EngineerUniformCIcon.png"
+    },
+    {
+      "en": "Facility Power",
+      "fr": "Facility Power",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/IconFilterPower.png"
+    },
+    {
+      "en": "Factory",
+      "fr": "USINE",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FactorySquared.png"
+    },
+    {
+      "en": "Faden & Co. Augur Relay Bike",
+      "fr": "Faden & Co. Augur Relay Bike",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Motorcycle2IntelWVehicleIcon.png"
+    },
+    {
+      "en": "Falias Raiding Club",
+      "fr": "Falias Raiding Club",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/TrenchMaceWIcon.png"
+    },
+    {
+      "en": "Ferro 879",
+      "fr": "Ferro 879",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PistolItemIcon.png"
+    },
+    {
+      "en": "Fiddler Submachine Gun Model 868",
+      "fr": "Pistolet-mitrailleur Fiddler Model 868",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SubMachineGunIcon.png"
+    },
+    {
+      "en": "Field Bridge",
+      "fr": "Ponton",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FieldBridgeItemIcon.png"
+    },
+    {
+      "en": "Field Hospital",
+      "fr": "Hôpital de campagne",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FieldHospitalIcon.png"
+    },
+    {
+      "en": "Field Modification Center",
+      "fr": "Centre de Modification de campagne",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityModificationCenterIcon.png"
+    },
+    {
+      "en": "Field Range",
+      "fr": "Poêle",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchEmpFirePitIcon.png"
+    },
+    {
+      "en": "Fire Pit",
+      "fr": "Feu de Camp",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FirePitIcon.png"
+    },
+    {
+      "en": "Fire Suppression Room (Tier 2)",
+      "fr": "Salle Anti-incendie (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortFlameStructureIcon.png"
+    },
+    {
+      "en": "Fire Suppression Room (Tier 3)",
+      "fr": "Salle Anti-incendie (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortFlameStructureIcon.png"
+    },
+    {
+      "en": "First Aid Kit",
+      "fr": "Trousse de Premiers Soins",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FirstAidKitItem.png"
+    },
+    {
+      "en": "Fists",
+      "fr": "Fists",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FistItemIcon.png"
+    },
+    {
+      "en": "Flame Ammo",
+      "fr": "Munitions Incendiaires",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FlameAmmoIcon.png"
+    },
+    {
+      "en": "Flare Mortar Shell",
+      "fr": "Obus de Mortier Éclairant",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarAmmoIconFlare.png"
+    },
+    {
+      "en": "Flask",
+      "fr": "Flask",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MaintenanceSuppliesIcon.png"
+    },
+    {
+      "en": "Flight Mask",
+      "fr": "Masque de Vol",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PilotMaskIcon.png"
+    },
+    {
+      "en": "Flood Ascension Mk. V",
+      "fr": "Flood Ascension Mk. V",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Flood_Ascension_Mk._V_Vehicle_Icon.png"
+    },
+    {
+      "en": "Flood Juggernaut Mk. VII",
+      "fr": "Flood Juggernaut Mk. VII",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankWarDefensiveVehicleIcon.png"
+    },
+    {
+      "en": "Flood Mk. I",
+      "fr": "Flood Mk. I",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankWar.png"
+    },
+    {
+      "en": "Flood Mk. IX Stain",
+      "fr": "Flood Mk. IX Stain",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankHeavyArtilleryWIcon.png"
+    },
+    {
+      "en": "Flood Veilcleave Mk. X",
+      "fr": "Flood Veilcleave Mk. X",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankAAw.png"
+    },
+    {
+      "en": "Foundation (1x1)",
+      "fr": "Fondation (1x1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation01Icon.png"
+    },
+    {
+      "en": "Foundation (1x2)",
+      "fr": "Fondation (1x2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation03Icon.png"
+    },
+    {
+      "en": "Foundation (2x2)",
+      "fr": "Fondation (2x2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation04Icon.png"
+    },
+    {
+      "en": "Foundation Corner (1x1)",
+      "fr": "Fondation en Coin (1x1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ConcreteFoundation02Icon.png"
+    },
+    {
+      "en": "Foxhole",
+      "fr": "Abri de Combat",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/PvpFoxholeItemIcon.png"
+    },
+    {
+      "en": "Fuscina pi.I",
+      "fr": "Fuscina pi.I",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleLightCItemIcon.png"
+    },
+    {
+      "en": "G40 “Sagittarii”",
+      "fr": "G40 “Sagittarii”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldMachineGun.png"
+    },
+    {
+      "en": "GA6 “Cestus”",
+      "fr": "GA6 “Cestus”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldAT2CIcon.png"
+    },
+    {
+      "en": "Gallagher Brigand Mk. I",
+      "fr": "Gallagher Brigand Mk. I",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank2WIcon.png"
+    },
+    {
+      "en": "Gallagher Highwayman Mk. III",
+      "fr": "Gallagher Highwayman Mk. III",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank2MultiWIcon.png"
+    },
+    {
+      "en": "Gallagher Outlaw Mk. II",
+      "fr": "Gallagher Outlaw Mk. II",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank2RangeWIcon.png"
+    },
+    {
+      "en": "Gallagher Thornfall Mk. VI",
+      "fr": "Gallagher Thornfall Mk. VI",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTank2IndirectWIcon.png"
+    },
+    {
+      "en": "Garage",
+      "fr": "Garage",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Garage2022.png"
+    },
+    {
+      "en": "Garrisoned House - Large (Tier 1)",
+      "fr": "Maison Fortifiée - Grand (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Large (Tier 2)",
+      "fr": "Maison Fortifiée - Grand (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Large (Tier 3)",
+      "fr": "Maison Fortifiée - Grand (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Medium (Tier 1)",
+      "fr": "Maison Fortifiée - Moyen (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Medium (Tier 2)",
+      "fr": "Maison Fortifiée - Moyen (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Medium (Tier 3)",
+      "fr": "Maison Fortifiée - Moyen (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Small (Tier 1)",
+      "fr": "Maison Fortifiée - Petit (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Small (Tier 2)",
+      "fr": "Maison Fortifiée - Petit (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Garrisoned House - Small (Tier 3)",
+      "fr": "Maison Fortifiée - Petit (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/GarrisonStructureIcon.png"
+    },
+    {
+      "en": "Gas Mask",
+      "fr": "Masque à gaz",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GasmaskIcon.png"
+    },
+    {
+      "en": "Gas Mask Filter",
+      "fr": "Filtre de Masque à Gaz",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GasMaskFilterIcon.png"
+    },
+    {
+      "en": "Gate (Tier 1)",
+      "fr": "Portail (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Gate-T1Icon.png"
+    },
+    {
+      "en": "Gate (Tier 2)",
+      "fr": "Portail (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Gate-T2Icon.png"
+    },
+    {
+      "en": "Gate (Tier 3)",
+      "fr": "Portail (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Gate-T3Icon.png"
+    },
+    {
+      "en": "Gentleman's Peacoat",
+      "fr": "Gentleman's Peacoat",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/NavalUniformW.png"
+    },
+    {
+      "en": "Gravel",
+      "fr": "Gravier",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GroundMaterialsIcon.png"
+    },
+    {
+      "en": "Green Ash Grenade",
+      "fr": "Grenade Green Ash",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DeadlyGas01Icon.png"
+    },
+    {
+      "en": "Grenadier's Baldric",
+      "fr": "Baudrier de Grenadiers",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GrenadeUniformCIcon.png"
+    },
+    {
+      "en": "Gunner's Breastplate",
+      "fr": "Cuirasse",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ArmourUniformW.png"
+    },
+    {
+      "en": "H-10 “Pelekys”",
+      "fr": "H-10 “Pelekys”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankOffensiveCVehicleIcon.png"
+    },
+    {
+      "en": "H-19 “Vulcan”",
+      "fr": "H-19 “Vulcan”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankFlameCIcon.png"
+    },
+    {
+      "en": "H-5 “Hatchet”",
+      "fr": "H-5 “Hatchet”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankColVehicleIcon.png"
+    },
+    {
+      "en": "H-8 “Kranesca”",
+      "fr": "H-8 “Kranesca”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTankColMobilityVehicleIcon.png"
+    },
+    {
+      "en": "HA-1 “Sagaris”",
+      "fr": "HA-1 “Sagaris”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTank3CVehicleIcon.png"
+    },
+    {
+      "en": "Hammer",
+      "fr": "Marteau",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HammerIcon.png"
+    },
+    {
+      "en": "Havoc Charge",
+      "fr": "Charge Havoc",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ExplosiveTripodIcon.png"
+    },
+    {
+      "en": "Havoc Charge Detonator",
+      "fr": "Détonateur de Charge Havoc",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SatchelChargeTIcon.png"
+    },
+    {
+      "en": "HC-2 “Scorpion”",
+      "fr": "HC-2 “Scorpion”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTank2InfantryCVehicleIcon.png"
+    },
+    {
+      "en": "HC-7 “Ballista”",
+      "fr": "HC-7 “Ballista”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MortarTankVehicleIcon.png"
+    },
+    {
+      "en": "Heavy Explosive Powder",
+      "fr": "Poudre Explosive Lourde",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HeavyExplosiveMaterialsIcon.png"
+    },
+    {
+      "en": "Heavy Infantry Carrier",
+      "fr": "Transport de Troupe Lourd",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/RelicApc.png"
+    },
+    {
+      "en": "Heavy Oil",
+      "fr": "Pétrole Lourd",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HeavyOilIcon.png"
+    },
+    {
+      "en": "Heavy Topcoat",
+      "fr": "Pardessus Épais",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SnowUniformCIcon.png"
+    },
+    {
+      "en": "Herne QMW 1a Scourge Hunter",
+      "fr": "Herne QMW 1a Scourge Hunter",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MechWardenVehicleIcon.png"
+    },
+    {
+      "en": "HH-a “Javelin”",
+      "fr": "HH-a “Javelin”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalfTrackColVehicleIcon.png"
+    },
+    {
+      "en": "HH-b “Hoplite”",
+      "fr": "HH-b “Hoplite”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalfTrackColHeavyArmorVehicleIcon.png"
+    },
+    {
+      "en": "HH-d “Peltast”",
+      "fr": "HH-d “Peltast”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalfTrackArtilleryCIcon.png"
+    },
+    {
+      "en": "Hodari",
+      "fr": "Hodari",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SubmarineLightWItemIcon.png"
+    },
+    {
+      "en": "Hospital",
+      "fr": "HÔPITAL",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/HospitalIcon.png"
+    },
+    {
+      "en": "Huber Exalt 150mm",
+      "fr": "Huber Exalt 150mm",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/HeavyArtilleryW.png"
+    },
+    {
+      "en": "Huber Lariat 120mm",
+      "fr": "Huber Lariat 120 mm",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedHowitzerIcon.png"
+    },
+    {
+      "en": "Huber Starbreaker 94.5mm",
+      "fr": "Huber Starbreaker 94,5 mm",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedATLargeWIcon.png"
+    },
+    {
+      "en": "Hydra's Whisper",
+      "fr": "Hydra's Whisper",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BangaloreItemIcon.png"
+    },
+    {
+      "en": "Ignifist 30",
+      "fr": "Ignifist 30",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRPGLightCItemIcon.png"
+    },
+    {
+      "en": "Incendiary Mortar Shell",
+      "fr": "Obus de Mortier Incendiaire",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarAmmoIconFlame.png"
+    },
+    {
+      "en": "Infantry Battledress",
+      "fr": "Tenue d'infanterie",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SoldierUniformWIcon.png"
+    },
+    {
+      "en": "Infantry Kit Factory",
+      "fr": "Usine de Kit d'Infanterie",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilitySmallArmsFactoryIcon.png"
+    },
+    {
+      "en": "Infantry Support Gun Pillbox",
+      "fr": "Casemate à Canon de Soutien d'Infanterie",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ISGPillboxIcon.png"
+    },
+    {
+      "en": "Intelligence Center",
+      "fr": "CENTRE DE RENSEIGNEMENT",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/IntelligenceCenterIcon.png"
+    },
+    {
+      "en": "Intelligence Center Parts",
+      "fr": "Pièces de Centre de renseignement",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/IntelCenterShippableIcon.png"
+    },
+    {
+      "en": "Interceptor PA-12",
+      "fr": "Interceptor PA-12",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LandingShipCIcon.png"
+    },
+    {
+      "en": "Iron",
+      "fr": "Fer",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResouceIronIcon.png"
+    },
+    {
+      "en": "Iron Alloy",
+      "fr": "Alliage de Fer",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ResouceIronRefinedIcon.png"
+    },
+    {
+      "en": "ISG Overwatch Garrison (Tier 1)",
+      "fr": "ISG Overwatch Garrison (Tier 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortISGAIT1Icon.png"
+    },
+    {
+      "en": "ISG Overwatch Garrison (Tier 2)",
+      "fr": "ISG Overwatch Garrison (Tier 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortISGAIT2Icon.png"
+    },
+    {
+      "en": "ISG Overwatch Garrison (Tier 3)",
+      "fr": "ISG Overwatch Garrison (Tier 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortISGAIT3Icon.png"
+    },
+    {
+      "en": "K-81e “Sombre”",
+      "fr": "K-81e “Sombre”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightBoatInfantryCIcon.png"
+    },
+    {
+      "en": "Kb-12 “Oracle”",
+      "fr": "Kb-12 “Oracle”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Motorcycle2IntelCVehicleIcon.png"
+    },
+    {
+      "en": "Keep",
+      "fr": "Place Forte",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Keep_screenshot1.png"
+    },
+    {
+      "en": "King Gallant Mk. II",
+      "fr": "King Gallant Mk. II",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutTankOffensiveWIcon.png"
+    },
+    {
+      "en": "King Jester Mk. I-1",
+      "fr": "King Jester Mk. I-1",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutTankMultiWIcon.png"
+    },
+    {
+      "en": "King Spire Mk. I",
+      "fr": "King Spire Mk. I",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutTankWIcon.png"
+    },
+    {
+      "en": "Kivela Power Wheel 80-1",
+      "fr": "Kivela Power Wheel 80-1",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MotorcycleWIcon.png"
+    },
+    {
+      "en": "KLG901-2 Lunaire F",
+      "fr": "KLG901-2 Lunaire F",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GrenadeLauncherCItemIcon.png"
+    },
+    {
+      "en": "KRF1-750 Dragonfly",
+      "fr": "KRF1-750 Dragonfly",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ShotgunCItemIcon.png"
+    },
+    {
+      "en": "KRN886-127 Gast Machine Gun",
+      "fr": "KRN886-127 Gast Machine Gun",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MGCItemIcon.png"
+    },
+    {
+      "en": "KRR2-790 Omen",
+      "fr": "KRR2-790 Omen",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleLongC.png"
+    },
+    {
+      "en": "KRR3-792 Auger",
+      "fr": "KRR3-792 Auger",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SniperRifleCItemIcon.png"
+    },
+    {
+      "en": "Lamentum mm.IV",
+      "fr": "Lamentum mm.IV",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HeavyMachineGunIcon.png"
+    },
+    {
+      "en": "Lance-25 “Hasta”",
+      "fr": "Lance-25 “Hasta”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankATCIcon.png"
+    },
+    {
+      "en": "Lance-36",
+      "fr": "Lance-36",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTank.png"
+    },
+    {
+      "en": "Lance-40 “Halberd”",
+      "fr": "Lance-40 “Halberd”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Lance-40_Hallberd_Vehicle_Icon.png"
+    },
+    {
+      "en": "Lance-46 “Sarissa”",
+      "fr": "Lance-46 “Sarissa”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankHeavyArtilleryCIcon.png"
+    },
+    {
+      "en": "Lance-50 “Lampades”",
+      "fr": "Lance-50 “Lampades”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BattleTankAAC.png"
+    },
+    {
+      "en": "Large Assembly Station",
+      "fr": "Grande Station d'Assemblage",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/LargeAssemblyStationIcon.png"
+    },
+    {
+      "en": "Large Structure Foundation",
+      "fr": "FONDATION DE GRANDE STRUCTURE",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EMPT3Icon.png"
+    },
+    {
+      "en": "Leary AA-70 Bolas",
+      "fr": "Leary AA-70 Bolas",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedAircraftWIcon.png"
+    },
+    {
+      "en": "Leary Shellbore 68mm",
+      "fr": "Leary Shellbore 68 mm",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedATIcon.png"
+    },
+    {
+      "en": "Leary Snare Trap 20",
+      "fr": "Leary Snare Trap 20",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/EmplacedMGIcon.png"
+    },
+    {
+      "en": "Legion Vexillum",
+      "fr": "Vexillum de Légion",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BannerTCItemIcon.png"
+    },
+    {
+      "en": "Legionary Fatigues",
+      "fr": "Uniforme de légionnaire",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SoldierUniformCIcon.png"
+    },
+    {
+      "en": "Legionary's Oilcoat",
+      "fr": "Ciré du Légionnaire",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RainUniformCIcon.png"
+    },
+    {
+      "en": "Liquid Container",
+      "fr": "Conteneur de Liquide",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FuelTankIcon.png"
+    },
+    {
+      "en": "Liquid Silo",
+      "fr": "Silo à Liquide",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/OilSiloIcon.png"
+    },
+    {
+      "en": "Liquid Transfer Station",
+      "fr": "Station de Transfert de Liquide",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MaterialTransferStationLiquidIcon.png"
+    },
+    {
+      "en": "Listening Kit",
+      "fr": "Kit d'écoute",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ListeningKitIcon.png"
+    },
+    {
+      "en": "Lodesman's Lorica",
+      "fr": "Lodesman's Lorica",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PilotUniformCIcon.png"
+    },
+    {
+      "en": "Long Bridge",
+      "fr": "Long Bridge",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/DrawbridgeIcon.png"
+    },
+    {
+      "en": "Luminary Mk. II Harbinger",
+      "fr": "Luminary Mk. II Harbinger",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftFighterWIcon.png"
+    },
+    {
+      "en": "Luminary Mk. IV Herald",
+      "fr": "Luminary Mk. IV Herald",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftScoutWIcon.png"
+    },
+    {
+      "en": "Luminary Mk. VI Emissary",
+      "fr": "Luminary Mk. VI Emissary",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftScout2WIcon.png"
+    },
+    {
+      "en": "M925 Austringer Man-O-War",
+      "fr": "M925 Austringer Man-O-War",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftTorpedoWIcon.png"
+    },
+    {
+      "en": "MacConmara Shorerunner",
+      "fr": "MacConmara Shorerunner",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LandingShipWIcon.png"
+    },
+    {
+      "en": "Machine Gun Garrison (Tier 1)",
+      "fr": "Garnison de Mitrailleuses (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1MGunAIIcon.png"
+    },
+    {
+      "en": "Machine Gun Garrison (Tier 2)",
+      "fr": "Garnison de Mitrailleuses (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2MGunAIIcon.png"
+    },
+    {
+      "en": "Machine Gun Garrison (Tier 3)",
+      "fr": "Garnison de Mitrailleuses (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3MGunAIIcon.png"
+    },
+    {
+      "en": "Machine Gun Pillbox",
+      "fr": "Nid de Mitrailleuse",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MGPillboxIcon.png"
+    },
+    {
+      "en": "Magic Box",
+      "fr": "Boîte magique",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/StorageItemIcon.png"
+    },
+    {
+      "en": "Maintenance Supplies",
+      "fr": "Fournitures de Maintenance",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MaintenanceSuppliesIcon.png"
+    },
+    {
+      "en": "Maintenance Tunnel",
+      "fr": "Tunnel de Maintenance",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TunnelNetworkStructureIcon.png"
+    },
+    {
+      "en": "Malone MK.2",
+      "fr": "Malone MK.2",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MGWItemIcon.png"
+    },
+    {
+      "en": "Malone Ratcatcher MK.1",
+      "fr": "Malone Ratcatcher MK.1",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MGHeavyTWItemIcon.png"
+    },
+    {
+      "en": "Mammon 91-b",
+      "fr": "Mammon 91-b",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HEGrenadeItemIcon.png"
+    },
+    {
+      "en": "Manticore Mortar",
+      "fr": "Manticore Mortar",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarATItemIcon.png"
+    },
+    {
+      "en": "Mark II Raidbreaker",
+      "fr": "Mark II Raidbreaker",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AerialBombsIcon.png"
+    },
+    {
+      "en": "Mass Production Factory",
+      "fr": "Usine de Production de Masse",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MPF2.jpg"
+    },
+    {
+      "en": "Material Pallet",
+      "fr": "Palette de matériaux",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MaterialPlatformItemIcon.png"
+    },
+    {
+      "en": "Material Transfer Station",
+      "fr": "Station de transfert de Matériaux",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityResourceTransfer3Icon.png"
+    },
+    {
+      "en": "Materials Factory",
+      "fr": "Usine de Matériaux",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MetalworksFactoryBase.png"
+    },
+    {
+      "en": "Medic Fatigues",
+      "fr": "Tenue de Médecin",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MedicUniformCIcon.png"
+    },
+    {
+      "en": "Medical Room (Tier 1)",
+      "fr": "Salle Médicale (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FrotModMedicalRoomIcon.png"
+    },
+    {
+      "en": "Medical Room (Tier 2)",
+      "fr": "Salle Médicale (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FrotModMedicalRoomIcon.png"
+    },
+    {
+      "en": "Medical Room (Tier 3)",
+      "fr": "Salle Médicale (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FrotModMedicalRoomIcon.png"
+    },
+    {
+      "en": "Medicus Apron",
+      "fr": "Medicus Apron",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ArmourMedicUniformCIcon.png"
+    },
+    {
+      "en": "Mercy",
+      "fr": "Mercy",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipBattleshipAircraftWIcon.png"
+    },
+    {
+      "en": "Mergo-4 “Myrmidon”",
+      "fr": "Mergo-4 “Myrmidon”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftDiveCIcon.png"
+    },
+    {
+      "en": "Metal Beam",
+      "fr": "Poutrelle Métallique",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MetalBeamMaterialItemIcon.png"
+    },
+    {
+      "en": "Metalworks Factory",
+      "fr": "Usine de Métallurgie",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityRefinery2Icon.png"
+    },
+    {
+      "en": "Model-7 “Evie”",
+      "fr": "Model-7 “Evie”",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DepthChargeIcon.png"
+    },
+    {
+      "en": "Model-8 “Kappa”",
+      "fr": "Model-8 “Kappa”",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MiniDepthChargeAmmoIcon.png"
+    },
+    {
+      "en": "Moray Torpedo",
+      "fr": "Torpille Moray",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/TorpedoIcon.png"
+    },
+    {
+      "en": "Mortar Shell",
+      "fr": "Obus de Mortier",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarAmmoIcon.png"
+    },
+    {
+      "en": "Mounted Bonesaw MK.3",
+      "fr": "Bonesaw MK.3 Monté",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATMortarWTripodItemIcon.png"
+    },
+    {
+      "en": "Mounted Fissura gd.I",
+      "fr": "Fissura gd.I monté",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GrenadeLauncherTCIcon.png"
+    },
+    {
+      "en": "Mulloy Flying Squid",
+      "fr": "Mulloy Flying Squid",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Mulloy_Flying_Squid.png"
+    },
+    {
+      "en": "Mulloy LPC",
+      "fr": "Mulloy LPC",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LandingCraftWarVehicleIcon.png"
+    },
+    {
+      "en": "Nakki",
+      "fr": "Nakki",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipSubmarineWIcon.png"
+    },
+    {
+      "en": "Naval Buoy",
+      "fr": "Bouée Navale",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/WaterWallItemIcon.png"
+    },
+    {
+      "en": "Naval Hull Segments",
+      "fr": "Sections de Coque Navale",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ShipPart1.png"
+    },
+    {
+      "en": "Naval Shell Plating",
+      "fr": "Placage de Coque Navale",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ShipPart2.png"
+    },
+    {
+      "en": "Naval Turbine Components",
+      "fr": "Composants de Turbines Navales",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ShipPart3.png"
+    },
+    {
+      "en": "Navy Pier",
+      "fr": "Quai Maritime",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FieldPierIcon.png"
+    },
+    {
+      "en": "Neville Anti-Tank Rifle",
+      "fr": "Fusil Antichar Neville",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRifleItemIcon.png"
+    },
+    {
+      "en": "Niska Mk. I Gun Motor Carriage",
+      "fr": "Semi-chenillé Niska Mk. I",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalfTrackWarVehicleIcon.png"
+    },
+    {
+      "en": "Niska Mk. II Blinder",
+      "fr": "Niska Mk. II Blinder",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalfTrackOffensiveWarVehicleIcon.png"
+    },
+    {
+      "en": "Niska Mk. III Scar Twin",
+      "fr": "Niska Mk. III Scar Twin",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalftrackTwinW.png"
+    },
+    {
+      "en": "Niska-Rycker Mk. IX Skycaller",
+      "fr": "Niska-Rycker Mk. IX Skycaller",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/HalftrackMultiWIcon.png"
+    },
+    {
+      "en": "No.1 “The Liar” Submachine Gun",
+      "fr": "No.1 “The Liar” Submachine Gun",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SMGHeavyWItemIcon.png"
+    },
+    {
+      "en": "No.2 Loughcaster",
+      "fr": "No.2 Loughcaster",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleW.png"
+    },
+    {
+      "en": "No.2B Hawthorne",
+      "fr": "No.2B Hawthorne",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleShortWIcon.png"
+    },
+    {
+      "en": "No.4 The Pillory Scattergun",
+      "fr": "No.4 The Pillory Scattergun",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ShotgunWItemIcon.png"
+    },
+    {
+      "en": "Noble Firebrand Mk. XVII",
+      "fr": "Noble Firebrand Mk. XVII",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/DestroyerTankFlameWIcon.png"
+    },
+    {
+      "en": "Noble Widow MK. XIV",
+      "fr": "Noble Widow MK. XIV",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/DestroyerTankWVehicleIcon.png"
+    },
+    {
+      "en": "O-75b “Ares”",
+      "fr": "O-75b “Ares”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/SuperTankCtemIcon.png"
+    },
+    {
+      "en": "O'Brien V.101 Freeman",
+      "fr": "O'Brien V.101 Freeman",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarOffensiveWVehicleIcon.png"
+    },
+    {
+      "en": "O'Brien V.110",
+      "fr": "O'Brien V.110",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarWarVehicleIcon.png"
+    },
+    {
+      "en": "O'Brien V.113 Gravekeeper",
+      "fr": "O'Brien V.113 Gravekeeper",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarATWVehicleIcon.png"
+    },
+    {
+      "en": "O'Brien V.121 Highlander",
+      "fr": "O'Brien V.121 Highlander",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarMobilityWarVehicleIcon.png"
+    },
+    {
+      "en": "O'Brien V.130 Wild Jack",
+      "fr": "O'Brien V.130 Wild Jack",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarFlameWarVehicleIcon.png"
+    },
+    {
+      "en": "O'Brien V.190 Knave",
+      "fr": "O'Brien V.190 Knave",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarTwinWIcon.png"
+    },
+    {
+      "en": "O'Brien V.200 Squire",
+      "fr": "O'Brien V.200 Squire",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCar2MultiWIcon.png"
+    },
+    {
+      "en": "O'Brien Warsmith v.215",
+      "fr": "O'Brien Warsmith v.215",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/CombatCarWVehicleIcon.png"
+    },
+    {
+      "en": "Observation Bunker (Tier 1)",
+      "fr": "Bunker d'Observation (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ObservationBunkerT1Icon.png"
+    },
+    {
+      "en": "Observation Bunker (Tier 2)",
+      "fr": "Bunker d'observation (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ObservationBunkerT2ItemIcon.png"
+    },
+    {
+      "en": "Observation Bunker (Tier 3)",
+      "fr": "Bunker d'Observation (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ObservationBunkerT3ItemIcon.png"
+    },
+    {
+      "en": "Observation Tower",
+      "fr": "Tour d'observation",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ObservationTowerIcon.png"
+    },
+    {
+      "en": "Officer's Regalia",
+      "fr": "Parure d'Officier",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/OfficerUniformWIcon.png"
+    },
+    {
+      "en": "Officialis' Attire",
+      "fr": "Tenue d'Officialis",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/OfficerUniformCIcon.png"
+    },
+    {
+      "en": "Offshore Platform",
+      "fr": "Plateforme Offshore",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityMineOilRigIcon.png"
+    },
+    {
+      "en": "Oil",
+      "fr": "Pétrole",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/OilIcon.png"
+    },
+    {
+      "en": "Oil Field",
+      "fr": "Gisement de Pétrole",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Crude_Oil_Field.jpg"
+    },
+    {
+      "en": "Oil Refinery",
+      "fr": "Raffinerie de Pétrole",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/OilRefineryBaseIcon.png"
+    },
+    {
+      "en": "Oil Well",
+      "fr": "Puits de Pétrole",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/OilWellMineIcon.png"
+    },
+    {
+      "en": "Outrider's Mantle",
+      "fr": "Manteau d'Éclaireur",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ScoutUniformWIcon.png"
+    },
+    {
+      "en": "Padded Boiler Suit",
+      "fr": "Combinaison Rembourrée",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/TankUniformWIcon.png"
+    },
+    {
+      "en": "Pale Skull",
+      "fr": "Pale Skull",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LoreSkull.png"
+    },
+    {
+      "en": "Paratrooper's Ruck",
+      "fr": "Sac de Parachutiste",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ParatrooperBackpackItemIcon.png"
+    },
+    {
+      "en": "Peculiar Book",
+      "fr": "Peculiar Book",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LoreIcon3.png"
+    },
+    {
+      "en": "Petrol",
+      "fr": "Essence",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RefinedFuelIcon.png"
+    },
+    {
+      "en": "Physic's Cuirass",
+      "fr": "Physic's Cuirass",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ArmourMedicUniformWIcon.png"
+    },
+    {
+      "en": "Physician's Jacket",
+      "fr": "Veste de Médecin",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MedicUniformWIcon.png"
+    },
+    {
+      "en": "Pipe",
+      "fr": "Tuyau",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/EngineRoomPipeIcon.png"
+    },
+    {
+      "en": "Pipe (Transfer Point)",
+      "fr": "Tuyau (Transfer Point)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/LargeConnectorIcon.png"
+    },
+    {
+      "en": "Pipeline",
+      "fr": "Pipeline",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/PipelineSegmentIcon.png"
+    },
+    {
+      "en": "Pipeline (Overhead)",
+      "fr": "Pipeline (Aérien)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/OverheadPowelineIcon.png"
+    },
+    {
+      "en": "Pipeline (Underground)",
+      "fr": "Pipeline (Souterrain)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/PipeIntersectionIcon.png"
+    },
+    {
+      "en": "Pipeline Valve",
+      "fr": "Valve de Pipeline",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityPipeValveIcon.png"
+    },
+    {
+      "en": "PL-1 “Phalanx”",
+      "fr": "PL-1 “Phalanx”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ColonialRelicMediumTankVehicleIcon.png"
+    },
+    {
+      "en": "Poseidon",
+      "fr": "Poseidon",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeshipAircraftCIcon.png"
+    },
+    {
+      "en": "Post Office (Tier 1)",
+      "fr": "Post Office (Tier 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBasePostOfficeSquared.png"
+    },
+    {
+      "en": "Post Office (Tier 2)",
+      "fr": "Post Office (Tier 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBasePostOfficeSquared.png"
+    },
+    {
+      "en": "Post Office (Tier 3)",
+      "fr": "Post Office (Tier 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBasePostOfficeSquared.png"
+    },
+    {
+      "en": "Power Line",
+      "fr": "Ligne Électrique",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/PowelineIcon.png"
+    },
+    {
+      "en": "Power Pole",
+      "fr": "Poteau Électrique",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/PowerLineB.png"
+    },
+    {
+      "en": "Power Station",
+      "fr": "Centrale Électrique",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityPowerOilIcon.png"
+    },
+    {
+      "en": "Power Switch",
+      "fr": "Interrupteur",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityPowerBoxIcon.png"
+    },
+    {
+      "en": "Prepared Minefield",
+      "fr": "Champ de Mines Prédisposé",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MineHolesSplineIcon.png"
+    },
+    {
+      "en": "Preplaced Railway Track",
+      "fr": "Preplaced Railway Track",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RailTrackIcon.png"
+    },
+    {
+      "en": "Processed Construction Materials",
+      "fr": "Matériaux de Construction Traités",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ProcessedConstructionMaterialsIcon.png"
+    },
+    {
+      "en": "Prototype Kit",
+      "fr": "Kit de Prototype",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/PrototypeKitIcon.png"
+    },
+    {
+      "en": "Provisional Road",
+      "fr": "Route Provisoire",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityRoadItemIcon.png"
+    },
+    {
+      "en": "PT-815 Smoke Grenade",
+      "fr": "Grenade Fumigène PT-815",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/Smokegrenadeicon1.png"
+    },
+    {
+      "en": "Quillback Torpedo",
+      "fr": "Torpille Quillback",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MiniTorpedoAmmoIcon.png"
+    },
+    {
+      "en": "R-1 Hauler",
+      "fr": "R-1 Hauler",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckVehicleIcon.png"
+    },
+    {
+      "en": "R-12 - “Salus” Ambulance",
+      "fr": "Ambulance R-12 - \"Salus\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/Ambulance.png"
+    },
+    {
+      "en": "R-12b - “Salva” Flame Truck",
+      "fr": "Camion d'incendie R-12b - \"Salva\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AmbulanceFlameC.png"
+    },
+    {
+      "en": "R-15 - “Chariot”",
+      "fr": "R-15 - “Chariot”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/BusIcon.png"
+    },
+    {
+      "en": "R-17 “Retiarius” Skirmisher",
+      "fr": "R-17 “Retiarius” Skirmisher",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckMultiCIcon.png"
+    },
+    {
+      "en": "R-5 “Atlas” Hauler",
+      "fr": "R-5 “Atlas” Hauler",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckUtilityVehicleIcon.png"
+    },
+    {
+      "en": "R-5b “Sisyphus” Hauler",
+      "fr": "R-5b “Sisyphus” Hauler",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckMobilityCVehicleIcon.png"
+    },
+    {
+      "en": "R-9 “Speartip” Escort",
+      "fr": "R-9 “Speartip” Escort",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TruckOffensiveVehicleIcon.png"
+    },
+    {
+      "en": "Radar Bunker (Tier 1)",
+      "fr": "Radar Bunker (Tier 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortRadarT1ItemIcon.png"
+    },
+    {
+      "en": "Radar Bunker (Tier 2)",
+      "fr": "Radar Bunker (Tier 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortRadarT2ItemIcon.png"
+    },
+    {
+      "en": "Radar Bunker (Tier 3)",
+      "fr": "Radar Bunker (Tier 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortRadarT3ItemIcon.png"
+    },
+    {
+      "en": "Radio",
+      "fr": "Radio",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RadioItemIcon.png"
+    },
+    {
+      "en": "Radio Backpack",
+      "fr": "Transmetteur Radio",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RadioBackpackItemIcon.png"
+    },
+    {
+      "en": "Railway Track",
+      "fr": "Voie Ferroviaire",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RailTrackIcon.png"
+    },
+    {
+      "en": "Railway Track (Biarc)",
+      "fr": "Voie Ferroviaire (Biarc)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BiarcRailTrackIcon.png"
+    },
+    {
+      "en": "Railway Track (Foundation)",
+      "fr": "Voie Ferroviaire (Fondation)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FoundationRailTrackIcon.png"
+    },
+    {
+      "en": "Railway Track (Town)",
+      "fr": "Voie Ferroviaire (Town)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownRailTrackIcon.png"
+    },
+    {
+      "en": "Rare Alloys",
+      "fr": "Alliages Rares",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FacilityMaterials09Icon.png"
+    },
+    {
+      "en": "Rare Materials",
+      "fr": "Matériaux Rares",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FacilityMaterials12Icon.png"
+    },
+    {
+      "en": "Rare Metal",
+      "fr": "Métal Rare",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RareMaterialsIcon.png"
+    },
+    {
+      "en": "Recon Camo",
+      "fr": "Camouflage de Reconnaissance",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ScoutUniformCIcon.png"
+    },
+    {
+      "en": "Refined Materials",
+      "fr": "Matériaux Raffinés",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RefinedMaterialsIcon.png"
+    },
+    {
+      "en": "Refinery",
+      "fr": "RAFFINERIE",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RefinerySquared.png"
+    },
+    {
+      "en": "Relic Base (Large)",
+      "fr": "Ancienne Base (Grand)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Relic_Base_Large_Squared.png"
+    },
+    {
+      "en": "Relic Base (Medium)",
+      "fr": "Ancienne Base (Moyen)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Relic_Base_Medium_Squared.jpg"
+    },
+    {
+      "en": "Relic Base (Small)",
+      "fr": "Ancienne Base (Petit)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Relic_Base_Small_Squared.png"
+    },
+    {
+      "en": "Relic Materials",
+      "fr": "Anciens Matériaux",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RelicMaterialItemIcon.png"
+    },
+    {
+      "en": "Relic Vault",
+      "fr": "Relic Vault",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Relic_Bunker_Squared.png"
+    },
+    {
+      "en": "Remex Garb",
+      "fr": "Remex Garb",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/NavalUniformC.png"
+    },
+    {
+      "en": "Repurposed Truck",
+      "fr": "Camion reconverti",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/RelicTruckVehicleIcon.png"
+    },
+    {
+      "en": "Reserve Power",
+      "fr": "Puissance de Réserve",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ReservePower.png"
+    },
+    {
+      "en": "Resource Container",
+      "fr": "Conteneur de ressources",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ResourceContainerIcon.png"
+    },
+    {
+      "en": "Resource Transfer Station",
+      "fr": "Station de Transfert de Ressource",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/MaterialTransferStationIcon.png"
+    },
+    {
+      "en": "Rifle Garrison (Tier 1)",
+      "fr": "Garnison de Fusiliers (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT1GunAIIcon.png"
+    },
+    {
+      "en": "Rifle Garrison (Tier 2)",
+      "fr": "Garnison de Fusiliers (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT2GunAIIcon.png"
+    },
+    {
+      "en": "Rifle Garrison (Tier 3)",
+      "fr": "Garnison de Fusiliers (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortT3GunAIIcon.png"
+    },
+    {
+      "en": "Rifle Pillbox",
+      "fr": "Casemate à fusil",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/RiflePillboxIcon.png"
+    },
+    {
+      "en": "Rinnspeir Mk. I Zealot",
+      "fr": "Rinnspeir Mk. I Zealot",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftParatrooperWIcon.png"
+    },
+    {
+      "en": "Rinnspeir Ornitier-Class Gunship",
+      "fr": "Rinnspeir Ornitier-Class Gunship",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumBoatWVehicleIcon.png"
+    },
+    {
+      "en": "Rinnspeir Reefward Patrol Boat",
+      "fr": "Rinnspeir Reefward Patrol Boat",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightBoatSonarWIcon.png"
+    },
+    {
+      "en": "Rooster - Junkwagon",
+      "fr": "Rooster - Junkwagon",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ResourceTrailerIcon.png"
+    },
+    {
+      "en": "Rooster - Lamploader",
+      "fr": "Rooster - Lamploader",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FuelTrailerIcon.png"
+    },
+    {
+      "en": "Rooster - Tumblebox",
+      "fr": "Rooster - Tumblebox",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MaterialTrailerIcon.png"
+    },
+    {
+      "en": "RPG",
+      "fr": "Lance-roquettes",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RpgAmmoItemIcon.png"
+    },
+    {
+      "en": "RR-3 “Stolon” Tanker",
+      "fr": "Camion-citerne RR-3 “Stolon”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/OilTankerIcon.png"
+    },
+    {
+      "en": "Rusty Shovel",
+      "fr": "Rusty Shovel",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LoreShovelIcon.png"
+    },
+    {
+      "en": "Rycker 4/3-F Wasp Nest",
+      "fr": "Rycker 4/3-F Wasp Nest",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldMultiWItemIcon.png"
+    },
+    {
+      "en": "Safe House (Tier 1)",
+      "fr": "Planque (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Tier1Safehouse.jpg"
+    },
+    {
+      "en": "Safe House (Tier 2)",
+      "fr": "Planque (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Tier2SafehouseSquared.jpg"
+    },
+    {
+      "en": "Safe House (Tier 3)",
+      "fr": "Planque (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ScreenshotTier3SafehouseShelterSquared.png"
+    },
+    {
+      "en": "Salvage",
+      "fr": "Ferraille",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SalvageIcon.png"
+    },
+    {
+      "en": "Salvage Field",
+      "fr": "Gisement de Ferraille",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Salvage_Field_Squared.png"
+    },
+    {
+      "en": "Salvage Mine",
+      "fr": "Mine de Ferraille",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ScrapMineIcon.png"
+    },
+    {
+      "en": "Sampo Auto-Rifle 77",
+      "fr": "Fusil Auto Sampo 77",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleAutomaticW.png"
+    },
+    {
+      "en": "Sandbag",
+      "fr": "Sac de sable",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SandbagMaterialItemIcon.png"
+    },
+    {
+      "en": "Sandbag Cover",
+      "fr": "Couverture de sac de sable",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SandbagsStructureIcon.png"
+    },
+    {
+      "en": "Sandbag Wall",
+      "fr": "Mur de sacs de sable",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SandbagsWallIcon.png"
+    },
+    {
+      "en": "Sapper Gear",
+      "fr": "Tenue de Sapeur",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/EngineerUniformWIcon.png"
+    },
+    {
+      "en": "SC-3 Aerial Interceptor Array",
+      "fr": "SC-3 Aerial Interceptor Array",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortLargeRadarIcon.png"
+    },
+    {
+      "en": "SC-3 Aerial Interceptor Array Parts",
+      "fr": "SC-3 Aerial Interceptor Array Parts",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortLargeRadarShippbleIcon.png"
+    },
+    {
+      "en": "School (Tier 1)",
+      "fr": "School (Tier 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBaseSchoolSquared.png"
+    },
+    {
+      "en": "School (Tier 2)",
+      "fr": "School (Tier 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBaseSchoolSquared.png"
+    },
+    {
+      "en": "School (Tier 3)",
+      "fr": "School (Tier 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBaseSchoolSquared.png"
+    },
+    {
+      "en": "Seaport",
+      "fr": "Port",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Seaport.jpg"
+    },
+    {
+      "en": "Sharkey-Devitt Birdeater Mk. I",
+      "fr": "Sharkey-Devitt Birdeater Mk. I",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightTank3WVehicleIcon.png"
+    },
+    {
+      "en": "Sharp Runestone",
+      "fr": "Sharp Runestone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RunestoneEIcon.png"
+    },
+    {
+      "en": "Shatter Missile",
+      "fr": "Missile Briseur",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DemolitionRocketAmmoIcon.png"
+    },
+    {
+      "en": "Shimmering Runestone",
+      "fr": "Shimmering Runestone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RunestoneWIcon.png"
+    },
+    {
+      "en": "Shippable Crate",
+      "fr": "CAISSE EXPEDIABLE",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ProductionPartsStructureIcon.png"
+    },
+    {
+      "en": "Shipping Container",
+      "fr": "Conteneur de transport",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/ShippingContainerStructureIcon.png"
+    },
+    {
+      "en": "Shipyard",
+      "fr": "CHANTIER NAVAL",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Img_Shipyard_Squared.png"
+    },
+    {
+      "en": "Shovel",
+      "fr": "Pelle",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ShovelIcon.png"
+    },
+    {
+      "en": "Shrapnel Mortar Shell",
+      "fr": "Obus de Mortier à Fragmentation",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarAmmoIconShrapnel.png"
+    },
+    {
+      "en": "Signpost",
+      "fr": "PANNEAU",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BuildableSignpostIcon.png"
+    },
+    {
+      "en": "Silverhand - Mk. IV",
+      "fr": "Silverhand - Mk. IV",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/WardenMediumTankIcon.png"
+    },
+    {
+      "en": "Silverhand Chieftain - Mk. VI",
+      "fr": "Silverhand Chieftain - Mk. VI",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTankSiegeWVehicleIcon.png"
+    },
+    {
+      "en": "Silverhand Lordscar - Mk. X",
+      "fr": "Silverhand Lordscar - Mk. X",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumTankATWIcon.png"
+    },
+    {
+      "en": "Sledge Hammer",
+      "fr": "Masse",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SledgeHammerItemIcon.png"
+    },
+    {
+      "en": "Slick Runestone",
+      "fr": "Slick Runestone",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RunestoneBIcon.png"
+    },
+    {
+      "en": "Small Assembly Station",
+      "fr": "Petite Station d'Assemblage",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AssemblyStationIcon.png"
+    },
+    {
+      "en": "Small Gauge Railway Track",
+      "fr": "Petite Voie Ferroviaire",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SmallRailTrackIcon.png"
+    },
+    {
+      "en": "Small Gauge Railway Track (Biarc)",
+      "fr": "Petite Voie Ferroviaire (Biarc)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/BiarcSmallRailTrackIcon.png"
+    },
+    {
+      "en": "Small Gauge Railway Track (Foundation)",
+      "fr": "Petite Voie Ferroviaire (Fondation)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FoundationSmallRailTrackIcon.png"
+    },
+    {
+      "en": "Small key",
+      "fr": "Small key",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/Key01Icon.png"
+    },
+    {
+      "en": "Soldier Supplies",
+      "fr": "Fournitures de Soldat",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ClothItemIcon.png"
+    },
+    {
+      "en": "Specialist's Overcoat",
+      "fr": "Manteau de Spécialiste",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AmmoUniformWIcon.png"
+    },
+    {
+      "en": "Staff Car",
+      "fr": "Voiture d'état-major",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/RelicCarVehicleIcon.png"
+    },
+    {
+      "en": "Stationary Crane",
+      "fr": "Grue Fixe",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/StaticCraneItemIcon.png"
+    },
+    {
+      "en": "Stationary Harvester (Coal)",
+      "fr": "Moissonneuse Fixe (Charbon)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityMineResource4Icon.png"
+    },
+    {
+      "en": "Stationary Harvester (Components)",
+      "fr": "Moissonneuse Fixe (Composants)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityMineResource2Icon.png"
+    },
+    {
+      "en": "Stationary Harvester (Salvage)",
+      "fr": "Excavatrice Fixe (Ferraille)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityMineResource1Icon.png"
+    },
+    {
+      "en": "Stationary Harvester (Sulfur)",
+      "fr": "Excavatrice Fixe (Soufre)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityMineResource3Icon.png"
+    },
+    {
+      "en": "Steel Construction Materials",
+      "fr": "Matériaux de Construction en Acier",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SteelConstructionMaterialsIcon.png"
+    },
+    {
+      "en": "Storage Box",
+      "fr": "Coffre",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/StorageItemIcon.png"
+    },
+    {
+      "en": "Storage Depot",
+      "fr": "Dépôt",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Storage_Depot_Squared.png"
+    },
+    {
+      "en": "Storage Room (Tier 2)",
+      "fr": "Salle de Stockage (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AmmoRoomIcon.png"
+    },
+    {
+      "en": "Storage Room (Tier 3)",
+      "fr": "Salle de Stockage (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/AmmoRoomIcon.png"
+    },
+    {
+      "en": "Storm Cannon",
+      "fr": "CANON STORM",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/LongRangedArtilleryIcon.png"
+    },
+    {
+      "en": "Storm Cannon Parts",
+      "fr": "Pièces de Canon Storm",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/StormCannonShippableIcon.png"
+    },
+    {
+      "en": "Storm Tank",
+      "fr": "Char Tempête",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/RelicLightTankVehicleIcon.png"
+    },
+    {
+      "en": "Strider",
+      "fr": "Strider",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/MediumBoatCIcon.png"
+    },
+    {
+      "en": "Structure Parts",
+      "fr": "Pièces de Structure",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/StructureEquipmentShippableIcon.png"
+    },
+    {
+      "en": "Sulfur",
+      "fr": "Soufre",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/SulfurIcon.png"
+    },
+    {
+      "en": "Sulfur Field",
+      "fr": "Gisement de Soufre",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Sulfur_Field_Image.jpg"
+    },
+    {
+      "en": "Sulfur Mine",
+      "fr": "Mine de Soufre",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/SulfurMineStructureIcon.png"
+    },
+    {
+      "en": "Swallowtail 988/127-2",
+      "fr": "Swallowtail 988/127-2",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/FieldMachineGunWar.png"
+    },
+    {
+      "en": "T12 “Actaeon” Tankette",
+      "fr": "Chenillette T12 \"Actaeon\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TanketteCVehicleIcon.png"
+    },
+    {
+      "en": "T13 “Deioneus” Rocket Battery",
+      "fr": "Batterie de Roquette T13 \"Deioneus\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TanketteMultiCIcon.png"
+    },
+    {
+      "en": "T14 “Vesta” Tankette",
+      "fr": "Chenillette T14 \"Vesta\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TanketteFlameCIcon.png"
+    },
+    {
+      "en": "T20 “Ixion” Tankette",
+      "fr": "Chenillette T20 \"Ixion\"",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TanketteOffensiveCVehicleIcon.png"
+    },
+    {
+      "en": "T3 “Xiphos”",
+      "fr": "T3 “Xiphos”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarVehicleIcon.png"
+    },
+    {
+      "en": "T5 “Percutio”",
+      "fr": "T5 “Percutio”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarOffensiveCVehicleIcon.png"
+    },
+    {
+      "en": "T8 “Gemini”",
+      "fr": "T8 “Gemini”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ArmoredCarTwinCItemIcon.png"
+    },
+    {
+      "en": "Tank Trap",
+      "fr": "Hérisson tchèque",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TankStopIcon.png"
+    },
+    {
+      "en": "Tankman's Coveralls",
+      "fr": "Combinaison de Tankiste",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/TankUniformCIcon.png"
+    },
+    {
+      "en": "Tempest Cannon RA-2",
+      "fr": "Canon Tempest RA-2",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/TrainLRArtilleryVehicleIcon.png"
+    },
+    {
+      "en": "Tenta Torpedo",
+      "fr": "Torpille Tenta",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftTorpedoAmmoIcon.png"
+    },
+    {
+      "en": "The Hangman 757",
+      "fr": "Le Hangman 757",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RevolvingRifleWItemIcon.png"
+    },
+    {
+      "en": "The Ospreay",
+      "fr": "L'Ospreay",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/GrenadeAdapterIcon.png"
+    },
+    {
+      "en": "The P-A-C “Bastard” Burst Launcher",
+      "fr": "The P-A-C “Bastard” Burst Launcher",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRPGUtilityWIcon.png"
+    },
+    {
+      "en": "Thermal Shielding",
+      "fr": "Blindage Thermique",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FacilityMaterials11Icon.png"
+    },
+    {
+      "en": "Tin Case",
+      "fr": "Tin Case",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/TobaccoPickupIcon.png"
+    },
+    {
+      "en": "Titan",
+      "fr": "Titan",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipBattleshipCIcon.png"
+    },
+    {
+      "en": "Town Center (Tier 1)",
+      "fr": "Town Center (Tier 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBaseSquared.png"
+    },
+    {
+      "en": "Town Center (Tier 2)",
+      "fr": "Town Center (Tier 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBaseSquared.png"
+    },
+    {
+      "en": "Town Center (Tier 3)",
+      "fr": "Town Center (Tier 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TownBaseSquared.png"
+    },
+    {
+      "en": "Toxot-902 “Blind Silver”",
+      "fr": "Toxot-902 “Blind Silver”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftFigtherCIcon.png"
+    },
+    {
+      "en": "Train Bridge (Long)",
+      "fr": "Train Bridge (Long)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrainBridgeIcon.png"
+    },
+    {
+      "en": "Train Bridge (Short)",
+      "fr": "Train Bridge (Short)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrainBridgeIcon.png"
+    },
+    {
+      "en": "Trauma Kit",
+      "fr": "Kit de Réanimation",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/TraumaKitItemIcon.png"
+    },
+    {
+      "en": "Tremola Grenade GPb-1",
+      "fr": "Grenade Tremola GPb-1",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/HELaunchedGrenadeItemIcon.png"
+    },
+    {
+      "en": "Trench (Tier 1)",
+      "fr": "Tranchée (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT1Icon.png"
+    },
+    {
+      "en": "Trench (Tier 2)",
+      "fr": "Tranchée (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT2Icon.png"
+    },
+    {
+      "en": "Trench (Tier 3)",
+      "fr": "Tranchée (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT3Icon.png"
+    },
+    {
+      "en": "Trench Connector (Tier 1)",
+      "fr": "Connecteur de tranchée (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT1ConnectorIcon.png"
+    },
+    {
+      "en": "Trench Connector (Tier 2)",
+      "fr": "Connecteur de tranchée (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT2ConnectorIcon.png"
+    },
+    {
+      "en": "Trench Connector (Tier 3)",
+      "fr": "Connecteur de tranchée (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT3ConnectorIcon.png"
+    },
+    {
+      "en": "Trench Emplacement (Tier 1)",
+      "fr": "Tranchée d'emplacement (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT1EmplacementIcon.png"
+    },
+    {
+      "en": "Trench Emplacement (Tier 2)",
+      "fr": "Redoute d'Artillerie (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT2EmplacementIcon.png"
+    },
+    {
+      "en": "Trench Emplacement (Tier 3)",
+      "fr": "Redoute d'Artillerie (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT3EmplacementIcon.png"
+    },
+    {
+      "en": "Trench Intersection (Tier 1)",
+      "fr": "Intersection de Tranchée (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT1IntIcon.png"
+    },
+    {
+      "en": "Trench Intersection (Tier 2)",
+      "fr": "Intersection de Tranchée (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT2IntIcon.png"
+    },
+    {
+      "en": "Trench Intersection (Tier 3)",
+      "fr": "Intersection de Tranchée (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/TrenchT3IntIcon.png"
+    },
+    {
+      "en": "Tripod",
+      "fr": "Trépied",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/DeployableTripodItemIcon.png"
+    },
+    {
+      "en": "Tulka I1.9 White Raven",
+      "fr": "Tulka I1.9 White Raven",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftWaterWIcon.png"
+    },
+    {
+      "en": "Tulka P4 Welkinrive",
+      "fr": "Tulka P4 Welkinrive",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftBomberWIcon.png"
+    },
+    {
+      "en": "Tulka S2 Wyvern",
+      "fr": "Tulka S2 Wyvern",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftRocketWIcon.png"
+    },
+    {
+      "en": "Tümmler by VAC",
+      "fr": "Tümmler by VAC",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LargeShipLiquidShipIcon.png"
+    },
+    {
+      "en": "Two Tier Bridge",
+      "fr": "Two Tier Bridge",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/DrawbridgeIcon.png"
+    },
+    {
+      "en": "Type B - “Lucian”",
+      "fr": "Type B - “Lucian”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/GunBoat2CVehicleIcon.png"
+    },
+    {
+      "en": "Type C - “Charon”",
+      "fr": "Type C - “Charon”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/GunBoatCHullIcon.png"
+    },
+    {
+      "en": "Type F - “Abyss Trawler”",
+      "fr": "Type F - “Abyss Trawler”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/LightBoatSonarCIcon.png"
+    },
+    {
+      "en": "Underground Fortress",
+      "fr": "Forteresse Souterraine",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortGarrisonStationIcon.png"
+    },
+    {
+      "en": "Underground Fortress Parts",
+      "fr": "Pièces de Forteresse Souterraine",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FortGarrisonStationIcon.png"
+    },
+    {
+      "en": "Unstable Substances",
+      "fr": "Substances Instables",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FacilityMaterials10Icon.png"
+    },
+    {
+      "en": "UV-05 “Collector”",
+      "fr": "UV-05 “Collector”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleIcon.png"
+    },
+    {
+      "en": "UV-05a “Argonaut”",
+      "fr": "UV-05a “Argonaut”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleMobilityVehicleIcon.png"
+    },
+    {
+      "en": "UV-24 “Icarus”",
+      "fr": "UV-24 “Icarus”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleOffensiveVehicleIcon.png"
+    },
+    {
+      "en": "UV-5c “Odyssey”",
+      "fr": "UV-5c “Odyssey”",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/ScoutVehicleUtilityCVehicleIcon.png"
+    },
+    {
+      "en": "V-1 Tzykalia",
+      "fr": "V-1 Tzykalia",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftBomberCIcon.png"
+    },
+    {
+      "en": "V-5b Pegasus",
+      "fr": "V-5b Pegasus",
+      "categorie": "Véhicule",
+      "image": "https://foxhole.wiki.gg/images/AircraftParatrooperCIcon.png"
+    },
+    {
+      "en": "Velian Flak Vest",
+      "fr": "Gilet pare-balles Velian",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ArmourUniformC.png"
+    },
+    {
+      "en": "Venom c.II 35",
+      "fr": "Venom c.II 35",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRPGCItemIcon.png"
+    },
+    {
+      "en": "Volta r.I Repeater",
+      "fr": "Volta r.I Repeater",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/RifleHeavyCItemIcon.png"
+    },
+    {
+      "en": "Wall (Tier 1)",
+      "fr": "Mur (Niveau 1)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Wall-T1Icon.png"
+    },
+    {
+      "en": "Wall (Tier 2)",
+      "fr": "Mur (Niveau 2)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Wall-T2Icon.png"
+    },
+    {
+      "en": "Wall (Tier 3)",
+      "fr": "Mur (Niveau 3)",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/Wall-T3Icon.png"
+    },
+    {
+      "en": "War Ensign",
+      "fr": "Étendard de Guerre",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/BannerTWItemIcon.png"
+    },
+    {
+      "en": "Warden Aircraft Engine (Large)",
+      "fr": "Moteur d'Avion Warden (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftPartLargeEngineWIcon.png"
+    },
+    {
+      "en": "Warden Aircraft Engine (Small)",
+      "fr": "Moteur d'Avion Warden (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftSmallEngineWIcon.png"
+    },
+    {
+      "en": "Warden Aircraft Mechanical Parts (Large)",
+      "fr": "Pièces Mécaniques d'Avion Warden (Grand)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftPartLargeMechanicalWIcon.png"
+    },
+    {
+      "en": "Warden Aircraft Mechanical Parts (Small)",
+      "fr": "Pièces Mécaniques d'Avion Warden (Petit)",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/AircraftWingsIcon.png"
+    },
+    {
+      "en": "Watch Tower",
+      "fr": "Tour de guet",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/WatchTowerStructureIcon.png"
+    },
+    {
+      "en": "Water",
+      "fr": "Eau",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/WaterIcon.png"
+    },
+    {
+      "en": "Water Bucket",
+      "fr": "Seau d'eau",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/LoreBucket.png"
+    },
+    {
+      "en": "Water Pump",
+      "fr": "Pompe à Eau",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/FacilityMineWaterIcon.png"
+    },
+    {
+      "en": "Weather Station",
+      "fr": "Station Météo",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/WeatherStationIcon.png"
+    },
+    {
+      "en": "Weather Station Parts",
+      "fr": "Pièces de Station Météo",
+      "categorie": "Bâtiment",
+      "image": "https://foxhole.wiki.gg/images/WeatherStationShippableIcon.png"
+    },
+    {
+      "en": "White Arrow",
+      "fr": "White Arrow",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/ATRocketAmmo_Single_Icon.png"
+    },
+    {
+      "en": "White Ember Bomblet",
+      "fr": "White Ember Bomblet",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/MortarATAmmoIcon.png"
+    },
+    {
+      "en": "Willow's Bane Ammo",
+      "fr": "Munition pour Willow's Bane",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FlamePackWIcon.png"
+    },
+    {
+      "en": "Willow's Bane Model 845",
+      "fr": "Willow's Bane Model 845",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/FlamegunWICon.png"
+    },
+    {
+      "en": "Wind Sock",
+      "fr": "Manche à Air",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/WindsockItemIcon.png"
+    },
+    {
+      "en": "Wounded Player",
+      "fr": "Joueur Blessé",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/WoundedIcon.png"
+    },
+    {
+      "en": "Wreckage",
+      "fr": "Débris",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/Salvage02Icon.png"
+    },
+    {
+      "en": "Wrench",
+      "fr": "Clé à Molette",
+      "categorie": "Objet",
+      "image": "https://foxhole.wiki.gg/images/WorkWrench.png"
+    }
+  ],
   "RESISTANCE_TABLE": {
     "Véhicule léger": {
       "Explosif anti-char": 25,
@@ -10552,5 +14844,5 @@
       "Fumée": 100
     }
   },
-  "fetchedAt": "2026-12-11T11:44:41.647Z"
+  "fetchedAt": "2026-12-21T22:17:18.160Z"
 }

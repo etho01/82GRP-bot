@@ -6,6 +6,7 @@ import * as path from 'node:path';
 // Cargo du wiki Foxhole (https://foxhole.wiki.gg), au lieu de constantes codées en dur.
 
 const API_URL = 'https://foxhole.wiki.gg/api.php';
+const IMAGES_URL = 'https://foxhole.wiki.gg/images/';
 const CACHE_FILE = path.join(process.cwd(), 'data', 'foxholeVehicles.cache.json');
 
 export interface Armement {
@@ -72,6 +73,16 @@ export interface MunitionData {
     cout: CoutMateriau[] | null;
 }
 
+// Entrée de la liste ALL : un élément du jeu avec son nom anglais (nom du wiki) et français
+export interface TraductionData {
+    en: string;
+    // Nom français du jeu ; identique au nom anglais quand le jeu ne le traduit pas (ex: noms propres)
+    fr: string;
+    categorie: CategorieElement;
+    // URL de l'icône sur le wiki (utilisable directement dans un embed Discord), null si aucune
+    image: string | null;
+}
+
 export interface FoxholeData {
     WARDEN_VEHICLE: VehicleData[];
     WARDEN_TANK: VehicleData[];
@@ -102,6 +113,8 @@ export interface FoxholeData {
     WARDEN_MUNITION: MunitionData[];
     COLO_MUNITION: MunitionData[];
     BOTH_MUNITION: MunitionData[];
+    // Tous les éléments du jeu (véhicules, bâtiments, objets) avec leur nom anglais et français
+    ALL: TraductionData[];
     // Pourcentage de dégâts en moins par type de dégât, selon le type de blindage (clé = VehicleData.resistance)
     RESISTANCE_TABLE: Record<Resistance, Record<DamageType, number>>;
     fetchedAt: string;
@@ -202,6 +215,13 @@ export enum Materiau {
     FIL_BARBELE = 'Fil Barbelé',
 }
 
+// Nature d'un élément de la liste ALL (table du wiki d'où il provient)
+export enum CategorieElement {
+    VEHICULE = 'Véhicule',
+    BATIMENT = 'Bâtiment',
+    OBJET = 'Objet',
+}
+
 // Catégorie du bot dans laquelle un bâtiment est classé, d'après son "type" du wiki
 export enum StructureCategory {
     DEFENSE = 'DEFENSE',
@@ -247,7 +267,16 @@ async function cargoQuery(params: Record<string, string | number>): Promise<Carg
     url.searchParams.set('format', 'json');
     for (const [k, v] of Object.entries(params)) url.searchParams.set(k, String(v));
 
-    const res = await fetch(url.toString());
+    // Le wiki limite le nombre de requêtes (HTTP 429) : on réessaie en attendant de plus en plus
+    // longtemps (ou le délai indiqué par l'en-tête Retry-After).
+    const MAX_TENTATIVES = 6;
+    let res = await fetch(url.toString());
+    for (let tentative = 1; res.status === 429 && tentative < MAX_TENTATIVES; tentative++) {
+        const retryAfter = parseInt(res.headers.get('retry-after') ?? '', 10);
+        const delaiMs = Number.isNaN(retryAfter) ? 1000 * 2 ** (tentative - 1) : retryAfter * 1000;
+        await new Promise(resolve => setTimeout(resolve, delaiMs));
+        res = await fetch(url.toString());
+    }
     if (!res.ok) throw new Error(`Foxhole wiki API: HTTP ${res.status}`);
 
     const json = await res.json() as { cargoquery?: { title: CargoRow }[]; error?: unknown };
@@ -479,9 +508,74 @@ export function classifyMunition(row: CargoRow): { utilisableSeul: boolean } | n
     return null;
 }
 
+// Filtre de la table "Localization" (≈ 7000 textes) pour limiter le nombre de pages demandées
+// (le wiki renvoie HTTP 429 au-delà d'un certain nombre de requêtes) : seulement les textes
+// traduits, et pas les phrases longues (descriptions, 6 espaces ou plus) qui ne sont jamais des noms.
+const LOCALIZATION_WHERE = 'fr<>"" AND en NOT LIKE "% % % % % % %"';
+
+// Normalise un texte pour comparer un nom du wiki à un texte du jeu (guillemets typographiques,
+// espaces multiples, casse)
+const normalizeForLookup = (s: string): string =>
+    s.replace(/[“”«»]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+
+// URL directe d'un fichier du wiki : wiki.gg sert les fichiers à plat sous /images/, avec les
+// espaces remplacés par des "_" (ex: "Light Artillery Ammo.png" -> /images/Light_Artillery_Ammo.png)
+export function imageUrl(fichier: string | undefined): string | null {
+    const nom = fichier?.trim();
+    if (!nom) return null;
+    return `${IMAGES_URL}${encodeURIComponent(nom.replace(/ /g, '_'))}`;
+}
+
+// Construit la liste ALL : chaque élément (nom anglais du wiki) avec sa traduction française,
+// cherchée dans la table "Localization" (colonnes en / fr). Sans traduction, fr = en.
+// Les objets retirés du jeu ("Unavailable") et les doublons sont ignorés.
+export function buildAll(localizationRows: { en?: string; fr?: string }[], sources: [CategorieElement, CargoRow[]][]): TraductionData[] {
+    const frByEn = new Map<string, string>();
+    for (const row of localizationRows) {
+        if (!row.en || !row.fr) continue;
+        const key = normalizeForLookup(row.en);
+        if (!frByEn.has(key)) frByEn.set(key, row.fr);
+    }
+
+    const SUFFIXES_FR: Record<string, string> = { Small: 'Petit', Medium: 'Moyen', Large: 'Grand' };
+    const traduireSuffixe = (s: string): string =>
+        s.replace(/^Tier (\d+)$/, 'Niveau $1').replace(/^(Small|Medium|Large)$/, m => SUFFIXES_FR[m]);
+
+    // Le wiki ajoute parfois au nom du jeu une précision ("Bunker Base (Tier 2)",
+    // "Garrisoned House - Large (Tier 1)") : sans traduction exacte, on traduit le nom de base
+    // puis on recolle la précision (traduite si connue).
+    const traduire = (en: string): string | undefined => {
+        const exact = frByEn.get(normalizeForLookup(en));
+        if (exact) return exact;
+        const parenthese = /^(.+?) \(([^()]+)\)$/.exec(en);
+        if (parenthese) {
+            const base = traduire(parenthese[1]);
+            if (base) return `${base} (${traduireSuffixe(parenthese[2])})`;
+        }
+        const tiret = /^(.+?) - ([^-]+)$/.exec(en);
+        if (tiret) {
+            const base = traduire(tiret[1]);
+            if (base) return `${base} - ${traduireSuffixe(tiret[2])}`;
+        }
+        return undefined;
+    };
+
+    const all: TraductionData[] = [];
+    const seen = new Set<string>();
+    for (const [categorie, rows] of sources) {
+        for (const row of rows) {
+            const en = row.name?.trim();
+            if (!en || row.status === 'Unavailable' || seen.has(en)) continue;
+            seen.add(en);
+            all.push({ en, fr: traduire(en) ?? en, categorie, image: imageUrl(row.imageOverride || row.image) });
+        }
+    }
+    return all.sort((a, b) => a.en.localeCompare(b.en));
+}
+
 async function fetchFoxholeData(): Promise<FoxholeData> {
     const vehicleFields = [
-        'name', 'faction', 'type', 'vehicle_hp', 'armour_type', 'armour_hp',
+        'name', 'faction', 'type', 'vehicle_hp', 'armour_type', 'armour_hp', 'image', 'imageOverride',
         ...WEAPON_SLOTS.flatMap(slot => [
             `${slot}_ArmamentName`,
             ...AMMO_SUFFIXES.map(n => `${slot}_AmmoName${n}`),
@@ -490,9 +584,9 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
 
     const costFields = ['Output', ...COUT_INPUT_SLOTS.flatMap(n => [`InputItem${n}`, `InputItem${n}Amount`])].join(',');
 
-    const structureFields = 'name,faction,type,status,structure_hp,structure_hp_entrenched,armour_type,build_material,build_amount';
+    const structureFields = 'name,faction,type,status,structure_hp,structure_hp_entrenched,armour_type,build_material,build_amount,image,imageOverride';
 
-    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows, meleeRows, itemCostRows, infanterieRows, munitionRows] = await Promise.all([
+    const [vehicleRows, armamentRows, damageRows, costRows, structureRows, structureCostRows, meleeRows, itemCostRows, infanterieRows, munitionRows, localizationRows] = await Promise.all([
         fetchAllCargo('vehicles', vehicleFields),
         fetchAllCargo('armament2', 'parent_name,ArmamentName,RangeMax,VelocityMod,DeploymentNeeded'),
         fetchAllCargo('damagetypes', ['name', ...TIER_COLUMNS.map(([col]) => col)].join(',')),
@@ -502,7 +596,13 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         fetchAllCargo('itemdata', 'name,type,faction,damage', { where: 'damage_type="Melee" AND type!=""' }),
         fetchAllCargo('Production', costFields, { where: 'OutputType="item"' }),
         fetchAllCargo('itemdata', ['name', 'type', 'faction', ...ITEM_AMMO_SUFFIXES.map(n => `ammo${n}`)].join(','), { where: 'ItemProfileType="HandheldWeapon" AND (ItemCategory="SmallArms" OR ItemCategory="HeavyArms")' }),
-        fetchAllCargo('itemdata', 'name,type,ItemProfileType,faction,damage,damage_type,ammo,status'),
+        fetchAllCargo('itemdata', 'name,type,ItemProfileType,faction,damage,damage_type,ammo,status,image,imageOverride'),
+        // Textes du jeu en anglais / français (sans les textes non traduits, inutiles ici).
+        // Facultatif : en cas d'échec, on garde les traductions du dernier cache (voir plus bas).
+        fetchAllCargo('Localization', 'en,fr', { where: LOCALIZATION_WHERE }).catch(error => {
+            console.error('⚠️ Traductions françaises indisponibles (table Localization) :', error);
+            return null;
+        }),
     ]);
 
     const velocityByKey = new Map<string, CargoRow>();
@@ -723,6 +823,11 @@ async function fetchFoxholeData(): Promise<FoxholeData> {
         WARDEN_MUNITION: munitionsParFaction[Faction.WARDEN],
         COLO_MUNITION: munitionsParFaction[Faction.COLONIAL],
         BOTH_MUNITION: munitionsParFaction[Faction.BOTH],
+        ALL: buildAll(localizationRows ?? readCache()?.ALL ?? [], [
+            [CategorieElement.VEHICULE, vehicleRows],
+            [CategorieElement.BATIMENT, structureRows],
+            [CategorieElement.OBJET, munitionRows], // = toute la table itemdata
+        ]),
         RESISTANCE_TABLE: resistanceTable,
         fetchedAt: new Date().toISOString(),
     };
