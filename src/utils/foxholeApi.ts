@@ -855,6 +855,8 @@ function writeCache(data: FoxholeData): void {
 // En cas d'échec (API injoignable), retombe sur le dernier cache écrit sur disque.
 async function fetchAndLoadFoxholeData(): Promise<FoxholeData> {
     try {
+        throw new Error('Test dev.');
+
         const data = await fetchFoxholeData();
         writeCache(data);
         console.log(`✅ Données véhicules Foxhole récupérées depuis l'API du wiki (${data.fetchedAt})`);

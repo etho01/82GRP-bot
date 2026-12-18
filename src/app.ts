@@ -5,6 +5,7 @@ import { Client, Collection, Events, GatewayIntentBits } from 'discord.js';
 import { Command } from './types';
 import { connectDatabase, disconnectDatabase } from './lib/db';
 import { initConst } from './utils/const';
+import GLOBAL_BTN_LIST from './conf/globalBtnList';
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 client.commands = new Collection<string, Command>();
@@ -25,6 +26,18 @@ client.on(Events.InteractionCreate, async (interaction) => {
       console.error(error);
     }
     return;
+  }
+
+  if (interaction.isButton())
+  {
+    const [action, param] = interaction.customId.split(':');
+
+    GLOBAL_BTN_LIST.forEach((btnAction) => {
+      if (btnAction.actionName == action)
+      {
+        btnAction.action(interaction);
+      }
+    })
   }
 
   if (!interaction.isChatInputCommand()) return;
