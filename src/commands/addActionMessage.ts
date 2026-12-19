@@ -1,6 +1,13 @@
-import { ButtonStyle, SlashCommandBuilder } from 'discord.js';
+import { ButtonStyle, CacheType, Interaction, SlashCommandBuilder } from 'discord.js';
 import { Command } from '../types';
 import { createLineBtn } from '../utils/componant/Button';
+
+export enum Action_Message_Type  {
+    ACTION_KILL,
+    ACTION_STELL,
+    ACTION_BUILD,
+    ACTION_LOGI
+};
 
 export const command : Command = {
     data: new SlashCommandBuilder()
@@ -10,9 +17,29 @@ export const command : Command = {
 
         const line = createLineBtn([
             {
-                "id" : 'gloal_addAction',
-                'label' : 'Ajouter une action',
-                'style' : ButtonStyle.Success
+                "id" : 'global__kill',
+                'label' : 'J\'ai tuer quelque chose',
+                'style' : ButtonStyle.Primary
+            },
+            {
+                "id" : "global__steel",
+                "label" : "J'ai voler quelque chose",
+                'style' : ButtonStyle.Primary
+            },
+            {
+                "id" : "global__build",
+                "label" : "J'ai construit quelque chose",
+                'style' : ButtonStyle.Primary
+            },
+            {
+                "id" : "global__logi",
+                "label" : "J'ai fait de la logi",
+                'style' : ButtonStyle.Primary
+            },
+            {
+                "id" : "global__viewAction",
+                "label" : "Voir mes actions",
+                'style' : ButtonStyle.Primary
             }
         ])
 
@@ -22,3 +49,9 @@ export const command : Command = {
         })
     }
 }
+
+const showModalAddAction = (interaction: Interaction<CacheType>, actionType : Action_Message_Type) => {
+
+}
+
+export { showModalAddAction };
