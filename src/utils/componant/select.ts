@@ -1,7 +1,7 @@
 import { StringSelectMenuBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, ComponentType, ChatInputCommandInteraction, InteractionCallbackResponse, CacheType } from 'discord.js';
 import crypto from 'node:crypto';
 
-type StringSelectOption = {
+export type StringSelectOption = {
     label: string;
     value: string;
 };

@@ -1,3 +1,4 @@
+import { Action_Message_Type } from '../commands/addActionMessage';
 import { loadFoxholeData, VehicleData, StructureData, StructureCategory, ArmeMeleeData, ArmeInfanterieData, Resistance, DamageType } from './foxholeApi';
 
 const COMMANDS_DIR = '../commands';
@@ -163,21 +164,21 @@ export const initConst = async (): Promise<void> => {
                 description: 'Front',
                 subActions: [
                     {
-                        name: 'kill',
+                        name: Action_Message_Type.ACTION_KILL,
                         label: 'Éliminer',
                         description: 'Éliminer',
                         typeAction: typeAction.ACTION_KILL,
                         subActions: [...ALL_UNITS, ...groupStructures(ALL_STRUCTURES, ALL_CATEGORIES), ...ALL_MELEE, ...ALL_INFANTERIE]
                     },
                     {
-                        name: 'steel',
+                        name: Action_Message_Type.ACTION_STELL,
                         label: 'Voler',
                         description: 'Voler',
                         typeAction: typeAction.ACTION_STEEL,
                         subActions: [...ALL_UNITS]
                     },
                     {
-                        name: 'build',
+                        name: Action_Message_Type.ACTION_BUILD,
                         label: 'Construire',
                         description: 'Construire',
                         typeAction: typeAction.ACTION_BUILD,
@@ -186,7 +187,7 @@ export const initConst = async (): Promise<void> => {
                 ]
             },
             {
-                name: 'logi',
+                name: Action_Message_Type.ACTION_LOGI,
                 label: 'Logistique',
                 typeAction: typeAction.ACTION_BUILD,
                 subActions: [
@@ -219,7 +220,7 @@ export const initConst = async (): Promise<void> => {
                 typeAction: typeAction.ACTION_BUILD,
                 subActions: [
                     {
-                        name: 'build',
+                        name: Action_Message_Type.ACTION_BUILD,
                         label: 'Construire',
                         description: 'Construire',
                         typeAction: typeAction.ACTION_BUILD,
