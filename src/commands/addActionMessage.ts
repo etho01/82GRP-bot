@@ -1,8 +1,11 @@
-import { ButtonStyle, CacheType, Interaction, ModalBuilder, SlashCommandBuilder } from 'discord.js';
+import { ButtonInteraction, ButtonStyle, SlashCommandBuilder } from 'discord.js';
 import { Command } from '../types';
 import { createLineBtn } from '../utils/componant/Button';
 import { Action, ACTIONS_LIST } from '../utils/const';
-import { StringSelectOption } from '../utils/componant/select';
+import { actionStringSelect, StringSelectOption, useStringSelect } from '../utils/componant/select';
+
+// Limite Discord pour le nom d'une option de select.
+const MAX_LABEL_LENGTH = 100;
 
 export enum Action_Message_Type  {
     ACTION_KILL = 'kill',
@@ -92,12 +95,43 @@ const getActionsByType = (actionType : Action_Message_Type) : StringSelectOption
     
 
     parseAction(actionNotParsedList);
-    return actionParsedList;
+    // Discord refuse deux options avec la meme valeur, or certaines listes contiennent des doublons.
+    const uniqueActions = new Map(actionParsedList.map(option => [option.value, option]));
+    return [...uniqueActions.values()].map(({ label, value }) => ({ label: label.slice(0, MAX_LABEL_LENGTH), value }));
 }
 
-const showModalAddAction = (interaction: Interaction<CacheType>, actionType : Action_Message_Type) => {
+// Repond au clic par un message visible du seul utilisateur : choix de l'element, puis de la quantite.
+const showActionSelect = async (interaction: ButtonInteraction, actionType: Action_Message_Type): Promise<void> => {
+    try {
+        const options = getActionsByType(actionType);
 
- //   await interaction.showModal(modal);
+        if (!options.length)
+        {
+            await interaction.reply({ content: 'Aucune action disponible', ephemeral: true });
+            return;
+        }
+
+        const placeholder = 'Sélectionnez un élément';
+        const response = await interaction.reply({
+            content: placeholder,
+            components: useStringSelect(options, placeholder),
+            ephemeral: true,
+            withResponse: true
+        });
+
+        await actionStringSelect(interaction, response, options, placeholder, async (value) => {
+            const option = options.find(({ value: name }) => name === value);
+            if (!option) return;
+
+            try {
+                
+            } catch (error) {
+                console.error('❌ Error showing quantity select:', error);
+            }
+        });
+    } catch (error) {
+        console.error('❌ Error showing action select:', error);
+    }
 }
 
-export { showModalAddAction };
+export { getActionsByType, showActionSelect };
